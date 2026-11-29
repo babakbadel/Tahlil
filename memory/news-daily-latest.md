@@ -1,10 +1,23 @@
-# Daily Economic News Digest — 2026-11-29 16:43 UTC
+# Daily Economic News Digest — 2026-11-29 17:58 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **29** · Total stored: **2500**
+> New items this run: **13** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Oil Hits $100 a Barrel as Turmoil Intensifies in Middle East - The New York Times | The New York Times | Wed, 09 Sep 2026 07:00 |
+| oil | Oil Prices Fall as Democrats Seize Control of U.S. Congress and Uncertainty Grows Over Iran Conflict – WTI Below $95, Br | EnergyNow.com | Wed, 04 Nov 2026 08:00 |
+| oil | Current price of oil as of November 4, 2026 - Fortune | Fortune | Wed, 04 Nov 2026 08:00 |
+| oil | Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war - CNBC | CNBC | Wed, 04 Nov 2026 08:00 |
+| oil | Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance | LiteFinance | Fri, 27 Nov 2026 08:00 |
+| geopolitics | Why and how is US blockading Iranian ports in Strait of Hormuz? - BBC | BBC | Sun, 12 Apr 2026 07:00 |
+| geopolitics | Iran-US tensions: What would blocking Strait of Hormuz mean for oil, LNG? - Al Jazeera | Al Jazeera | Sun, 22 Feb 2026 08:00 |
+| geopolitics | Iran security chief warns against 'foreigners' impacting economic ties with Iraq - Naharnet | Naharnet | Sun, 29 Nov 2026 10:37 |
+| pezeshkian | Pezeshkian says Iran facing "economic war," pledges wartime regulatory relief - www.indiagazette.com | www.indiagazette.com | Sun, 29 Nov 2026 05:36 |
+| pezeshkian | Masoud Pezeshkian Says Iran Faces ‘Silent Economic War’ Tougher Than Missile War: 17 outlets compared - NewsCord | NewsCord | Sat, 21 Nov 2026 17:19 |
+| fx | Iranian parliament approves currency redenomination - Reuters | Reuters | Mon, 06 Oct 2025 07:00 |
+| macro_monetary | چالش بودجه منهای نفت / سیف: اقتصاد ایران بیش از اندازه به تأمین مالی بانکی وابسته شده / تا کسری بودجه، رشد نقدینگی و انت | اقتصادنیوز سایت مرجع اقتصاد ایران | Sun, 29 Nov 2026 16:25 |
+| macro_monetary | مرثیه‌ای برای قدرت خرید - روزنامه جهان صنعت | روزنامه جهان صنعت | Sun, 29 Nov 2026 17:37 |
 | macro_monetary | 61 days later, no plan: Trump’s Iran war drives national gas prices to a four-year high, sending prices soaring across t | California State Portal | CA.gov | Thu, 30 Apr 2026 07:00 |
 | macro_monetary | Quantifying the impact of the Iran war on US inflation - CEPR | CEPR | Mon, 04 May 2026 07:00 |
 | oil | Oil Prices Mixed as Middle East Supply Risks Clash With Growing U.S. Inventories Ahead of OPEC+ Meeting - EnergyNow | EnergyNow | Thu, 26 Nov 2026 11:25 |
@@ -32,23 +45,10 @@
 | macro_monetary | تورم کالاها به ۱۰۵.۹ درصد رسید / افزایش تورم در این سطوح به معنای استمرار فشار بر قدرت خرید خانوارهاست / تفریح، حمل‌ونقل | vista.ir | Sun, 29 Nov 2026 15:39 |
 | macro_monetary | دوئل بانک مرکزی با تورم در سایه جنگ و تحریم - نبض بورس | نبض بورس | Fri, 27 Nov 2026 03:34 |
 | macro_monetary | متهم کردن بانک مرکزی به افزایش نرخ ارز، آدرس غلط به جامعه است - ایبِنا | ایبِنا | Sun, 29 Nov 2026 13:39 |
-| macro_monetary | بودجه ۱۴۰۶؛ چالش‌های مالی، خطر تورم سه‌رقمی و راهکارهای حمایت از اقشار آسیب‌پذیر - پترو قلم | پترو قلم | Fri, 27 Nov 2026 21:50 |
-| macro_monetary | نسخه دولت و بانک مرکزی برای مهار التهاب ارزی چیست؟ - Tasnim | Tasnim | Sun, 29 Nov 2026 08:29 |
-| oil | Brent to test $100 in coming days, says Mirae Asset Sharekhan; here's why - Business Standard | Business Standard | Fri, 27 Nov 2026 08:00 |
-| oil | Brent crude slips to $96.19 a barrel - Sharjah24 | Sharjah24 | Fri, 27 Nov 2026 05:48 |
-| oil | Oil Prices Rise as Middle East Supply Fears Intensify - Business Post Nigeria | Business Post Nigeria | Fri, 27 Nov 2026 08:04 |
-| oil | Brent nears $98, set for first weekly gain in a month before OPEC+ - MLQ.ai | MLQ.ai | Fri, 27 Nov 2026 08:44 |
-| oil | Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - CNA | CNA | Thu, 26 Nov 2026 09:30 |
-| oil | Brent: Supply risks fuel three-session rally – Commerzbank - www.tmgm.com | www.tmgm.com | Fri, 27 Nov 2026 11:34 |
-| oil | Crude oil prices extend gains as Houthi claims strike on Saudi refinery, tankers hit mines in Hormuz; Brent tops $91, WT | Moneycontrol.com | Thu, 26 Nov 2026 04:09 |
-| oil | Oil prices are again rising - here’s why - BNN Bloomberg | BNN Bloomberg | Fri, 27 Nov 2026 18:27 |
-| oil | US West Texas Intermediate Crude Oil May Near $75, Easing Indian Stocks - Multibagg AI | Multibagg AI | Sun, 29 Nov 2026 09:00 |
-| oil | US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices - Beinsure | Beinsure | Sat, 28 Nov 2026 20:59 |
-| oil | WTI crude oil rose above $85 following the attack on the Ras Tanura refinery and the mines in the Strait of Hormuz - Ukr | UkrMedia News | Fri, 27 Nov 2026 09:54 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-11-29 16:43 UTC | 29 new | 2500 total
+NEWS_DIGEST | 2026-11-29 17:58 UTC | 13 new | 2500 total
