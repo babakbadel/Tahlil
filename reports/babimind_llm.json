@@ -3,26 +3,10 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "report_type": "babiMind_market_decision_report",
-    "generated_at_utc": "2026-11-28T17:46:00Z",
-    "market_date_iran": "7 آذر ۱۴۰۵ (2026-11-28)",
-    "last_confirmed_session": "4 آذر ۱۴۰۵ (2026-11-25)",
-    "evidence_base": [
-      "reports/babimind_pipeline.json",
-      "reports/babimind_memory_context.json",
-      "reports/babimind_source_health.json",
-      "reports/babimind_signal_weights.json",
-      "reports/babimind_model_stage_status.json",
-      "data/raw/kamandar_indices.json",
-      "data/raw/kamandar_market_report.json",
-      "data/raw/kamandar_stocks.json",
-      "data/raw/kamandar_options.json",
-      "data/raw/options_babimind_ranked.json",
-      "data/raw/option_market_watch_snapshot.json",
-      "data/raw/finpy_tse_snapshot.json",
-      "artifacts/babimind_global_market_snapshot.json",
-      "artifacts/babimind_daily_economic_news.json"
-    ],
-    "confidence_legend": "🟢 high | 🟡 medium | 🔴 low"
+    "report_type": "babiMind_full_decision_report",
+    "generated_at_utc": "2026-11-29T13:53:45Z",
+    "evidence_base": "repository_snapshot_2026-11-29",
+    "data_quality": "degraded",
+    "missing_data_policy": "MISSING_IS_NOT_ZERO"
   }
 }

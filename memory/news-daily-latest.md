@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-11-28 17:45 UTC
+# Daily Economic News Digest — 2026-11-29 13:53 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **17** · Total stored: **2500**
+> New items this run: **61** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| macro_monetary | UK inflation slows to 2.8% as energy price cap softens impact of rising fuel costs - The Guardian | The Guardian | Wed, 20 May 2026 07:00 |
-| macro_monetary | US Average Gasoline Price Breaches $4 for First Time in a Month as Middle East Conflict and Peak Season Demand Fuel Infl | finance.biggo.com | Mon, 20 Jul 2026 07:00 |
-| macro_monetary | War and sanctions deepen Iran’s fuel crisis - Inquirer.net | Inquirer.net | Wed, 02 Sep 2026 07:00 |
-| macro_monetary | Malaysia sees risk of missing deficit goals on subsidy pressures - The Straits Times | The Straits Times | Wed, 10 Jun 2026 07:00 |
-| macro_monetary | US faces rising costs with Iran war driving energy prices, inflation higher - Al Jazeera | Al Jazeera | Tue, 12 May 2026 07:00 |
-| macro_monetary | Iran faces a new energy imbalance, but its options are limited - Al Jazeera | Al Jazeera | Wed, 03 Jun 2026 07:00 |
-| macro_monetary | Iran doubles gasoline price amid fears of renewed unrest - Iran International | Iran International | Mon, 07 Sep 2026 07:00 |
-| macro_monetary | Average cost of gas drops to less than $4 per gallon for first time since July - The Hill | The Hill | Tue, 10 Nov 2026 08:00 |
-| oil | Brent crude tops $100: Why oil prices remain elevated - Yahoo Finance | Yahoo Finance | Mon, 12 Oct 2026 07:00 |
-| oil | Current price of oil as of November 3, 2026 - Fortune | Fortune | Tue, 03 Nov 2026 08:00 |
-| oil | Brent crude oil price on Nov 30, 2026 at 5:00 PM EST - Robinhood | Robinhood | Fri, 27 Nov 2026 13:19 |
-| oil | Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal - EnergyNow.com | EnergyNow.com | Sat, 28 Nov 2026 12:31 |
-| geopolitics | Iran cuts subsidies as US blockade deepens economic crisis - Gulf News | Gulf News | Fri, 27 Nov 2026 09:05 |
-| geopolitics | Iran Threatens to Use 'All Tools' Against US Naval Blockade, Rejects UN Nuclear Inspection of Damaged Sites: 'There is n | Yahoo | Thu, 26 Nov 2026 19:00 |
+| oil | Brent to test $100 in coming days, says Mirae Asset Sharekhan; here's why - Business Standard | Business Standard | Fri, 27 Nov 2026 08:00 |
+| oil | Brent crude slips to $96.19 a barrel - Sharjah24 | Sharjah24 | Fri, 27 Nov 2026 05:48 |
+| oil | Oil Prices Rise as Middle East Supply Fears Intensify - Business Post Nigeria | Business Post Nigeria | Fri, 27 Nov 2026 08:04 |
+| oil | Brent nears $98, set for first weekly gain in a month before OPEC+ - MLQ.ai | MLQ.ai | Fri, 27 Nov 2026 08:44 |
+| oil | Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - CNA | CNA | Thu, 26 Nov 2026 09:30 |
+| oil | Brent: Supply risks fuel three-session rally – Commerzbank - www.tmgm.com | www.tmgm.com | Fri, 27 Nov 2026 11:34 |
+| oil | Crude oil prices extend gains as Houthi claims strike on Saudi refinery, tankers hit mines in Hormuz; Brent tops $91, WT | Moneycontrol.com | Thu, 26 Nov 2026 04:09 |
+| oil | Oil prices are again rising - here’s why - BNN Bloomberg | BNN Bloomberg | Fri, 27 Nov 2026 18:27 |
+| oil | US West Texas Intermediate Crude Oil May Near $75, Easing Indian Stocks - Multibagg AI | Multibagg AI | Sun, 29 Nov 2026 09:00 |
+| oil | US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices - Beinsure | Beinsure | Sat, 28 Nov 2026 20:59 |
+| oil | WTI crude oil rose above $85 following the attack on the Ras Tanura refinery and the mines in the Strait of Hormuz - Ukr | UkrMedia News | Fri, 27 Nov 2026 09:54 |
+| oil | Brent Rose After Strikes on Saudi Oil Sites, but U.S. Pump Prices Kept Falling. Here Is What the Inventories Say - Energ | Energy News Beat | Sat, 28 Nov 2026 19:23 |
+| oil | Oil Prices: Triple-digit crude possible as supply risks mount - Realnews Magazine | Realnews Magazine | Sun, 29 Nov 2026 11:28 |
+| oil | OCBC Sees Crude Oil Prices Declining To US$75 By End 2027 As Middle East Tension Eases - BusinessToday Malaysia | BusinessToday Malaysia | Sun, 29 Nov 2026 13:29 |
+| oil | Brent Crude Falls 20% From High in a Month, Have Oil Prices Peaked? 2027 Trend Analysis and Forecast - TradingKey | TradingKey | Sun, 29 Nov 2026 01:04 |
+| oil | Why is gasoline suddenly under $4 a gallon? - The City University of New York | The City University of New York | Sun, 29 Nov 2026 07:50 |
+| oil | Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 27 Nov 2026 17:00 |
+| oil | OPEC Faces Growing Pressure As Iraq Pushes for Higher Quota - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 27 Nov 2026 17:30 |
+| geopolitics | Iran warns Iraq not to be ‘tool’ of US blockade efforts amid oil smuggling crackdown - The Times of Israel | The Times of Israel | Sat, 28 Nov 2026 19:22 |
+| geopolitics | Iran leader's adviser warns Iraq against becoming 'tool' of US - Iran International | Iran International | Sat, 28 Nov 2026 16:21 |
+| geopolitics | Iran is going broke, but the regime won’t budge - Ynetnews | Ynetnews | Sun, 29 Nov 2026 10:20 |
+| geopolitics | Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News | CBS News | Sun, 29 Nov 2026 10:25 |
+| geopolitics | ‘We have no money.’ Iran’s president admits U.S. economic warfare is far more difficult than destruction caused by missi | Yahoo | Sat, 28 Nov 2026 21:43 |
+| pezeshkian | Pezeshkian says Iran facing "economic war," pledges wartime regulatory relief - Big News Network.com | Big News Network.com | Sun, 29 Nov 2026 10:06 |
+| pezeshkian | Pezeshkian says Iran’s trade has fallen 25% to 35% under sanctions - Iran International | Iran International | Fri, 28 Aug 2026 07:00 |
 | pezeshkian | Video of Iranian President Masoud Pezeshkian working in a dimly lit, unheated office and encouraging his citizens to do  | Facebook | Sun, 22 Nov 2026 21:45 |
-| oil | قیمت نفت برنت و وست تگزاس امروز ۶ آذر؛ برنت به ۹۷٫۱۰ و نفت آمریکا به ۸۶٫۲۰ دلار رسید │ اختلاف دو شاخص به ۱۰٫۹۰ دلار رسید | نبض قیمت | Fri, 27 Nov 2026 10:55 |
-| macro_monetary | با سیاست فعلی بانک مرکزی، قیمت دلار تا سال آینده بالاتر می‌رود! - نمایندگان ما | نمایندگان ما | Fri, 27 Nov 2026 08:17 |
-| macro_monetary | Iran war hits home as gasoline prices fuel significant U.S. inflation jump - PBS | PBS | Tue, 12 May 2026 07:00 |
-| macro_monetary | As fuel prices rise again, Iran’s government urges citizens to cut back - Al Jazeera | Al Jazeera | Tue, 08 Sep 2026 07:00 |
-| macro_monetary | Nigeria’s fuel, fertilizer, and food prices feel the strain of the Iran conflict - IFPRI | IFPRI | Mon, 22 Jun 2026 07:00 |
-| macro_monetary | Iran MP says government considering petrol price rise despite war and inflation - Iran International | Iran International | Tue, 21 Jul 2026 07:00 |
-| macro_monetary | Iran’s government signals fuel price hike on eve of new US sanctions - Al Jazeera | Al Jazeera | Sun, 23 Aug 2026 07:00 |
-| macro_monetary | Iran increases gasoline price for its heaviest consumers as economy struggles - NBC News | NBC News | Mon, 07 Sep 2026 07:00 |
-| oil | Brent: Supply risks fuel three-session rally – Commerzbank - www.tmgm.com | www.tmgm.com | Fri, 27 Nov 2026 11:39 |
-| oil | Brent Heads for 1st Weekly Gain in 5 Weeks - Rigzone | Rigzone | Fri, 27 Nov 2026 11:32 |
-| geopolitics | US Blockade Tightens Iran Oil Exports - Wisevoter | Wisevoter | Fri, 27 Nov 2026 05:53 |
-| geopolitics | Why and how is US blockading Iranian ports in Strait of Hormuz? - BBC | BBC | Thu, 30 Apr 2026 07:00 |
-| geopolitics | Iran’s oil sector weathers US pressure from Hormuz blockade - EL PAÍS English | EL PAÍS English | Mon, 18 May 2026 07:00 |
-| geopolitics | US Disables 6th Ship Running Iran Blockade as 158 Others Comply - https://houseofsaud.com/ | https://houseofsaud.com/ | Sat, 28 Nov 2026 01:23 |
-| geopolitics | Iran warns Iraq against siding with Trump as US tightens economic chokehold - New York Post | New York Post | Sat, 28 Nov 2026 14:45 |
-| geopolitics | The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC | CNBC | Sat, 28 Nov 2026 13:50 |
-| pezeshkian | A flimsy deal will stop the bombing and restart the oil - The Economist | The Economist | Thu, 18 Jun 2026 07:00 |
-| pezeshkian | Iran’s economic problems worsened due to falling oil revenues, factory destruction: President - Anadolu Ajansı | Anadolu Ajansı | Sat, 15 Aug 2026 07:00 |
-| fx | Shafaq News..Iran’s Toman hits new low as dollar surpasses 122K - شفق نيوز | شفق نيوز | Sun, 07 Dec 2025 08:00 |
-| fx | Iran's currency slides to record low as savers buy dollars - Reuters | Reuters | Sat, 25 Feb 2023 08:00 |
-| fx | Iranian currency rallies after US-Iran agreement - Anadolu Ajansı | Anadolu Ajansı | Wed, 17 Jun 2026 07:00 |
-| fx | Iran’s rial drops to new low of 2.2 million to the dollar - Al Arabiya English | Al Arabiya English | Wed, 02 Sep 2026 07:00 |
-| fx | Shafaq News..Iranian toman extends losses against US dollar - شفق نيوز | شفق نيوز | Sat, 28 Nov 2026 12:03 |
-| bourse | TEDPIX goes up 8,400 points on Monday - Tehran Times | Tehran Times | Mon, 19 Jul 2021 07:00 |
-| bourse | Tehran Stock Exchange market capitalization hits $105B - AzerNews | AzerNews | Thu, 30 Oct 2014 07:00 |
+| fx | Iran's Rial Plummets to Historic Lows as Inflation Surges and Dollar Demand Rises - وردنا | وردنا | Sat, 28 Nov 2026 19:59 |
+| fx | Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters | Reuters | Sat, 28 Nov 2026 19:34 |
+| bourse | What investors need to know about Iran’s stock market / Gulf Times - Gulf Times | Gulf Times | Sun, 17 Jan 2016 08:00 |
+| bourse | ‘Smart money’ moving towards Iranian capital market: IFB CEO - Tehran Times | Tehran Times | Tue, 28 Jun 2016 07:00 |
+| bourse | Sanctions stalk Iran’s free market - executive-magazine.com | executive-magazine.com | Tue, 03 Aug 2010 07:00 |
+| bourse | TEDPIX climbs 12,500 points on Tuesday - Tehran Times | Tehran Times | Tue, 19 Oct 2021 07:00 |
+| bourse | TEDPIX rises 1,600 points on Monday - Tehran Times | Tehran Times | Mon, 27 Nov 2023 08:00 |
+| bourse | Shafaq News..Tehran Stock Exchange hits all-time high - شفق نيوز | شفق نيوز | Tue, 16 Jun 2026 07:00 |
+| oil | نفت برنت به ۹۵ دلار رسید │ حمله به نفتکش‌ها و تأسیسات انرژی خاورمیانه نگرانی بازار از کمبود عرضه را افزایش داد - vista.i | vista.ir | Sat, 28 Nov 2026 18:10 |
+| oil | قیمت نفت دوباره صعودی شد/ یک میلیارد بشکه از ذخایر نفت جهان کم شد - تحلیل بازار | تحلیل بازار | Fri, 27 Nov 2026 12:37 |
+| oil | رویترز: قیمت نفت روز جمعه افزایش یافت و در مسیر پایان دادن به روند کاهشی سه‌هفته‌ای قرار گرفت - شهر خبر | شهر خبر | Fri, 27 Nov 2026 15:54 |
+| oil | نفت برنت به ۹۵ دلار رسید - آوش | آوش | Sat, 28 Nov 2026 17:09 |
+| oil | سایه جنگ ایران بر بازار نفت؛ آیا رویای مازاد عرضه برباد می‌رود؟ - یوتوتایمز | یوتوتایمز | Sat, 28 Nov 2026 19:35 |
+| oil | نفت برنت دوباره به ۹۵ دلار رسید؛ حملات به نفتکش‌ها و پالایشگ/تصویر فردا - خبرپو | خبرپو | Sun, 29 Nov 2026 06:11 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-11-28 17:45 UTC | 17 new | 2500 total
+NEWS_DIGEST | 2026-11-29 13:53 UTC | 61 new | 2500 total
