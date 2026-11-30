@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-11-29 17:58 UTC
+# Daily Economic News Digest — 2026-11-30 16:06 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **13** · Total stored: **2500**
+> New items this run: **39** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| geopolitics | Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 30 Nov 2026 06:30 |
+| geopolitics | Iran’s Currency Weakens to Fresh Record as US Blockade Bites - Bloomberg.com | Bloomberg.com | Mon, 30 Nov 2026 09:10 |
+| geopolitics | US disables first ship since Iran vowed to break blockade - Iran International | Iran International | Fri, 27 Nov 2026 19:49 |
+| geopolitics | Is Iran carrying out double-tap attacks on ships passing through Hormuz? - Al Jazeera | Al Jazeera | Mon, 30 Nov 2026 10:57 |
+| geopolitics | Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC | CNBC | Sat, 28 Nov 2026 13:50 |
+| geopolitics | Live Updates: Iran threatens to inflict "greatest economic crisis of the century" if U.S. restarts war - CBS News | CBS News | Mon, 30 Nov 2026 15:53 |
+| pezeshkian | Pezeshkian says Iran facing economic war, pledges wartime regulatory relief - The Tribune | The Tribune | Sun, 29 Nov 2026 09:12 |
+| fx | Iranian rial COLLAPSED: How much did 1 dollar become? - Medianews.az | Medianews.az | Sun, 29 Nov 2026 20:24 |
+| fx | Dollar Exceeds Three Million Iranian Rials Amid Accelerating Inflation and Sanctions - Daily Beirut | Daily Beirut | Mon, 30 Nov 2026 06:46 |
+| fx | Iranian Rial Plunges to Record Low Near 3 Million Per US Dollar - Sada Elbalad English | Sada Elbalad English | Sun, 29 Nov 2026 22:49 |
+| fx | Tehran schedules power cuts as Iran's rial breaks 3 million per dollar - MLQ.ai | MLQ.ai | Mon, 30 Nov 2026 15:17 |
+| fx | Iran's rial hits record low of 3 million per dollar as US sanctions, war deepen crisis - Moneycontrol.com | Moneycontrol.com | Mon, 30 Nov 2026 10:55 |
+| fx | Iran’s Rial Surpasses 3 Million Rials Per Dollar on Tehran’s Open Market: how 13 outlets framed it - NewsCord | NewsCord | Sun, 29 Nov 2026 17:33 |
+| fx | US Treasury Secretary likens Iran's record-low rial to Weimar Germany's hyperinflation - Euronews.com | Euronews.com | Mon, 30 Nov 2026 10:50 |
+| fx | Iranians struggle for necessities as rial plummets to historic low of three million to US dollar - The Jerusalem Post | The Jerusalem Post | Sun, 29 Nov 2026 19:50 |
+| fx | Iran’s currency collapses as US sanctions, inflation bite - Semafor | Semafor | Sun, 29 Nov 2026 22:37 |
+| bourse | Tehran Stock Exchange to resume operations after 80-day suspension - Apa.az | Apa.az | Mon, 18 May 2026 07:00 |
+| oil | نفت برنت به ۹۶ دلار صعود کرد/معدن نیوز - خبرپو | خبرپو | Mon, 30 Nov 2026 08:11 |
+| oil | نفت برنت در مسیر صعود/دانشجو - خبرپو | خبرپو | Mon, 30 Nov 2026 06:00 |
+| oil | نفت در آستانه نخستین افت ماهانه طی پنج ماه اخیر / تداوم صادرات خاورمیانه مانع جهش قیمت‌ها شد (۹ آذر ۱۴۰۵) - vista.ir | vista.ir | Mon, 30 Nov 2026 05:14 |
+| oil | نفت برنت در اوج سه‌هفته‌ای؛ بازار انرژی چشم‌انتظار تحولات خاورمیانه - شهر خبر | شهر خبر | Sat, 28 Nov 2026 12:20 |
+| oil | تشدید تنش‌ها در خاورمیانه، نفت برنت را در هفته ۳ درصد گران کرد - خبرپو | خبرپو | Sat, 28 Nov 2026 10:45 |
+| oil | نفت برنت صعود کرد - ایسکانیوز | ایسکانیوز | Mon, 30 Nov 2026 07:45 |
+| oil | صعود نفت برنت به ۹۶ دلار؛ قیمت نفت افزایش یافت - 6asr.ir | 6asr.ir | Mon, 30 Nov 2026 06:37 |
+| oil | هشدار تحلیلگران درباره چشم‌انداز عرضه؛ تداوم جنگ ایران معادلات بازار نفت را بر هم می‌زند - تحلیل بازار | تحلیل بازار | Sun, 29 Nov 2026 19:03 |
+| oil | قیمت نفت؛ برنت ۹۵ دلاری و نگرانی تازه از اختلال صادرات در خلیج فارس چه معنایی برای اقتصاد ایران دارد؟ - vista.ir | vista.ir | Mon, 30 Nov 2026 12:26 |
+| oil | قیمت نفت برنت امروز دوشنبه به ۹۶ دلار و ۲۰ سنت رسید/ایران فوری - خبرپو | خبرپو | Mon, 30 Nov 2026 06:43 |
+| oil | قیمت نفت؛ برنت ۹۵ دلاری و نگرانی تازه از اختلال صادرات در خلیج فارس چه معنایی برای اقتصاد ایران دارد؟ - نبض قیمت | نبض قیمت | Mon, 30 Nov 2026 08:27 |
+| macro_monetary | نرخ تورم سالانه در پایان آبان ماه به ۷۴.۵ درصد رسید - پلیکان مدیا | پلیکان مدیا | Sun, 29 Nov 2026 12:05 |
+| macro_monetary | سود بین‌بانکی به مرز 34 درصد رسید/چرا پول در اقتصاد گران شد؟/تسنیم - خبرپو | خبرپو | Sat, 28 Nov 2026 08:47 |
+| macro_monetary | چالش بودجه منهای نفت / سیف: اقتصاد ایران بیش از اندازه به تأمین مالی بانکی وابسته شده / تا کسری بودجه، رشد نقدینگی و انت | vista.ir | Sun, 29 Nov 2026 21:10 |
+| macro_monetary | تورم تا پایان سال از ۱۰۰ درصد عبور می‌کند؟ - جهان صنعت نیوز | جهان صنعت نیوز | Mon, 30 Nov 2026 05:43 |
+| macro_monetary | برآورد صندوق بین‌المللی پول: ایران با تورم ۷۸.۶ درصدی، دوم جهان و اول آسیا در ۲۰۲۶ - https://khabarjadid.com/ | https://khabarjadid.com/ | Mon, 30 Nov 2026 08:19 |
+| macro_monetary | بالاترين تورم از زمان جنگ جهانی دوم، قیمت کالاها نسبت به سال ۱۴۰۰، ۸/۸ برابر شد - akhbar-rooz.com | akhbar-rooz.com | Mon, 30 Nov 2026 10:19 |
+| macro_monetary | صندوق بین‌المللی پول: تورم ایران رتبه دوم جهان و بالاترین نرخ آسیا شد - صدای آمریکا | صدای آمریکا | Mon, 30 Nov 2026 08:45 |
+| macro_monetary | اصلاح ناترازی بانک‌ها؛ شرط مهم مهار پایدار تورم و حفظ ارزش پول ملی - باشگاه خبرنگاران جوان | باشگاه خبرنگاران جوان | Sun, 29 Nov 2026 07:14 |
+| macro_monetary | هدف‌گذاری تورمی در آزمون عمل - ایبِنا | ایبِنا | Mon, 30 Nov 2026 07:00 |
+| macro_monetary | ترمز تورم بانک مرکزی نگرفت؟ - ایسنا | ایسنا | Mon, 30 Nov 2026 09:59 |
+| macro_monetary | دوگانه نقدینگی و پایه‌پولی پس از جنگ؛ تورم مهار خواهد شد؟ - خبرگزاری مهر | خبرگزاری مهر | Mon, 30 Nov 2026 09:00 |
 | oil | Oil Hits $100 a Barrel as Turmoil Intensifies in Middle East - The New York Times | The New York Times | Wed, 09 Sep 2026 07:00 |
-| oil | Oil Prices Fall as Democrats Seize Control of U.S. Congress and Uncertainty Grows Over Iran Conflict – WTI Below $95, Br | EnergyNow.com | Wed, 04 Nov 2026 08:00 |
-| oil | Current price of oil as of November 4, 2026 - Fortune | Fortune | Wed, 04 Nov 2026 08:00 |
-| oil | Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war - CNBC | CNBC | Wed, 04 Nov 2026 08:00 |
-| oil | Oil (USCrude) Price Forecast for Today, Tomorrow, Next Week, and Next 30 Days - LiteFinance | LiteFinance | Fri, 27 Nov 2026 08:00 |
-| geopolitics | Why and how is US blockading Iranian ports in Strait of Hormuz? - BBC | BBC | Sun, 12 Apr 2026 07:00 |
-| geopolitics | Iran-US tensions: What would blocking Strait of Hormuz mean for oil, LNG? - Al Jazeera | Al Jazeera | Sun, 22 Feb 2026 08:00 |
-| geopolitics | Iran security chief warns against 'foreigners' impacting economic ties with Iraq - Naharnet | Naharnet | Sun, 29 Nov 2026 10:37 |
-| pezeshkian | Pezeshkian says Iran facing "economic war," pledges wartime regulatory relief - www.indiagazette.com | www.indiagazette.com | Sun, 29 Nov 2026 05:36 |
-| pezeshkian | Masoud Pezeshkian Says Iran Faces ‘Silent Economic War’ Tougher Than Missile War: 17 outlets compared - NewsCord | NewsCord | Sat, 21 Nov 2026 17:19 |
-| fx | Iranian parliament approves currency redenomination - Reuters | Reuters | Mon, 06 Oct 2025 07:00 |
-| macro_monetary | چالش بودجه منهای نفت / سیف: اقتصاد ایران بیش از اندازه به تأمین مالی بانکی وابسته شده / تا کسری بودجه، رشد نقدینگی و انت | اقتصادنیوز سایت مرجع اقتصاد ایران | Sun, 29 Nov 2026 16:25 |
-| macro_monetary | مرثیه‌ای برای قدرت خرید - روزنامه جهان صنعت | روزنامه جهان صنعت | Sun, 29 Nov 2026 17:37 |
-| macro_monetary | 61 days later, no plan: Trump’s Iran war drives national gas prices to a four-year high, sending prices soaring across t | California State Portal | CA.gov | Thu, 30 Apr 2026 07:00 |
-| macro_monetary | Quantifying the impact of the Iran war on US inflation - CEPR | CEPR | Mon, 04 May 2026 07:00 |
-| oil | Oil Prices Mixed as Middle East Supply Risks Clash With Growing U.S. Inventories Ahead of OPEC+ Meeting - EnergyNow | EnergyNow | Thu, 26 Nov 2026 11:25 |
-| oil | Brent oil heads for record monthly surge, WTI settles above $100 for first time since 2022 - CNBC | CNBC | Sun, 29 Mar 2026 07:00 |
-| oil | Oil Prices: Triple-digit crude possible as supply risks mount - شبكة تواصل الإخبارية | شبكة تواصل الإخبارية | Sun, 29 Nov 2026 11:28 |
-| oil | Hormuz oil flows remain near half pre-war levels nine months into Iran war - سانا | سانا | Sun, 29 Nov 2026 14:11 |
-| oil | Rising Global Oil Inventories Support Deutsche Bank’s Forecast for Lower Brent Prices in 2027 - Yahoo Finance UK | Yahoo Finance UK | Sun, 29 Nov 2026 14:50 |
-| oil | Deutsche Bank Expects Brent Crude to Fall as Global Oil Supply Surplus Returns in 2027 - Yahoo Finance | Yahoo Finance | Sun, 29 Nov 2026 14:50 |
-| oil | U.S. Builds Just 10% of Power Lines Needed to Meet Demand - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sat, 28 Nov 2026 22:00 |
-| oil | Oil prices drop below $100 as midterms fuel hope for an end to the Iran war - NBC News | NBC News | Wed, 04 Nov 2026 08:00 |
-| geopolitics | US blockade stalls Iran’s oil exports: Report - Anadolu Ajansı | Anadolu Ajansı | Fri, 07 Aug 2026 07:00 |
-| geopolitics | Iran's oil supply threat extends beyond Strait of Hormuz - DW.com | DW.com | Fri, 17 Jul 2026 07:00 |
-| geopolitics | Iran locks in gas sales to Turkey it may struggle to supply - Iran International | Iran International | Sat, 28 Nov 2026 13:44 |
-| fx | Iranian rial plunges to its lowest level ever - صحيفة مال | صحيفة مال | Mon, 08 Dec 2025 08:00 |
-| fx | ‘We Have No Money’: Iran’s President Warns of Deepening Crisis as Rial Plunges to a Record Low of 2.9 Mil - Benzinga | Benzinga | Fri, 27 Nov 2026 13:47 |
-| fx | Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Investing.com | Investing.com | Sat, 28 Nov 2026 18:48 |
-| bourse | Iran's Tehran Stock Exchange reopens after 80 days since the beginning of war with US - CNBC TV18 | CNBC TV18 | Tue, 19 May 2026 07:00 |
-| bourse | Iran’s central bank chief admits economic squeeze is hurting families - Iran International | Iran International | Fri, 27 Nov 2026 18:20 |
-| bourse | 'This is how the war will end': Iran's currency hits new record low - Fortune | Fortune | Tue, 29 Sep 2026 07:00 |
-| bourse | Oman's stock market on track to beat all Gulf states in 2026 - Middle East Eye | Middle East Eye | Fri, 27 Nov 2026 21:53 |
-| bourse | Iranians struggle for necessities as rial plummets to historic low of three m. to US dollar - The Jerusalem Post | The Jerusalem Post | Sun, 29 Nov 2026 14:49 |
-| oil | هشدار تحلیلگران درباره چشم‌انداز عرضه؛ تداوم جنگ ایران معادلات بازار نفت را بر هم می‌زند - ایرنا | ایرنا | Sun, 29 Nov 2026 16:30 |
-| macro_monetary | ولی‌الله سیف: بودجه منهای نفت، بدون اصلاح خرج‌ها شدنی نیست / اقتصاد ایران بیش از اندازه به تأمین مالی بانکی وابسته شده ا | vista.ir | Sun, 29 Nov 2026 16:33 |
-| macro_monetary | سود بین‌بانکی به مرز 34 درصد رسید/چرا پول در اقتصاد گران شد؟ - روز پلاس | روز پلاس | Sat, 28 Nov 2026 11:46 |
-| macro_monetary | تورم کالاها به ۱۰۵.۹ درصد رسید / افزایش تورم در این سطوح به معنای استمرار فشار بر قدرت خرید خانوارهاست / تفریح، حمل‌ونقل | vista.ir | Sun, 29 Nov 2026 15:39 |
-| macro_monetary | دوئل بانک مرکزی با تورم در سایه جنگ و تحریم - نبض بورس | نبض بورس | Fri, 27 Nov 2026 03:34 |
-| macro_monetary | متهم کردن بانک مرکزی به افزایش نرخ ارز، آدرس غلط به جامعه است - ایبِنا | ایبِنا | Sun, 29 Nov 2026 13:39 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-11-29 17:58 UTC | 13 new | 2500 total
+NEWS_DIGEST | 2026-11-30 16:06 UTC | 39 new | 2500 total

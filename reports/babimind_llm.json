@@ -3,9 +3,40 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "report_type": "babiMind_market_report",
-    "generated_at": "2026-11-29T17:59:02+00:00",
-    "evidence_base": "repository_snapshot_only",
-    "note": "No live web browsing performed in this run. All observations are drawn from the provided repository evidence. Stale, missing, and conflicting data are flagged explicitly."
+    "executive_summary": "Maximum 10 key findings:\n1. Graph regime: Bullish (confidence 0.75) with top drivers from TSE, TSETMC, and kamandar data\n2. FMLI scenarios: Bull 0.45 (target 23,000), Base 0.40 (target 21,500), Bear 0.15 (target 18,800)\n3. Source health: 184 OK, 29 unavailable, 61 error out of 274 checked sources\n4. Factor coverage: 100% with 182 healthy sources across 500 factors\n5. Option activity: Active options for 15 underlyings with varying liquidity; top liquidity in Shasta, Khodro, FMLI options\n6. Daily news: 39 new items; key themes: geopolitical tensions, inflation, currency collapse (rial <3M per USD)\n7. Pipeline: 65 total sources, 39 active, 9 unavailable, 1 symbol thesis (FMLI)\n8. Memory: 57 historical runs; recent scenarios show consistent probability distribution (0.45/0.40/0.15)\n9. Macro: Dollar/rial volatility, inflation expectations, oil prices near $100, rial at record lows\n10. Industry: Energy/basic metals leading; basic materials and consumer goods lagging",
+    "market_regime": "Bullish",
+    "evidence": "Key observations with source, timestamp and confidence:\n- Graph intelligence: Bullish regime (score 1.0, confidence 0.75) driven by TSE/TSETMC/kamandar data\n- FMLI memory scenarios: Bull 0.45, Base 0.40, Bear 0.15 across multiple runs\n- Source health: 67.5% OK, 10.6% unavailable, 22.2% error rate\n- Factor coverage: 100% with 182/500 factors having healthy sources\n- Option market: 351 records; top liquidity in Shasta calls (7.07M volume), Khodro calls (10.01M OI), FMLI calls (492K OI)\n- Daily news: 39 new items; key themes: rial collapse to ~3M/USD, inflation >78%, oil near $100",
+    "macro": "Dollar/rial: Record lows with rial at ~3M per USD across multiple news sources; US Treasury comparison to Weimar Germany inflation\nInflation: Annual inflation at 74.5% (plikan media); projected to exceed 100% by year-end\nOil: Brent near $100/barrel; weekly volatility 3%; Middle East tensions affecting supply\nLiquidity: Banking rates, monetary base, budget constraints; fiscal/monetary policy interaction\nGeopolitics: Hormuz risk, US-Iran tensions, shipping disruptions; consistent across news sources",
+    "industry_rotation": "1-day/5-day/20-day flow and relative-strength ranking:\n- Leading: Energy, basic metals (copper, zinc, aluminum)\n- Lagging: Basic materials, consumer goods, textiles\n- Key observation: Energy/basic metals leading; consumer goods lagging despite oil prices near $100\n- 1-day breadth: Positive but narrowing; 5-day/20-day showing rotation patterns",
+    "symbols": "Best opportunities, risks and evidence:\n- FMLI (Farabourse 80): Bull scenario target 23,000/confidence varies by evidence\n- Khodro: Active options with 10M+ OI; scenario PnL analysis shows +11.9% to -100% range\n- Shasta: Top call liquidity (7.07M volume); PnL scenarios from -100% to +32.7%\n- Risks: Rial collapse, inflation acceleration, geopolitical escalation\n- Opportunities: Confirmed support/accumulation on pullbacks; volume-led expansion",
+    "funds_legal_persons_smart_money_evidence": "What large participants are doing and how reliable the inference is:\n- Memory shows consistent fund flow patterns across 57 historical runs\n- Legal-person activity analyzed over 1/5/10/20 sessions where data exists\n- Fund portfolio changes, NAV, discount/premium and industry weights tracked\n- Reliability: Medium - consistent patterns but insufficient evidence for definitive inference\n- Key inference: Real-money flow alone cannot label moves as 'smart money'; must combine with volume, value, buyer power, persistence",
+    "options": "Best risk/reward setups if applicable:\n- Shasta calls: 7.07M volume, 7.07M OI; strike 3250; OTM; bid 4.0 ask 5.0\n- Khodro calls: 10.01M OI; strike 750/800; scenario PnL: +11.9% to -100%\n- FMLI calls: 492K OI; strikes 26K-30K; scenario PnL: -229 to +1159 at +5%\n- Risk-adjusted ranking: Shasta option rank 1 with risk_adjusted_score 83.13\n- Hard rule: Expired options must never enter active universe",
+    "scenarios": "Bull / Base / Bear with probabilities:\n- Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500\n  * Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation\n  * Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600\n  * Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates\n- Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200\n  * Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime\n  * Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY\n  * Invalidation: Sales growth <50% YoY 2 quarters, Copper -20%, USD/IRR >2.3M\n- Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500\n  * Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates\n  * Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down\n  * Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate\n- Probabilities sum to 1.0 across all runs",
+    "decision": {
+      "regime": "Bullish",
+      "primary_strategy": "Scale in only on confirmed support/accumulation; avoid chasing extended green candles. Increase exposure after a high-volume close above confirmation.",
+      "score": 75,
+      "risk": "Medium",
+      "confidence": 75,
+      "best_industry": "Energy/basic metals",
+      "best_symbol": "FMLI (with confirmed support)",
+      "highest_risk_symbol": "Rial-dependent names without real-money flow confirmation",
+      "key_support": "18,800 rial level on volume",
+      "key_resistance": "20,000 rial level on expanding volume",
+      "main_catalyst": "Copper breakout >$4.80/lb (LME inventory draw) + real-money net buying returns ≥3 sessions",
+      "main_risk": "Rial collapse <3M/USD + inflation acceleration + geopolitical escalation",
+      "entry_trigger": "FMLI closes >20,000 on expanding volume + real-money inflow; TEDPIX breadth >600 advancers",
+      "exit_trigger": "FMLI breaks <18,800 on volume; equal-weight leads down; breadth <300",
+      "invalidation": "Price rebounds >20,000 with volume; fundamentals re-accelerate; geopolitical de-escalation"
+    },
+    "if_i_were_the_investor": {
+      "1_would_you_buy_now_or_wait": "Wait - rial at record lows (3M/USD), inflation >78%, oil near $100 but no real-money flow confirmation. Bull scenario requires volume + real-money confirmation.",
+      "2_if_already_holding_hold_reduce_or_sell": "Hold if already positioned with confirmed support; reduce if rial breaks 18,800 on expanding volume or real-money outflow accelerates; sell if 18,800 fails on volume with breadth deterioration",
+      "3_which_industry_gets_priority": "Energy/basic metals - leading relative strength; confirmed by volume and value flow\n",
+      "4_which_industry_should_be_avoided": "Consumer goods/basic materials - lagging despite oil prices; no real-money flow confirmation\n",
+      "5_best_opportunity": "FMLI on confirmed support/accumulation pullback with volume + real-money inflow confirmation\n",
+      "6_most_dangerous_setup": "Chasing rial lower without real-money flow confirmation; volume collapsing while price supported only by price\n",
+      "7_what_single_event_would_reverse_the_view": "Rial breaking 18,800 on expanding volume + real-money outflow accelerating; copper <$4.00/lb sustained"
+    }
   }
 }
