@@ -3,40 +3,228 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "executive_summary": "Maximum 10 key findings:\n1. Graph regime: Bullish (confidence 0.75) with top drivers from TSE, TSETMC, and kamandar data\n2. FMLI scenarios: Bull 0.45 (target 23,000), Base 0.40 (target 21,500), Bear 0.15 (target 18,800)\n3. Source health: 184 OK, 29 unavailable, 61 error out of 274 checked sources\n4. Factor coverage: 100% with 182 healthy sources across 500 factors\n5. Option activity: Active options for 15 underlyings with varying liquidity; top liquidity in Shasta, Khodro, FMLI options\n6. Daily news: 39 new items; key themes: geopolitical tensions, inflation, currency collapse (rial <3M per USD)\n7. Pipeline: 65 total sources, 39 active, 9 unavailable, 1 symbol thesis (FMLI)\n8. Memory: 57 historical runs; recent scenarios show consistent probability distribution (0.45/0.40/0.15)\n9. Macro: Dollar/rial volatility, inflation expectations, oil prices near $100, rial at record lows\n10. Industry: Energy/basic metals leading; basic materials and consumer goods lagging",
-    "market_regime": "Bullish",
-    "evidence": "Key observations with source, timestamp and confidence:\n- Graph intelligence: Bullish regime (score 1.0, confidence 0.75) driven by TSE/TSETMC/kamandar data\n- FMLI memory scenarios: Bull 0.45, Base 0.40, Bear 0.15 across multiple runs\n- Source health: 67.5% OK, 10.6% unavailable, 22.2% error rate\n- Factor coverage: 100% with 182/500 factors having healthy sources\n- Option market: 351 records; top liquidity in Shasta calls (7.07M volume), Khodro calls (10.01M OI), FMLI calls (492K OI)\n- Daily news: 39 new items; key themes: rial collapse to ~3M/USD, inflation >78%, oil near $100",
-    "macro": "Dollar/rial: Record lows with rial at ~3M per USD across multiple news sources; US Treasury comparison to Weimar Germany inflation\nInflation: Annual inflation at 74.5% (plikan media); projected to exceed 100% by year-end\nOil: Brent near $100/barrel; weekly volatility 3%; Middle East tensions affecting supply\nLiquidity: Banking rates, monetary base, budget constraints; fiscal/monetary policy interaction\nGeopolitics: Hormuz risk, US-Iran tensions, shipping disruptions; consistent across news sources",
-    "industry_rotation": "1-day/5-day/20-day flow and relative-strength ranking:\n- Leading: Energy, basic metals (copper, zinc, aluminum)\n- Lagging: Basic materials, consumer goods, textiles\n- Key observation: Energy/basic metals leading; consumer goods lagging despite oil prices near $100\n- 1-day breadth: Positive but narrowing; 5-day/20-day showing rotation patterns",
-    "symbols": "Best opportunities, risks and evidence:\n- FMLI (Farabourse 80): Bull scenario target 23,000/confidence varies by evidence\n- Khodro: Active options with 10M+ OI; scenario PnL analysis shows +11.9% to -100% range\n- Shasta: Top call liquidity (7.07M volume); PnL scenarios from -100% to +32.7%\n- Risks: Rial collapse, inflation acceleration, geopolitical escalation\n- Opportunities: Confirmed support/accumulation on pullbacks; volume-led expansion",
-    "funds_legal_persons_smart_money_evidence": "What large participants are doing and how reliable the inference is:\n- Memory shows consistent fund flow patterns across 57 historical runs\n- Legal-person activity analyzed over 1/5/10/20 sessions where data exists\n- Fund portfolio changes, NAV, discount/premium and industry weights tracked\n- Reliability: Medium - consistent patterns but insufficient evidence for definitive inference\n- Key inference: Real-money flow alone cannot label moves as 'smart money'; must combine with volume, value, buyer power, persistence",
-    "options": "Best risk/reward setups if applicable:\n- Shasta calls: 7.07M volume, 7.07M OI; strike 3250; OTM; bid 4.0 ask 5.0\n- Khodro calls: 10.01M OI; strike 750/800; scenario PnL: +11.9% to -100%\n- FMLI calls: 492K OI; strikes 26K-30K; scenario PnL: -229 to +1159 at +5%\n- Risk-adjusted ranking: Shasta option rank 1 with risk_adjusted_score 83.13\n- Hard rule: Expired options must never enter active universe",
-    "scenarios": "Bull / Base / Bear with probabilities:\n- Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500\n  * Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation\n  * Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600\n  * Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates\n- Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200\n  * Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime\n  * Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY\n  * Invalidation: Sales growth <50% YoY 2 quarters, Copper -20%, USD/IRR >2.3M\n- Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500\n  * Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates\n  * Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down\n  * Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate\n- Probabilities sum to 1.0 across all runs",
-    "decision": {
-      "regime": "Bullish",
-      "primary_strategy": "Scale in only on confirmed support/accumulation; avoid chasing extended green candles. Increase exposure after a high-volume close above confirmation.",
-      "score": 75,
-      "risk": "Medium",
-      "confidence": 75,
-      "best_industry": "Energy/basic metals",
-      "best_symbol": "FMLI (with confirmed support)",
-      "highest_risk_symbol": "Rial-dependent names without real-money flow confirmation",
-      "key_support": "18,800 rial level on volume",
-      "key_resistance": "20,000 rial level on expanding volume",
-      "main_catalyst": "Copper breakout >$4.80/lb (LME inventory draw) + real-money net buying returns ≥3 sessions",
-      "main_risk": "Rial collapse <3M/USD + inflation acceleration + geopolitical escalation",
-      "entry_trigger": "FMLI closes >20,000 on expanding volume + real-money inflow; TEDPIX breadth >600 advancers",
-      "exit_trigger": "FMLI breaks <18,800 on volume; equal-weight leads down; breadth <300",
-      "invalidation": "Price rebounds >20,000 with volume; fundamentals re-accelerate; geopolitical de-escalation"
+    "agent": "BabiMind Web Research & Decision Agent",
+    "pipeline_version": "1.7",
+    "as_of_utc": "2026-11-30T20:39:44Z",
+    "persian_session": "1405-09-09 (9 آذر 1405)",
+    "run_status": "PARTIAL — several critical layers unavailable; decision downgraded accordingly",
+    "executive_summary": [
+      "Observed bull regime: TEDPIX closed 9,221,959 (+1.69%) on 9 آذر 1405 (Kamandar market-report, collected 2026-11-30T20:28:50Z) after 9,068,859 (+1.90%) on 8 آذر — five straight up sessions since 30 آبان.",
+      "Breadth strongly positive: 427 advancers / 179 decliners / 8 unchanged (total 614) in Kamandar indices pulse (20:30:47Z) 🟢 — but one memory run flagged a 561/561 reading as a probable parser error, so treat exact breadth as 🟡.",
+      "Large caps lead: cap-weighted +1.90% vs equal-weight +1.11%; شاخص 30 شركت بزرگ +2.21% and 50 فعالتر +2.12% (Kamandar indices 20:30:47Z). Leadership is concentrated, not fully broad-based.",
+      "FMLI (فملی) trades ~27,410–27,765 (Kamandar stocks 20:32Z; BRS option underlying_price 27,765). The stored symbol thesis price map (risk 18,800 / targets 20,500–23,000) is STALE and must be recalibrated before use 🔴.",
+      "CRITICAL DATA GAP: no Client-Type real/legal money-flow values were extracted this run; the FMLI thesis explicitly requires ≥3 sessions of real-money inflow to confirm — that confirmation is currently UNOBSERVED.",
+      "Macro is only partially observable: no live USD/gold/coin/rate prints (CBI reachable but no values pulled); Statistical Center of Iran, Codal, IFB, IME all unavailable this run.",
+      "Oil (news, 🟡): Brent ~$91–96 heading for ~20% November loss (first monthly decline since June) as Middle East exports continue; OPEC+ deferred its 2027 production decision — net read-through to refineries/petrochem is mixed, not one-way bullish.",
+      "Geopolitics (news, 🟡/🔴 conflicting): active US–Iran strikes coexist with Qatar/Hormuz reopening diplomacy; Pezeshkian frames conditions as 'full-scale' economic war with trade down 25–35% and a hinted gasoline hike (inflation/rate risk).",
+      "Options structure is rich but IV/Greeks are only partially available (BRS subset 351/1520 with Greeks; no synchronized quote timestamp) — usable for OI/liquidity structure, not for final Greek ranking.",
+      "Model integrity: forecasting and decision engines report status 'not_connected'; graph regime is 'bullish' (score 1.0, confidence 0.75) but its top drivers are code/config nodes, not market fundamentals — low evidentiary weight."
+    ],
+    "market_regime": "Bull (large-cap-led risk-on) / Transition risk if breadth or real-money flow fails to confirm",
+    "evidence": [
+      {
+        "observation": "TEDPIX 9,221,959 +1.69% (9 آذر close); prior 9,068,859 +1.90% (8 آذر)",
+        "source": "Kamandar market-report (kamandar.ir/market-report)",
+        "timestamp": "2026-11-30T20:28:50Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Equal-weight 2,698,645 +1.11%; cap-weighted +1.90%; 30-large +2.21%; 50-active +2.12%",
+        "source": "Kamandar indices (kamandar.ir/app/market/indices)",
+        "timestamp": "2026-11-30T20:30:47Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Breadth 427+/179-/8 flat (n=614); queues 184 buy / 184 sell",
+        "source": "Kamandar indices pulse",
+        "timestamp": "2026-11-30T20:30:47Z",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "FMLI last ~27,410 (+2.97%); intraday 27,580 (+0.62%)",
+        "source": "Kamandar stocks / dashboard",
+        "timestamp": "2026-11-30T20:32:00Z",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "FMLI option underlying_price 27,765; call OI concentrated 24,000–30,000 strikes",
+        "source": "BRS options snapshot (data/raw/brs_options_snapshot.json)",
+        "timestamp": "2026-11-30T20:38:38Z",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "No Client-Type real/legal flow values extracted",
+        "source": "babimind_pipeline / memory data_gaps",
+        "timestamp": "2026-11-30T20:39Z",
+        "confidence": "🔴"
+      },
+      {
+        "observation": "Forecasting & Decision engines 'not_connected'",
+        "source": "reports/babimind_model_stage_status.json",
+        "timestamp": "2026-11-30T20:39:33Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Graph regime bullish, score 1.0, conf 0.75; drivers are code/config nodes",
+        "source": "reports/babimind_graph.json",
+        "timestamp": "2026-11-30T20:39:33Z",
+        "confidence": "🟡"
+      }
+    ],
+    "macro": {
+      "usd_rial": "NOT OBSERVED this run (no live print) — missing is not zero",
+      "gold_coin": "NOT OBSERVED (no live print)",
+      "rates_liquidity": "NOT OBSERVED (CBI reachable, no values pulled)",
+      "inflation": "Pezeshkian gasoline-hike hint = upside inflation risk (news, 🟡)",
+      "oil": "Brent ~$91–96, ~-20% Nov (first monthly loss since June); OPEC+ delayed 2027 decision (news, 🟡)",
+      "policy": "FX/fiscal policy unquantified; 'economic war' + sanctions + trade -25–35% (news, 🟡)"
     },
-    "if_i_were_the_investor": {
-      "1_would_you_buy_now_or_wait": "Wait - rial at record lows (3M/USD), inflation >78%, oil near $100 but no real-money flow confirmation. Bull scenario requires volume + real-money confirmation.",
-      "2_if_already_holding_hold_reduce_or_sell": "Hold if already positioned with confirmed support; reduce if rial breaks 18,800 on expanding volume or real-money outflow accelerates; sell if 18,800 fails on volume with breadth deterioration",
-      "3_which_industry_gets_priority": "Energy/basic metals - leading relative strength; confirmed by volume and value flow\n",
-      "4_which_industry_should_be_avoided": "Consumer goods/basic materials - lagging despite oil prices; no real-money flow confirmation\n",
-      "5_best_opportunity": "FMLI on confirmed support/accumulation pullback with volume + real-money inflow confirmation\n",
-      "6_most_dangerous_setup": "Chasing rial lower without real-money flow confirmation; volume collapsing while price supported only by price\n",
-      "7_what_single_event_would_reverse_the_view": "Rial breaking 18,800 on expanding volume + real-money outflow accelerating; copper <$4.00/lb sustained"
+    "industry_rotation": {
+      "one_day_top": [
+        "محصولات کامپيوتری +2.99%",
+        "چرمی +2.98%",
+        "انتشار و چاپ +2.98%",
+        "ذغال سنگ +2.97%",
+        "فنی مهندسی +2.96%",
+        "فلزات اساسي +2.75%",
+        "كانه فلزي +2.64%"
+      ],
+      "one_day_weak": [
+        "هتل و رستوران -2.96%",
+        "چوب -2.89%",
+        "منسوجات -2.10%",
+        "مواد دارويي -1.36%"
+      ],
+      "five_day_flow": "NOT AVAILABLE (data gap)",
+      "twenty_day_flow": "NOT AVAILABLE (data gap)",
+      "relative_strength_note": "Metals/mining and large-cap banks/brokers leading today; RS ranking over 5/20d cannot be computed without the flow series."
+    },
+    "symbols": {
+      "best_opportunity_candidate": "فملی (FMLI) — fundamentals strong (Q1 EPS 691 rial, +262% YoY profit, +183% revenue) and price in uptrend, BUT entry must await real-money flow confirmation and thesis recalibration.",
+      "supportive_leaders": [
+        "فولاد",
+        "وبملت",
+        "وتجارت",
+        "شبندر",
+        "شپنا"
+      ],
+      "highest_risk_setup": "Chasing extended large-cap leaders (e.g., فملی, فولاد) after a multi-day run with NO flow confirmation and STALE thesis levels — distribution risk if price rises while real-money flow deteriorates.",
+      "weak_sectors_to_avoid_now": [
+        "هتل و رستوران",
+        "منسوجات",
+        "مواد دارويي"
+      ],
+      "note": "Symbol selection is evidence-limited; no live order-book/Client-Type verification was possible this run."
+    },
+    "funds_legal_whales": {
+      "what_large_participants_are_doing": "UNOBSERVED — Client-Type (حقیقی/قانونی) values not extracted; no fund portfolio/NAV changes pulled.",
+      "reliability": "🔴 low — cannot label any move as smart-money from available data; TSETMC Funds/Client-Type endpoints returned but values not parsed into this run."
+    },
+    "options": {
+      "structure": "FMLI calls OI-heavy at 24k–30k strikes; ضملی1005 (26000) OI≈106,602, delta≈0.70, IV≈0.68; ضملی1004 (24000) delta≈0.83. خودرو/وبملت/شستا chains most liquid by volume.",
+      "hard_rules_applied": "Expired contracts excluded; no Greek/IV ranking treated as a trade signal (no synchronized quote timestamp).",
+      "best_rr_candidate": "Only AFTER spot confirms direction: prefer liquid, moderate-IV calls (e.g., FMLI 26000/28000) over high-IV lottery calls; size by spread liquidity.",
+      "warning": "No IV/Greeks for the full universe; do not buy high-IV calls solely on a bullish copper/oil narrative."
+    },
+    "scenarios": {
+      "probabilities_sum": 1.0,
+      "bull": {
+        "prob": 0.4,
+        "catalysts": [
+          "Real-money inflow returns ≥3 sessions",
+          "TEDPIX holds >9,221,959 and breadth >500",
+          "Oil stabilizes >$95 / metals firm"
+        ],
+        "confirmation": [
+          "Cap-weighted and equal-weight both up with expanding value",
+          "FMLI holds >27,400 on volume"
+        ],
+        "invalidation": [
+          "Close <8,898,506 (7 آذر support)",
+          "Real-money outflow accelerates"
+        ],
+        "target": "TEDPIX new highs; FMLI thesis recalibrated upward only after flow confirms"
+      },
+      "base": {
+        "prob": 0.45,
+        "catalysts": [
+          "Breadth stays positive but large-cap-led",
+          "Oil choppy $88–98",
+          "Managed geopolitics"
+        ],
+        "confirmation": [
+          "TEDPIX oscillates 8,898,506–9,221,959",
+          "Equal-weight lags but stays positive"
+        ],
+        "invalidation": [
+          "Break <8,673,662",
+          "Breadth <300"
+        ],
+        "target": "Range continuation"
+      },
+      "bear": {
+        "prob": 0.15,
+        "catalysts": [
+          "US–Iran escalation / Hormuz disruption then oil spike fading into demand fear",
+          "Gasoline hike → inflation → liquidity tightening",
+          "Real-money outflow + large-cap distribution"
+        ],
+        "confirmation": [
+          "Close <8,898,506 with rising sell queues",
+          "Equal-weight turns negative"
+        ],
+        "invalidation": [
+          "Reclaim >9,221,959 with volume + flow"
+        ],
+        "target": "TEDPIX toward 8,673,662 then 8,513,669"
+      }
+    },
+    "decision": {
+      "regime": "Bull (large-cap-led) with unconfirmed flow",
+      "primary_strategy": "🟡 WAIT",
+      "score": "60/100",
+      "risk": "Medium-High",
+      "confidence": "/100 confidence = 45",
+      "best_industry": "فلزات اساسي / كانه فلزي (metals & mining) — leading today, commodity-supported",
+      "best_symbol": "فملی (FMLI) — pending flow confirmation & thesis recalibration",
+      "highest_risk_symbol": "فملی / فولاد if chased without flow confirmation (extended + stale thesis)",
+      "key_support": "TEDPIX 8,898,506 (7 آذر close); below that 8,673,662",
+      "key_resistance": "TEDPIX 9,221,959 (latest high, 9 آذر)",
+      "main_catalyst": "Return of ≥3 sessions of real-money net inflow + oil/metals stability",
+      "main_risk": "No flow confirmation + stale FMLI thesis + FX/inflation shock (gasoline hike) + decision/forecasting engines not connected",
+      "entry_trigger": "IF TEDPIX closes >9,221,959 on expanding value AND breadth >500 AND real-money inflow ≥3 sessions → THEN stage-in BUY on confirmed support (FMLI hold >27,400)",
+      "exit_trigger": "IF close <8,898,506 with accelerating real-money outflow AND equal-weight negative → THEN reduce risk / stop new buying",
+      "invalidation": "Break and hold <8,673,662, or FMLI loses leadership while breadth stays healthy (thesis downgrade), or a US–Iran kinetic/Hormuz shock with oil spike then demand collapse"
+    },
+    "if_i_were_investor": {
+      "1_buy_now_or_wait": "WAIT — bullish tape but the thesis-required real-money flow confirmation is unobserved and model engines are not connected.",
+      "2_if_holding_hold_reduce_sell": "HOLD with a structure-based stop just below the last breakout/support (not a fixed %); REDUCE if price rises while real-money flow deteriorates (distribution).",
+      "3_industry_priority": "Metals & mining (فلزات اساسي / كانه فلزي) and large liquid commodity leaders.",
+      "4_industry_avoid": "هتل و رستوران، منسوجات، مواد دارويي (weak today, no catalyst).",
+      "5_best_opportunity": "FMLI accumulation ONLY after flow confirms and thesis price map is recalibrated to current ~27,500 levels.",
+      "6_most_dangerous_setup": "Chasing extended large-cap leaders with no flow data and a stale (18,800-risk) thesis — high distribution risk.",
+      "7_single_event_reverse_view": "A confirmed close below TEDPIX 8,898,506 on accelerating real-money outflow (or a US–Iran/Hormuz shock) would flip the bullish view to defensive."
+    },
+    "conditional_playbook": [
+      "IF resistance (9,221,959) breaks + value expands + real-money inflow persists ≥3 sessions → THEN raise bullish confidence and consider staged entry.",
+      "IF support (8,898,506) breaks + outflow accelerates + equal-weight turns negative → THEN stop new buying and reduce risk.",
+      "IF FMLI price makes new highs but Client-Type flow is negative → THEN treat as distribution, do not add."
+    ],
+    "data_integrity": {
+      "missing_is_not_zero": true,
+      "coverage": "38/65 data sources active; 10 unavailable; news 74/97 ok; options partial (Greeks/IV incomplete); finpy market_watch timed out.",
+      "key_gaps": [
+        "Client-Type real/legal flow",
+        "live USD/gold/coin/rates",
+        "5d/20d industry flow & RS",
+        "Codal/IFB/IME/Statistical Center",
+        "global_market_snapshot pending",
+        "forecasting & decision engines not_connected",
+        "stale FMLI thesis price map",
+        "breadth parser-conflict (427/179 vs 561/561)"
+      ],
+      "source_conflicts": "Multiple intraday TEDPIX snapshots (9,068,859 / 9,182,182 / 9,221,959) reflect different collection times, not data errors; FMLI thesis levels conflict with current price (stale).",
+      "disclaimer": "Decision support only; not a guarantee of returns; no fabricated values; WAIT preferred where evidence/RR is inadequate."
     }
   }
 }

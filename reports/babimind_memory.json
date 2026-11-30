@@ -3598,7 +3598,70 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "07dca6435789eb47c60d"
+    },
+    {
+      "timestamp": "2026-11-30T20:40:19.621978+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "probabilities_sum": 1.0,
+        "bull": {
+          "prob": 0.4,
+          "catalysts": [
+            "Real-money inflow returns ≥3 sessions",
+            "TEDPIX holds >9,221,959 and breadth >500",
+            "Oil stabilizes >$95 / metals firm"
+          ],
+          "confirmation": [
+            "Cap-weighted and equal-weight both up with expanding value",
+            "FMLI holds >27,400 on volume"
+          ],
+          "invalidation": [
+            "Close <8,898,506 (7 آذر support)",
+            "Real-money outflow accelerates"
+          ],
+          "target": "TEDPIX new highs; FMLI thesis recalibrated upward only after flow confirms"
+        },
+        "base": {
+          "prob": 0.45,
+          "catalysts": [
+            "Breadth stays positive but large-cap-led",
+            "Oil choppy $88–98",
+            "Managed geopolitics"
+          ],
+          "confirmation": [
+            "TEDPIX oscillates 8,898,506–9,221,959",
+            "Equal-weight lags but stays positive"
+          ],
+          "invalidation": [
+            "Break <8,673,662",
+            "Breadth <300"
+          ],
+          "target": "Range continuation"
+        },
+        "bear": {
+          "prob": 0.15,
+          "catalysts": [
+            "US–Iran escalation / Hormuz disruption then oil spike fading into demand fear",
+            "Gasoline hike → inflation → liquidity tightening",
+            "Real-money outflow + large-cap distribution"
+          ],
+          "confirmation": [
+            "Close <8,898,506 with rising sell queues",
+            "Equal-weight turns negative"
+          ],
+          "invalidation": [
+            "Reclaim >9,221,959 with volume + flow"
+          ],
+          "target": "TEDPIX toward 8,673,662 then 8,513,669"
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "381f065e46b57b1f7430"
     }
   ],
-  "updated_at": "2026-11-30T16:08:06.469164+00:00"
+  "updated_at": "2026-11-30T20:40:19.625917+00:00"
 }
