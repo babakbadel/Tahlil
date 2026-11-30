@@ -3,228 +3,725 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "agent": "BabiMind Web Research & Decision Agent",
+    "model": "BabiMind",
     "pipeline_version": "1.7",
-    "as_of_utc": "2026-11-30T20:39:44Z",
-    "persian_session": "1405-09-09 (9 آذر 1405)",
-    "run_status": "PARTIAL — several critical layers unavailable; decision downgraded accordingly",
-    "executive_summary": [
-      "Observed bull regime: TEDPIX closed 9,221,959 (+1.69%) on 9 آذر 1405 (Kamandar market-report, collected 2026-11-30T20:28:50Z) after 9,068,859 (+1.90%) on 8 آذر — five straight up sessions since 30 آبان.",
-      "Breadth strongly positive: 427 advancers / 179 decliners / 8 unchanged (total 614) in Kamandar indices pulse (20:30:47Z) 🟢 — but one memory run flagged a 561/561 reading as a probable parser error, so treat exact breadth as 🟡.",
-      "Large caps lead: cap-weighted +1.90% vs equal-weight +1.11%; شاخص 30 شركت بزرگ +2.21% and 50 فعالتر +2.12% (Kamandar indices 20:30:47Z). Leadership is concentrated, not fully broad-based.",
-      "FMLI (فملی) trades ~27,410–27,765 (Kamandar stocks 20:32Z; BRS option underlying_price 27,765). The stored symbol thesis price map (risk 18,800 / targets 20,500–23,000) is STALE and must be recalibrated before use 🔴.",
-      "CRITICAL DATA GAP: no Client-Type real/legal money-flow values were extracted this run; the FMLI thesis explicitly requires ≥3 sessions of real-money inflow to confirm — that confirmation is currently UNOBSERVED.",
-      "Macro is only partially observable: no live USD/gold/coin/rate prints (CBI reachable but no values pulled); Statistical Center of Iran, Codal, IFB, IME all unavailable this run.",
-      "Oil (news, 🟡): Brent ~$91–96 heading for ~20% November loss (first monthly decline since June) as Middle East exports continue; OPEC+ deferred its 2027 production decision — net read-through to refineries/petrochem is mixed, not one-way bullish.",
-      "Geopolitics (news, 🟡/🔴 conflicting): active US–Iran strikes coexist with Qatar/Hormuz reopening diplomacy; Pezeshkian frames conditions as 'full-scale' economic war with trade down 25–35% and a hinted gasoline hike (inflation/rate risk).",
-      "Options structure is rich but IV/Greeks are only partially available (BRS subset 351/1520 with Greeks; no synchronized quote timestamp) — usable for OI/liquidity structure, not for final Greek ranking.",
-      "Model integrity: forecasting and decision engines report status 'not_connected'; graph regime is 'bullish' (score 1.0, confidence 0.75) but its top drivers are code/config nodes, not market fundamentals — low evidentiary weight."
+    "generated_at": "2026-11-30T22:38:01.072388+00:00",
+    "stages": [
+      "health",
+      "content",
+      "freshness",
+      "confidence",
+      "fallback",
+      "signal_weight",
+      "graph_intelligence",
+      "symbol_thesis",
+      "money_migration"
     ],
-    "market_regime": "Bull (large-cap-led risk-on) / Transition risk if breadth or real-money flow fails to confirm",
-    "evidence": [
-      {
-        "observation": "TEDPIX 9,221,959 +1.69% (9 آذر close); prior 9,068,859 +1.90% (8 آذر)",
-        "source": "Kamandar market-report (kamandar.ir/market-report)",
-        "timestamp": "2026-11-30T20:28:50Z",
-        "confidence": "🟢"
+    "missing_data_policy": "SKIP_CURRENT_RUN_AND_RETRY_NEXT_RUN",
+    "execution": {
+      "max_workers": 24,
+      "default_timeout_seconds": 3,
+      "total_deadline_seconds": 30,
+      "elapsed_seconds": 17.53
+    },
+    "summary": {
+      "total_sources": 65,
+      "active_sources": 39,
+      "unavailable_sources": 9,
+      "symbol_theses": 1
+    },
+    "graph_intelligence": {
+      "model": "BabiMind",
+      "component": "Graph Intelligence",
+      "generated_at": "2026-11-30T22:37:42.931313+00:00",
+      "graph_available": true,
+      "graph_snapshot_id": "20261130T223742Z",
+      "graph_score": 1,
+      "graph_confidence": 0.75,
+      "graph_regime": "bullish",
+      "graph_top_drivers": [
+        {
+          "source": "github_workflows_tse_market_options_market_options_steps",
+          "target": "github_workflows_tse_market_options_steps_name",
+          "contribution": 0.75
+        },
+        {
+          "source": "github_workflows_tse_market_options_steps_with",
+          "target": "github_workflows_tse_market_options_with_python_version",
+          "contribution": 0.75
+        },
+        {
+          "source": "config_babimind_intermarket_marks_sources",
+          "target": "config_babimind_intermarket_marks_sources_work",
+          "contribution": 0.75
+        },
+        {
+          "source": "realtime_api_websocket_market",
+          "target": "websocket",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_data_finpy_tse_adapter_get_market_watch",
+          "target": "app_data_finpy_tse_adapter_records",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_data_finpy_tse_adapter_get_usd_rial",
+          "target": "app_data_finpy_tse_adapter_records",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_intermarket_model_evaluate",
+          "target": "app_intermarket_model_weighted_signal_score",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_intermarket_model_marks_second_level_gate",
+          "target": "app_intermarket_model_clamp",
+          "contribution": 0.75
+        }
+      ],
+      "graph_risk_drivers": [
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_parse_overview",
+          "contribution": 0.0017
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_extract_metrics",
+          "contribution": 0.0025
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_fetch",
+          "contribution": 0.0025
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_normalize_url",
+          "contribution": 0.0036
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_normalize_url",
+          "contribution": 0.0036
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_parse_page",
+          "contribution": 0.0051
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_clean",
+          "contribution": 0.0051
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_fetch",
+          "contribution": 0.0073
+        }
+      ],
+      "edges_used": 409,
+      "correlation_penalty": 0.4275,
+      "missing_data_policy": "MISSING_IS_NOT_ZERO"
+    },
+    "symbol_theses": {
+      "version": 1,
+      "updated_at": "2026-09-04",
+      "symbols": {
+        "فملی": {
+          "symbol": "فملی",
+          "thesis": "operating-leverage-plus-flow-regime",
+          "core_hypothesis": "The non-obvious edge is not simply higher copper prices; it is the combination of strong sales growth, volume-led expansion, copper-price sensitivity, and leadership in a broad market risk-on regime. A pullback after a leader day can be accumulation rather than weakness, but only if price/volume and real-money flow confirm it.",
+          "observed_facts": {
+            "sales_1405_05_million_rial": 663951296,
+            "sales_ytd_1405_05_million_rial": 2475226320,
+            "q1_eps_rial": 691,
+            "q1_profit_growth_yoy_pct": 262,
+            "q1_operating_revenue_growth_yoy_pct": 183,
+            "q1_gross_profit_growth_yoy_pct": 247,
+            "price_1405_06_04_rial": 19950
+          },
+          "hidden_signal": {
+            "name": "volume_quality_not_price_headline",
+            "logic": "Prioritize sales-volume effect over headline copper-price narratives. If revenue accelerates while volume contribution dominates, the thesis is stronger and less dependent on a single commodity-price spike.",
+            "confirmation": [
+              "monthly sales keeps setting higher highs",
+              "production/sales volume remains firm",
+              "realized copper price stays supportive",
+              "market share/leadership persists",
+              "price advances with improving turnover rather than only gap-up behavior"
+            ],
+            "invalidation": [
+              "sales growth rolls over for two consecutive releases",
+              "volume falls while revenue is supported only by price",
+              "copper price breaks down materially and remains weak",
+              "stock leadership disappears while market breadth remains healthy"
+            ]
+          },
+          "event_chain": [
+            "global copper supply disruption or tightness",
+            "higher copper benchmark",
+            "higher realized sales price / margins",
+            "higher FMLI earnings expectations",
+            "fund-flow rotation toward large liquid commodity leaders",
+            "technical breakout or continuation",
+            "option convexity increases demand for calls"
+          ],
+          "scenario_weights": {
+            "bull": 0.45,
+            "base": 0.4,
+            "bear": 0.15
+          },
+          "price_map_rial": {
+            "accumulation_zone": [
+              19400,
+              19800
+            ],
+            "confirmation": 20000,
+            "first_target": 20500,
+            "second_target": 21500,
+            "third_target": 23000,
+            "risk_line": 18800
+          },
+          "strategy": {
+            "stock": "Scale in only on confirmed support/accumulation; avoid chasing an extended green candle. Increase exposure after a high-volume close above confirmation.",
+            "option": "Use options only when spot confirms direction; prioritize delta, IV, theta, open-interest concentration and spread liquidity. Avoid buying high-IV calls solely because copper is bullish.",
+            "risk": "If 18800 fails on expanding volume, downgrade the thesis and reduce directional exposure. If price rises while real-money flow deteriorates sharply, treat the move as distribution risk."
+          },
+          "babimind_modules": [
+            "codal",
+            "market_data",
+            "commodity_copper",
+            "iran_fx",
+            "money_flow",
+            "price_action",
+            "technical",
+            "options_surface",
+            "game_theory",
+            "decision_model",
+            "dynamic_systems",
+            "graph_intelligence"
+          ]
+        }
       },
-      {
-        "observation": "Equal-weight 2,698,645 +1.11%; cap-weighted +1.90%; 30-large +2.21%; 50-active +2.12%",
-        "source": "Kamandar indices (kamandar.ir/app/market/indices)",
-        "timestamp": "2026-11-30T20:30:47Z",
-        "confidence": "🟢"
+      "money_migration": {
+        "available": true,
+        "path": "config/babimind_money_migration.yml",
+        "model": "seven_market_capital_migration",
+        "total_capital": 100,
+        "markets": [
+          "usd",
+          "gold",
+          "housing",
+          "auto",
+          "fixed_income",
+          "stocks",
+          "crypto"
+        ],
+        "source_text_sha256": "37220c03ca49031f19552017c17c67f5f503909390793a7746fa62bb69838655"
       },
-      {
-        "observation": "Breadth 427+/179-/8 flat (n=614); queues 184 buy / 184 sell",
-        "source": "Kamandar indices pulse",
-        "timestamp": "2026-11-30T20:30:47Z",
-        "confidence": "🟡"
-      },
-      {
-        "observation": "FMLI last ~27,410 (+2.97%); intraday 27,580 (+0.62%)",
-        "source": "Kamandar stocks / dashboard",
-        "timestamp": "2026-11-30T20:32:00Z",
-        "confidence": "🟡"
-      },
-      {
-        "observation": "FMLI option underlying_price 27,765; call OI concentrated 24,000–30,000 strikes",
-        "source": "BRS options snapshot (data/raw/brs_options_snapshot.json)",
-        "timestamp": "2026-11-30T20:38:38Z",
-        "confidence": "🟡"
-      },
-      {
-        "observation": "No Client-Type real/legal flow values extracted",
-        "source": "babimind_pipeline / memory data_gaps",
-        "timestamp": "2026-11-30T20:39Z",
-        "confidence": "🔴"
-      },
-      {
-        "observation": "Forecasting & Decision engines 'not_connected'",
-        "source": "reports/babimind_model_stage_status.json",
-        "timestamp": "2026-11-30T20:39:33Z",
-        "confidence": "🟢"
-      },
-      {
-        "observation": "Graph regime bullish, score 1.0, conf 0.75; drivers are code/config nodes",
-        "source": "reports/babimind_graph.json",
-        "timestamp": "2026-11-30T20:39:33Z",
-        "confidence": "🟡"
+      "kamandar_indices": {
+        "source": "kamandar",
+        "section": "indices",
+        "url": "https://kamandar.ir/app/market/indices",
+        "collected_at": "2026-11-30T22:27:36.413263+00:00",
+        "status": "ok",
+        "crawl": {
+          "recursive": true,
+          "same_domain_only": true,
+          "max_depth": 2,
+          "max_pages": 60,
+          "timeout_seconds": 20,
+          "errors": [],
+          "pages_fetched": 60,
+          "errors_count": 0,
+          "max_depth_reached": 1,
+          "urls_discovered": 60
+        },
+        "http_status": 200,
+        "content_type": "text/html",
+        "text_length": 11787,
+        "links_count": 116,
+        "links": [
+          {
+            "text": "ثبت‌نام رایگان",
+            "href": "/app/register",
+            "url": "https://kamandar.ir/app/register"
+          },
+          {
+            "text": "نمای کلی",
+            "href": "/app/market",
+            "url": "https://kamandar.ir/app/market"
+          },
+          {
+            "text": "نبض بازار",
+            "href": "/app/market/indices",
+            "url": "https://kamandar.ir/app/market/indices"
+          },
+          {
+            "text": "سهام",
+            "href": "/app/market/stocks",
+            "url": "https://kamandar.ir/app/market/stocks"
+          },
+          {
+            "text": "صندوق",
+            "href": "/app/market/funds",
+            "url": "https://kamandar.ir/app/market/funds"
+          },
+          {
+            "text": "اتاق تاکتیک",
+            "href": "/app/market/tactics",
+            "url": "https://kamandar.ir/app/market/tactics"
+          },
+          {
+            "text": "آپشن",
+            "href": "/app/market/options",
+            "url": "https://kamandar.ir/app/market/options"
+          },
+          {
+            "text": "سبدها",
+            "href": "/app/market/baskets",
+            "url": "https://kamandar.ir/app/market/baskets"
+          },
+          {
+            "text": "شاخص کل بورس",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84"
+          },
+          {
+            "text": "شاخص کل فرابورس ۸۰٬۳۳۵ ⁦+۱٫۵۷٪⁩ ⁦+۱٬۲۴۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B1%D8%B3"
+          },
+          {
+            "text": "شاخص کل (هم‌وزن) ۲٬۶۹۸٬۶۴۵ ⁦+۱٫۱۱٪⁩ ⁦+۲۹٬۶۵۵⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84%20(%D9%87%D9%85%20%D9%88%D8%B2%D9%86)"
+          },
+          {
+            "text": "شاخص قيمت(وزني-ارزشی) ۱٬۴۹۶٬۸۰۴ ⁦+۱٫۹۰٪⁩ ⁦+۲۷٬۹۷۵⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8A%D9%85%D8%AA(%D9%88%D8%B2%D9%86%D9%8A-%D8%A7%D8%B1%D8%B2%D8%B4%D9%8A)"
+          },
+          {
+            "text": "شاخص قيمت (هم‌وزن) ۱٬۲۶۰٬۴۴۲ ⁦+۱٫۱۱٪⁩ ⁦+۱۳٬۸۵۱⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8A%D9%85%D8%AA%20(%D9%87%D9%85%20%D9%88%D8%B2%D9%86)"
+          },
+          {
+            "text": "شاخص 30 شركت بزرگ ۶۰۵٬۷۳۵ ⁦+۲٫۲۱٪⁩ ⁦+۱۳٬۱۰۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%2030%20%D8%B4%D8%B1%D9%83%D8%AA%20%D8%A8%D8%B2%D8%B1%DA%AF"
+          },
+          {
+            "text": "شاخص50شركت فعالتر ۳۵۹٬۶۷۰ ⁦+۲٫۱۲٪⁩ ⁦+۷٬۴۵۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B550%D8%B4%D8%B1%D9%83%D8%AA%20%D9%81%D8%B9%D8%A7%D9%84%D8%AA%D8%B1"
+          },
+          {
+            "text": "شاخص آزاد شناور ۱۱٬۰۷۹٬۰۰۹ ⁦+۱٫۸۹٪⁩ ⁦+۲۰۵٬۰۷۲⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A2%D8%B2%D8%A7%D8%AF%20%D8%B4%D9%86%D8%A7%D9%88%D8%B1"
+          },
+          {
+            "text": "شاخص بازار اول ۷٬۲۹۰٬۲۵۳ ⁦+۱٫۹۰٪⁩ ⁦+۱۳۵٬۷۵۷⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%20%D8%A7%D9%88%D9%84"
+          },
+          {
+            "text": "شاخص بازار دوم ۱۶٬۵۱۳٬۵۶۳ ⁦+۱٫۹۲٪⁩ ⁦+۳۱۱٬۱۸۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%20%D8%AF%D9%88%D9%85"
+          },
+          {
+            "text": "شاخص صنعت ۸٬۹۴۱٬۱۰۸ ⁦+۱٫۹۱٪⁩ ⁦+۱۶۷٬۷۸۱⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%B5%D9%86%D8%B9%D8%AA"
+          },
+          {
+            "text": "شاخص اركان و نهادهاي مالي ۱٬۰۰۵ ⁦+۱٫۴۷٪⁩ ⁦+۱۵⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A7%D8%B1%D9%83%D8%A7%D9%86%20%D9%88%20%D9%86%D9%87%D8%A7%D8%AF%D9%87%D8%A7%D9%8A%20%D9%85%D8%A7%D9%84%D9%8A"
+          },
+          {
+            "text": "شاخص بازده نقدي قيمت ۳۶٬۸۳۹٬۷۶۶ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A8%D8%A7%D8%B2%D8%AF%D9%87%20%D9%86%D9%82%D8%AF%D9%8A%20%D9%82%D9%8I%D9%85%D8%AA"
+          },
+          {
+            "text": "شاخص جمع آوري،تصفيه و توزيع آب ۱۰۶ ⁦+۲٫۹۳٪⁩ ⁦+۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%AC%D9%85%D8%B9%20%D8%A2%D9%88%D8%B1%D9%8A%D8%8C%D8%AA%D8%B5%D9%81%D9%85%D9%85%D9%85%20%D9%88%20%D8%AA%D9%88%D8%B2%D9%8A%D8%B9%20%D8%A2%D8%A8"
+          },
+          {
+            "text": "شاخص چوب ۱٬۷۹۹ ⁦−۲٫۸۹٪⁩ ⁦−۵۴⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%86%D9%88%D8%A8"
+          },
+          {
+            "text": "شاخص دستگاه هاي برقي ۳۳۹ ⁦−۰٫۸۶٪⁩ ⁦−۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%20%D9%87%D8%A7%D9%8A%20%D8%A8%D8%B1%D9%82%D9%8A"
+          },
+          {
+            "text": "شاخص فني مهندسي ۱٬۵۶۸ ⁦+۲٫۳۵٪⁩ ⁦+۳۶⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%81%D9%86%D9%8A%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A"
+          },
+          {
+            "text": "شاخص قيمت 50 شركت ۳۲٬۱۷۴٬۸۸۴ ⁦+۱٫۳۰٪⁩ ⁦+۴۱۳٬۵۰۱⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8A%D9%85%D8%AA%2050%20%D8%B4%D8%B1%D9%83%D8%AA"
+          },
+          {
+            "text": "شاخص قيمت فرابورس ۱۵٬۵۵۱ ⁦+۱٫۵۷٪⁩ ⁦+۲۴۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8I%D9%85%D8%AA%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B1%D8%B3"
+          },
+          {
+            "text": "شاخص قيمت هم وزن فرابورس ۱۳۰٬۵۶۷ ⁦+۰٫۹۲٪⁩ ⁦+۱٬۱۹۲⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8I%D9%85%D8%AA%20%D9%87%D9%85%20%D9%88%D8%B2%D9%86%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B3"
+          },
+          {
+            "text": "شاخص كل هم وزن فرابورس ۵۰۶٬۳۲۳ ⁦+۰٫۹۲٪⁩ ⁦+۴٬۶۲۲⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%83%D9%84%20%D9%87%D9%85%20%D9%88%D8%B2%D9%86%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B3"
+          },
+          {
+            "text": "شاخص لاستيك ۸۸۲ ⁦+۱٫۲۸٪⁩ ⁦+۱۱⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%84%D8%A7%B3%D8%AA%D9%8A%D9%83"
+          },
+          {
+            "text": "شاخص ماشين آلات فرابورس ۴۳۵ ⁦+۲٫۸۶٪⁩ ⁦+۱۲⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%85%D8%A7%B4%D9%8A%D9%86%20%D8%A2%D9%84%D8%A7%D8%AA%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B3"
+          },
+          {
+            "text": "شاخص محصولات فلزي ۱۴۶ ⁦+۲٫۱۸٪⁩ ⁦+۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%D9%81%D9%84%D8%B2%D9%8A"
+          },
+          {
+            "text": "مشاهده همه",
+            "href": "/app/market/industries"
+          },
+          {
+            "text": "محصولات شيميايي حجم معاملات ۲٫۶۲۳ B",
+            "href": "/app/market/industry/44"
+          },
+          {
+            "text": "فلزات اساسي حجم معاملات ۱۰٫۲۳۹ B",
+            "href": "/app/market/industry/27"
+          },
+          {
+            "text": "مواد و محصولات دارويي حجم معاملات ۲٫۲۵۷ B",
+            "href": "/app/market/industry/43"
+          },
+          {
+            "text": "خودرو و ساخت قطعات حجم معاملات ۲۳٫۰۰۸ B",
+            "href": "/app/market/industry/34"
+          },
+          {
+            "text": "فراورده هاي نفتي، كك و سوخت هسته اي حجم معاملات ۲٫۲۱ B",
+            "href": "/app/market/industry/23"
+          },
+          {
+            "text": "بانكها و موسسات اعتباري حجم معاملات ۱۸٫۳۰۴ B",
+            "href": "/app/market/industry/57"
+          },
+          {
+            "text": "محصولات غذايي و آشاميدني به جز قند و شكر حجم معاملات ۲٫۱۶۳ B",
+            "href": "/app/market/industry/42"
+          },
+          {
+            "text": "شركتهاي چند رشته اي صنعتي حجم معاملات ۱٫۷۰۲ B",
+            "href": "/app/market/industry/39"
+          },
+          {
+            "text": "محصولات كامپيوتري الكترونيكي ۱٬۸۰۱ ⁦+۲٫۹۹٪⁩ ⁦+۵۲⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/26%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%D9%83%D8%A7%D9%85%D9%BE%D9%8A%D9%88%D8%AA%D8%B1%D9%8A%20%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8I%D9%83%D9%8I"
+          },
+          {
+            "text": "محصولات چرمي ۵۸٬۸۳۴ ⁦+۲٫۹۸٪⁩ ⁦+۱٬۷۰۴⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/19-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%DA%86%D8%B1%D9%85%D9%8A"
+          },
+          {
+            "text": "انتشار و چاپ ۸٬۲۳۷٬۳۶۹ ⁦+۲٫۹۸٪⁩ ⁦+۲۳۸٬۰۰۵⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/22-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1%20%D9%88%20%DA%86%D8%A7%D9%BE"
+          },
+          {
+            "text": "ذغال سنگ ۳۲۴٬۲۹۶ ⁦+۲٫۹۷٪⁩ ⁦+۹٬۳۵۸⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/10-%D8%B0%D8%BA%D8%A7%D9%84%20%D8%B3%D9%86%DA%AF"
+          },
+          {
+            "text": "راديويي ۲۱٬۶۰۴ ⁦+۲٫۹۷٪⁩ ⁦+۶۲۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/64-%D8%B1%D8%A7%D8%AF%D9%8A%D9%88%D9%8A%D9%8I"
+          },
+          {
+            "text": "فني مهندسي ۲۹٬۸۴۷ ⁦+۲٫۹۶٪⁩ ⁦+۸۵۸⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/74-%D9%81%D9%86%D9%8A%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A"
+          },
+          {
+            "text": "استخراج نفت جزكشف11 ۱۴٬۲۹۵ ⁦+۲٫۸۳٪⁩ ⁦+۳۹۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC%20%D9%86%D9%81%D8%AA%20%D8%AC%D8%B2%D9%83%D8%B4%D9%8111"
+          },
+          {
+            "text": "چند رشته اي ص ۱٬۱۸۴٬۳۴۸ ⁦+۲٫۷۸٪⁩ ⁦+۳۲٬۰۶۸⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/39-%DA%86%D9%86%D8%AF%20%D8%B1%D8%B4%D8%AA%D9%87%20%D8%A7%D9%8A%20%D8%B5"
+          },
+          {
+            "text": "محصولات كاغذ ۱۴۸٬۷۷۹ ⁦+۲٫۷۶٪⁩ ⁦+۴٬۰۰۲⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/21-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%D9%83%D8%A7%D8%BA%D8%B0"
+          },
+          {
+            "text": "فلزات اساسي ۸٬۰۵۳٬۱۵۰ ⁦+۲٫۷۵٪⁩ ⁦+۲۱۵٬۴۷۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/27-%D9%81%D9%84%D8%B2%D8%A7%D8%AA%20%D8%A7%D8%B3%D8%A7%D8%B3%D9%8A"
+          },
+          {
+            "text": "محصولات چوبي ۱٬۰۴۶٬۲۹۲ ⁦+۲٫۷۴٪⁩ ⁦+۲۷٬۸۷۶⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/20-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%DA%86%D9%88%D8%A8%D9%8A"
+          },
+          {
+            "text": "محصولات فلزي ۱٬۱۵۷٬۸۰۳ ⁦+۲٫۶۶٪⁩ ⁦+۲۹٬۹۵۸⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/28-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%D9%81%D9%84%D8%B2%D9%8A"
+          },
+          {
+            "text": "لاستيك ۱٬۸۱۲٬۵۶۳ ⁦+۲٫۶۵٪⁩ ⁦+۴۶٬۷۲۴⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/25-%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83"
+          },
+          {
+            "text": "كانه فلزي ۱٬۴۶۷٬۵۳۸ ⁦+۲٫۶۴٪⁩ ⁦+۳۷٬۶۹۶⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/13-%D9%83%D8%A7%D9%89%D9%87%20%D9%81%D9%84%D8%B2%D9%8A"
+          },
+          {
+            "text": "وسايل ارتباطي ۶۹٬۵۶۶ ⁦+۲٫۵۰٪⁩ ⁦+۱٬۶۹۶⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/32-%D9%88%D8%B3%D8%A7%D9%8A%D9%84%20%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7%D9%8A"
+          },
+          {
+            "text": "رايانه ۲۱۱٬۶۳۲ ⁦+۲٫۴۹٪⁩ ⁦+۵٬۱۴۸⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/72-%D8%B1%D8%A7%D9%8A%D8%A7%D9%86%D9%87"
+          },
+          {
+            "text": "خرده فروشي به جز وسايل نقليه ۲۴٬۵۹۸ ⁦+۲٫۴۱٪⁩ ⁦+۵۸۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/47%D8%AE%D8%B1%D8%AF%D9%87%20%D9%81%D8%B1%D9%88%D8%B4%D9%8A%20%D8%A8%D9%87%20%D8%AC%D8%B2%20%D9%88%D8%B3%D8%A7%D9%8A%D9%84%20%D9%86%D9%82%D9%84%D9%8A%D9%87"
+          },
+          {
+            "text": "اداره بازارهاي مالي ۴٬۷۸۹ ⁦+۲٫۲۵٪⁩ ⁦+۱۰۵⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/67-%D8%A7%D8%AF%D8%A7%D8%B1%D9%87%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%D9%8A%20%D9%85%D8%A7%D9%84%D9%8A"
+          },
+          {
+            "text": "بانكها ۳۷٬۴۸۲ ⁦+۲٫۰۱٪⁩ ⁦+۷۳۷⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/57-%D8%A8%D8%A7%D9%86%D9%83%D9%87%D8%A7"
+          },
+          {
+            "text": "مالي ۶٬۳۰۸٬۴۱۶ ⁦+۱٫۸۴٪⁩ ⁦+۱۱۴٬۲۵۱⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/65-%D9%85%D8%A7%D9%84%D9%8A"
+          },
+          {
+            "text": "فراورده نفتي ۶۰٬۷۱۱٬۷۹۹ ⁦+۱٫۷۳٪⁩ ⁦+۱٬۰۲۹٬۷۵۴⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/23-%D9%81%D8%B1%D8%A7%D9%88%D8%B1%D8%AF%D9%87%20%D9%86%D9%81%D8%AA%D9%8A"
+          },
+          {
+            "text": "كاشي و سراميك ۲۸۹٬۸۵۱ ⁦+۱٫۶۹٪⁩ ⁦+۴٬۸۲۸⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/49-%D9%83%D8%A7%D8%B4%D9%8A%20%D9%88%20%D8%B3%D8%B1%D8%A7%D9%85%D9%8A%D9%83"
+          },
+          {
+            "text": "سرمايه گذاريها ۶۴٬۵۹۹ ⁦+۱٫۶۸٪⁩ ⁦+۱٬۰۷۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/56-%D8%B3%D8%B1%D9%85%D8%A7%D9%8A%D9%87%20%DA%AF%D8%B0%D8%A7%D8%B1%D9%8A%D9%87%D8%A7"
+          },
+          {
+            "text": "بازار دوم فرابورس ۲۹٬۳۷۷ ⁦+۱٫۶۶٪⁩ ⁦+۴۸۱⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%20%D8%AF%D9%88%D9%85%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B1%D8%B3"
+          },
+          {
+            "text": "سيمان ۱۳۴٬۰۸۱ ⁦+۱٫۵۶٪⁩ ⁦+۲٬۰۵۵⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/53-%D8%B3%D9%8A%D9%85%D8%A7%D9%86"
+          },
+          {
+            "text": "شيميايي ۷۷۱٬۷۲۰ ⁦+۱٫۵۱٪⁩ ⁦+۱۱٬۴۶۶⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/44-%D8%B4%D9%8A%D9%85%D9%8A%D8%A7%D9%8A%D9%8A"
+          },
+          {
+            "text": "ماشين آلات ۱٬۱۱۲٬۴۷۳ ⁦+۱٫۴۳٪⁩ ⁦+۱۵٬۷۲۷⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/29-%D9%85%D8%A7%B4%D9%8A%D9%86%20%D8%A2%D9%84%D8%A7%D8%AA"
+          },
+          {
+            "text": "اطلاعات و ارتباطات ۱٬۰۶۳ ⁦+۱٫۳۶٪⁩ ⁦+۱۴⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/73-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA%20%D9%88%20%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7%D8%A7%D8%AA"
+          },
+          {
+            "text": "غذايي بجز قند ۴۱۷٬۰۲۴ ⁦+۱٫۳۳٪⁩ ⁦+۵٬۴۵۹⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/42-%D8%BA%D8%B0%D8%A7%D9%8A%D9%8A%20%D8%A8%D8%AC%D8%B2%20%D9%82%D9%86%D8%AF"
+          },
+          {
+            "text": "حمل و نقل ۱۹۷٬۷۷۴ ⁦+۱٫۲۲٪⁩ ⁦+۲٬۳۸۶⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/60-%D8%AD%D9%85%D9%84%20%D9%88%20%D9%86%D9%82%D9%84"
+          },
+          {
+            "text": "قند و شكر ۷۲۱٬۷۴۴ ⁦+۱٫۰۹٪⁩ ⁦+۷٬۷۸۴⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/38-%D9%82%D9%86%D8%AF%20%D9%88%20%D8%B4%D9%83%D8%B1"
+          },
+          {
+            "text": "كاني غيرفلزي ۲۷۱٬۰۴۷ ⁦+۰٫۹۰٪⁩ ⁦+۲٬۴۲۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/54-%D9%83%D8%A7%D9%89%D9%8A%20%D8%BA%D9%8A%D8%B1%D9%81%D9%84%D8%B2%D9%8A"
+          },
+          {
+            "text": "بيمه و بازنشسته66 ۳۶۲٬۲۹۸ ⁦+۰٫۸۹٪⁩ ⁦+۳٬۱۹۹⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%A8%D9%8A%D9%85%D9%87%20%D9%88%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%D9%8766"
+          },
+          {
+            "text": "بازار اول فرابورس ۳۵٬۱۶۲ ⁦+۰٫۸۴٪⁩ ⁦+۲۹۴⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%20%D8%A7%D9%88%D9%84%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B1%D8%B3"
+          },
+          {
+            "text": "ساير معادن ۷۴۸٬۹۴۴ ⁦+۰٫۶۵٪⁩ ⁦+۴٬۸۳۷⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/14-%D8%B3%D8%A7%D9%8A%D8%B1%20%D9%85%D8%B9%D8%A7%D8%AF%D9%86"
+          },
+          {
+            "text": "سايرمالي ۳۶٬۹۵۴ ⁦+۰٫۵۶٪⁩ ⁦+۲۰۴⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/58-%D8%B3%D8%A7%D9%8A%D8%B1%D9%85%D8%A7%D9%84%D9%8A"
+          },
+          {
+            "text": "خودرو ۶۳۹٬۳۱۲ ⁦+۰٫۲۶٪⁩ ⁦+۱٬۶۴۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/34-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+          },
+          {
+            "text": "دستگاههاي برقي ۲۰٬۹۶۵٬۷۷۲ ⁦+۰٫۱۱٪⁩ ⁦+۲۳٬۶۸۶⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/31-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%D9%87%D8%A7%D9%8A%20%D8%A8%D8%B1%D9%82%D9%8A"
+          },
+          {
+            "text": "كاشي و سراميك ۲۲۰ ⁦+۰٫۰۵٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/%D9%83%D8%A7%D8%B4%D9%8A%20%D9%88%20%D8%B3%D8%B1%D8%A7%D9%85%D9%8A%D9%83"
+          },
+          {
+            "text": "زراعت ۱٬۷۶۰٬۰۹۲ ⁦+۰٫۰۳٪⁩ ⁦+۴۸۹⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/01-%D8%B2%D8%B1%D8%A7%D8%B9%D8%AA"
+          },
+          {
+            "text": "ابزار physicians ۱۰٬۲۴۴ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/33-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%20%D9%BE%D8%B2%D8%B4%D9%83%D9%8A"
+          },
+          {
+            "text": "پيمانكاري ۹۲۰ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/45-%D9%BE%D9%8A%D9%85%D8%A7%D9%86%D9%83%D8%A7%D8%B1%D9%8A"
+          },
+          {
+            "text": "حمل و نقل ۱٬۱۲۵ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/35-%D8%AD%D9%85%D9%84%20%D9%88%20%D9%86%D9%82%D9%84"
+          },
+          {
+            "text": "مبلمان ۲۷۳ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/36-%D9%85%D8%A8%D9%84%D9%85%D8%A7%D9%86"
+          },
+          {
+            "text": "انبوه سازي ۲۷٬۷۳۳ ⁦−۰٫۱۲٪⁩ ⁦−۳۲⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/70-%D8%A7%D9%86%D8%A8%D9%88%D9%87%20%D8%B3%D8%A7%D8%B2%D9%8A"
+          },
+          {
+            "text": "تامين آب، برق، گاز ۱۰٬۶۱۵ ⁦−۰٫۲۱٪⁩ ⁦−۲۲⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/40-%D8%AA%D8%A7%D9%85%D9%8A%D9%86%20%D8%A2%D8%A8%D8%8C%20%D8%A8%D8%B1%D9%82%D8%8C%20%DA%AF%D8%A7%D8%B2"
+          },
+          {
+            "text": "مواد دارويي ۹۸۰٬۴۱۲ ⁦−۱٫۳۶٪⁩ ⁦−۱۳٬۴۷۰⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/43-%D9%85%D9%88%D8%A7%D8%AF%20%D8%AF%D8%A7%D8%B1%D9%88%D9%8A%D9%8A"
+          },
+          {
+            "text": "منسوجات ۱۰۳٬۷۴۲ ⁦−۲٫۱۰٪⁩ ⁦−۲٬۲۲۳⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/17-%D9%85%D9%86%D8%B3%D9%88%D8%AC%D8%A7%D8%AA"
+          },
+          {
+            "text": "هتل و رستوران ۳٬۱۴۴ ⁦−۲٫۹۶٪⁩ ⁦−۹۶⁩ نمودار و اجزای شاخص",
+            "href": "/app/market/55-%D9%87%D8%AA%D9%84%20%D9%88%20%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86"
+          },
+          {
+            "text": "پربازدیدترین نمادها",
+            "href": "/app/market/list/most-viewed"
+          },
+          {
+            "text": "دعوت از دوستان",
+            "href": "/app/club/invite"
+          },
+          {
+            "text": "قوانین و مقررات",
+            "href": "/terms"
+          },
+          {
+            "text": "حریم خصوصی",
+            "href": "/privacy"
+          },
+          {
+            "text": "پذیرش ریسک",
+            "href": "/rules#risk"
+          },
+          {
+            "text": "فولاد",
+            "href": "/app/market/%D9%81%D9%88%D9%84%D8%A7%D8%AF"
+          },
+          {
+            "text": "وبصادر",
+            "href": "/app/market/%D9%88%D8%A8%D9%85%D9%84%D8%AA"
+          },
+          {
+            "text": "وتجارت",
+            "href": "/app/market/%D9%88%D8%A8%D9%85%D9%84%D8%AA"
+          },
+          {
+            "text": "خساپا",
+            "href": "/app/market/%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+          },
+          {
+            "text": "سوالات متداول",
+            "href": "/app/support"
+          },
+          {
+            "text": "مجوزها",
+            "href": "/about"
+          },
+          {
+            "text": "ثبت‌نام و ورود به کمان‌دار",
+            "href": "/app/login"
+          },
+          {
+            "text": "نحوه واریز و برداشت در کمان‌دار",
+            "href": "/app/account/deposit"
+          },
+          {
+            "text": "تغییر کارگزار ناظر در پلتفرم کمان‌دار",
+            "href": "/app/account/broker"
+          },
+          {
+            "text": "راهنمای خرید و فروش سهام",
+            "href": "/help/buy-and-sell"
+          },
+          {
+            "text": "مرکز راهنمای کمان‌دار",
+            "href": "/help"
+          },
+          {
+            "text": "بلاگ کمان‌دار",
+            "href": "/blog"
+          },
+          {
+            "text": "دریافت فایل نصب دانلود مستقیم",
+            "href": "https://kamandar.ir/download/kamandar.apk"
+          },
+          {
+            "text": "خانه",
+            "href": "/app"
+          },
+          {
+            "text": "دیده‌بان",
+            "href": "/app/watchlist"
+          },
+          {
+            "text": "دارایی‌ها",
+            "href": "/app/portfolio"
+          },
+          {
+            "text": "میز کار",
+            "href": "/app/workspace"
+          },
+          {
+            "text": "شبکه اجتماعی",
+            "href": "/app/social"
+          },
+          {
+            "text": "باشگاه کمان‌داران",
+            "href": "/app/club"
+          },
+          {
+            "text": "سفارش‌ها",
+            "href": "/app/orders"
+          },
+          {
+            "text": "گردش حساب",
+            "href": "/app/account/statement"
+          }
+        ],
+        "raw_text_sha256": "c290ac157dca188c159263b2ccbf9fd03922763c6a050a42c5fb28d8a7a0ead9",
+        "raw_text": "(function () { try { var t = localStorage.getItem('kamandar.theme'); if (t !== 'dark' && t !== 'light') { t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } document.documentElement.setAttribute('data-theme', t); } catch (e) {} })(); شاخص‌های بورس ایران — ارزش لحظه‌ای و اجزای شاخص | کمان‌دار {\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"FAQPage\\\",\\\"mainEntity\\\":[{\\\"@type\\\":\\\"Question\\\",\\\"name\\\":\\\"می‌توانم روی شاخص معامله کنم؟\\\",\\\"acceptedAnswer\\\":{\\\"@type\\\":\\\"Answer\\\",\\\"text\\\":\\\"خیر. شاخص یک عدد محاسبه‌شده است و نماد قابل معامله‌ای ندارد؛ برای همین صفحه‌ی شاخص در کمان‌دار دکمه‌ی خرید و فروش ندارد. در جدول «اجزای شاخص» اما کنار تک‌تک نمادهای تشکیل‌دهنده، دکمه‌ی خرید و فروش هست.\\\"}},{\\\"@type\\\":\\\"Question\\\",\\\"name\\\":\\\"چرا شاخص کل مثبت است ولی بیشتر نمادها منفی‌اند؟\\\",\\\"acceptedAnswer\\\":{\\\"@type\\\":\\\"Answer\\\",\\\"text\\\":\\\"چون شاخص کل وزنی است: چند شرکت بزرگ می‌توانند اثر ده‌ها نماد کوچک را خنثی کنند. شاخص هم‌وزن و نمودار توزیع تغییر قیمت نمادها در همین برگه، همان روز را از زاویه‌ی دیگری نشان می‌دهند.\\\"}},{\\\"@type\\\":\\\"Question\\\",\\\"name\\\":\\\"اجزای شاخص یعنی چه؟\\\",\\\"acceptedAnswer\\\":{\\\"@type\\\":\\\"Answer\\\",\\\"text\\\":\\\"فهرست نمادهایی که آن شاخص از آن‌ها ساخته شده، به‌همراه وزن هر نماد. این فهرست را در صفحه‌ی هر شاخص، در برگه‌ی «اجزای شاخص» می‌بینید.\\\"}},{\\\"@type\\\":\\\"Question\\\",\\\"name\\\":\\\"شاخص هر چند وقت به‌روز می‌شود؟\\\",\\\"acceptedAnswer\\\":{\\\"@type\\\":\\\"Answer\\\",\\\"text\\\":\\\"در ساعت معاملات، همراه با تابلوی بازار. بیرون از ساعت معاملات آخرین مقدار منتشرشده نمایش داده می‌شود؛ اگر مقداری دریافت نشده باشد، به‌جای عدد خط تیره می‌بینید.\\\"}}]} نماد، شرکت یا صندوق… توربو کمان‌دار م ۰٪ وارد حساب کاربری نشده‌اید — برای استفاده از امکانات معاملاتی وارد شوید یا ثبت‌نام کنید. ثبت‌نام رایگان نمای کلی نبض بازار سهام صندوق اتاق تاکتیک آپشن سبدها شاخص کل، هم‌وزن و شاخص هر صنعت، با ارزش لحظه‌ای شاخص‌های بورس و فرابورس شاخص کل بورس ۹٬۰۶۸٬۸۵۹ واحد (⁦+۱٫۹۰٪⁩) ⁦+۱۶۹٬۴۹۷⁩ واحد بالاترین روز ۹٬۱۱۴٬۶۱۵ پایین‌ترین روز ۹٬۰۶۳٬۹۳۰ شاخص کل فرابورس ۸۰٬۳۳۵ واحد (⁦+۱٫۵۷٪⁩) ⁦+۱٬۲۴۰⁩ واحد بالاترین روز ۸۰٬۷۱۹ پایین‌ترین روز ۸۰٬۳۱۹ شاخص کل (هم‌وزن) ۲٬۶۹۸٬۶۴۵ واحد (⁦+۱٫۱۱٪⁩) ⁦+۲۹٬۶۵۵⁩ واحد بالاترین روز ۲٬۷۲۰٬۵۸۰ پایین‌ترین روز ۲٬۶۹۸٬۰۹۴ شاخص کل بورس ۱ روز ۱ ماه ۶ ماه ۱ سال نبض بازار سهام، حق تقدم و صندوق‌ها (بجز درآمد ثابت)، دقیقه به دقیقه از ۹:۰۰ تحرک و هیجان بازار هیجان خالص خالص خرید حقیقی مثبت و منفی نماد مثبت / منفی صف‌ها صف خرید / فروش میانگین تغییر قیمت بر پایهٔ قیمت آخرین ارزش معاملات ارزش سفارش‌ها خرید / فروش چطور حساب می‌شود؟ تحرک مثبت: نمادهایی که قیمت آخرینشان برابر یا بالاتر از قیمت پایانی همان جلسه است؛ تحرک منفی: پایین‌تر از آن؛ هیجان خالص = تحرک مثبت منهای تحرک منفی. به‌روزرسانی هر دقیقه تغییر قیمت نمادها مجموع: ۶۱۴ ⁦−۴٪⁩ ⁦−۳٪⁩ ⁦−۲٪⁩ ⁦−۱٪⁩ ۰ ⁦+۱٪⁩ ⁦+۲٪⁩ ⁦+۳٪⁩ ⁦+۴٪⁩ منفی‌ها: ۱۷۹ بدون تغییر: ۸ مثبت‌ها: ۴۲۷ شاخص‌های کلیدی شاخص‌های سراسری بورس و فرابورس — هر شاخص صفحه‌ی اختصاصی خودش را دارد: ارزش لحظه‌ای، نمودار تاریخی و فهرست نمادهای تشکیل‌دهنده ۲۴ شاخص ⁦−۳٪⁩ ۰ ⁦+۳٪⁩ شاخص کل ۹٬۰۶۸٬۸۵۹ ⁦+۱٫۹۰٪⁩ ⁦+۱۶۹٬۴۹۷⁩ نمودار و اجزای شاخص شاخص کل فرابورس ۸۰٬۳۳۵ ⁦+۱٫۵۷٪⁩ ⁦+۱٬۲۴۰⁩ نمودار و اجزای شاخص شاخص کل (هم‌وزن) ۲٬۶۹۸٬۶۴۵ ⁦+۱٫۱۱٪⁩ ⁦+۲۹٬۶۵۵⁩ نمودار و اجزای شاخص شاخص قيمت(وزني-ارزشي) ۱٬۴۹۶٬۸۰۴ ⁦+۱٫۹۰٪⁩ ⁦+۲۷٬۹۷۵⁩ نمودار و اجزای شاخص شاخص قيمت (هم‌وزن) ۱٬۲۶۰٬۴۴۲ ⁦+۱٫۱۱٪⁩ ⁦+۱۳٬۸۵۱⁩ نمودار و اجزای شاخص شاخص 30 شركت بزرگ ۶۰۵٬۷۳۵ ⁦+۲٫۲۱٪⁩ ⁦+۱۳٬۱۰۳⁩ نمودار و اجزای شاخص شاخص50شركت فعالتر ۳۵۹٬۶۷۰ ⁦+۲٫۱۲٪⁩ ⁦+۷٬۴۵۳⁩ نمودار و اجزای شاخص شاخص آزاد شناور ۱۱٬۰۷۹٬۰۰۹ ⁦+۱٫۸۹٪⁩ ⁦+۲۰۵٬۰۷۲⁩ نمودار و اجزای شاخص شاخص بازار اول ۷٬۲۹۰٬۲۵۳ ⁦+۱٫۹۰٪⁩ ⁦+۱۳۵٬۷۵۷⁩ نمودار و اجزای شاخص شاخص بازار دوم ۱۶٬۵۱۳٬۵۶۳ ⁦+۱٫۹۲٪⁩ ⁦+۳۱۱٬۱۸۳⁩ نمودار و اجزای شاخص شاخص صنعت ۸٬۹۴۱٬۱۰۸ ⁦+۱٫۹۱٪⁩ ⁦+۱۶۷٬۷۸۱⁩ نمودار و اجزای شاخص شاخص اركان و نهادهاي مالي ۱٬۰۰۵ ⁦+۱٫۴۷٪⁩ ⁦+۱۵⁩ نمودار و اجزای شاخص شاخص بازده نقدي قيمت ۳۶٬۸۳۹٬۷۶۶ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص شاخص جمع آوري،تصفيه و توزيع آب ۱۰۶ ⁦+۲٫۹۳٪⁩ ⁦+۳⁩ نمودار و اجزای شاخص شاخص چوب ۱٬۷۹۹ ⁦−۲٫۸۹٪⁩ ⁦−۵۴⁩ نمودار و اجزای شاخص شاخص دستگاه هاي برقي ۳۳۹ ⁦−۰٫۸۶٪⁩ ⁦−۳⁩ نمودار و اجزای شاخص شاخص فني مهندسي ۱٬۵۶۸ ⁦+۲٫۳۵٪⁩ ⁦+۳۶⁩ نمودار و اجزای شاخص شاخص قيمت 50 شركت ۳۲٬۱۷۴٬۸۸۴ ⁦+۱٫۳۰٪⁩ ⁦+۴۱۳٬۵۰۱⁩ نمودار و اجزای شاخص شاخص قيمت فرابورس ۱۵٬۵۵۱ ⁦+۱٫۵۷٪⁩ ⁦+۲۴۰⁩ نمودار و اجزای شاخص شاخص قيمت هم وزن فرابورس ۱۳۰٬۵۶۷ ⁦+۰٫۹۲٪⁩ ⁦+۱٬۱۹۲⁩ نمودار و اجزای شاخص شاخص كل هم وزن فرابورس ۵۰۶٬۳۲۳ ⁦+۰٫۹۲٪⁩ ⁦+۴٬۶۲۲⁩ نمودار و اجزای شاخص لاستیک ۸۸۲ ⁦+۱٫۲۸٪⁩ ⁦+۱۱⁩ نمودار و اجزای شاخص شاخص ماشين آلات فرابورس ۴۳۵ ⁦+۲٫۸۶٪⁩ ⁦+۱۲⁩ نمودار و اجزای شاخص شاخص محصولات فلزي ۱۴۶ ⁦+۲٫۱۸٪⁩ ⁦+۳⁩ نمودار و اجزای شاخص نمایش ۱۸ شاخص دیگر صنایع پرطرفدار صنعت‌هایی با بیشترین حجم معاملات مشاهده همه محصولات شيميايي حجم معاملات ۲٫۶۲۳ B فلزات اساسي حجم معاملات ۱۰٫۲۳۹ B مواد و محصولات دارويي حجم معاملات ۲٫۲۵۷ B خودرو و ساخت قطعات حجم معاملات ۲۳٫۰۰۸ B فراورده هاي نفتي، كك و سوخت هسته اي حجم معاملات ۲٫۲۱ B بانكها و موسسات اعتباري حجم معاملات ۱۸٫۳۰۴ B محصولات غذايي و آشاميدني به جز قند و شكر حجم معاملات ۲٫۱۶۳ B شركتهاي چند رشته اي صنعتي حجم معاملات ۱٫۷۰۲ B شاخص‌های صنعت شاخص هر گروه صنعتی، در برابر همان مقیاس ۴۹ شاخص ترتیب بیشترین تغییر الفبا ⁦−۳٪⁩ ۰ ⁦+۳٪⁩ محصولات كامپيوتري الكترونيكي ۱٬۸۰۱ ⁦+۲٫۹۹٪⁩ ⁦+۵۲⁩ نمودار و اجزای شاخص محصولات چرمي ۵۸٬۸۳۴ ⁦+۲٫۹۸٪⁩ ⁦+۱٬۷۰۴⁩ نمودار و اجزای شاخص انتشار و چاپ ۸٬۲۳۷٬۳۶۹ ⁦+۲٫۹۸٪⁩ ⁦+۲۳۸٬۰۰۵⁩ نمودار و اجزای شاخص ذغال سنگ ۳۲۴٬۲۹۶ ⁦+۲٫۹۷٪⁩ ⁦+۹٬۳۵۸⁩ نمودار و اجزای شاخص راديويي ۲۱٬۶۰۴ ⁦+۲٫۹۷٪⁩ ⁦+۶۲۳⁩ نمودار و اجزای شاخص فني مهندسي ۲۹٬۸۴۷ ⁦+۲٫۹۶٪⁩ ⁦+۸۵۸⁩ نمودار و اجزای شاخص استخراج نفت جزكشف11 ۱۴٬۲۹۵ ⁦+۲٫۸۳٪⁩ ⁦+۳۹۳⁩ نمودار و اجزای شاخص چند رشته اي ص ۱٬۱۸۴٬۳۴۸ ⁦+۲٫۷۸٪⁩ ⁦+۳۲٬۰۶۸⁩ نمودار و اجزای شاخص محصولات كاغذ ۱۴۸٬۷۷۹ ⁦+۲٫۷۶٪⁩ ⁦+۴٬۰۰۲⁩ نمودار و اجزای شاخص فلزات اساسي ۸٬۰۵۳٬۱۵۰ ⁦+۲٫۷۵٪⁩ ⁦+۲۱۵٬۴۷۳⁩ نمودار و اجزای شاخص محصولات چوبي ۱٬۰۴۶٬۲۹۲ ⁦+۲٫۷۴٪⁩ ⁦+۲۷٬۸۷۶⁩ نمودار و اجزای شاخص محصولات فلزي ۱٬۱۵۷٬۸۰۳ ⁦+۲٫۶۶٪⁩ ⁦+۲۹٬۹۵۸⁩ نمودار و اجزای شاخص لاستیک ۱٬۸۱۲٬۵۶۳ ⁦+۲٫۶۵٪⁩ ⁦+۴۶٬۷۲۴⁩ نمودار و اجزای شاخص كانه فلزي ۱٬۴۶۷٬۵۳۸ ⁦+۲٫۶۴٪⁩ ⁦+۳۷٬۶۹۶⁩ نمودار و اجزای شاخپس وسايل ارتباطي ۶۹٬۵۶۶ ⁦+۲٫۵۰٪⁩ ⁦+۱٬۶۹۶⁩ نمودار و اجزای شاخپس رايانه ۲۱۱٬۶۳۲ ⁦+۲٫۴۹٪⁩ ⁦+۵٬۱۴۸⁩ نمودار و اجزای شاخپس خرده فروشي به جز وسايل نقليه ۲۴٬۵۹۸ ⁦+۲٫۴۱٪⁩ ⁦+۵۸۰⁩ نمودار و اجزای شاخپس اداره بازارهاي مالي ۴٬۷۸۹ ⁦+۲٫۲۵٪⁩ ⁦+۱۰۵⁩ نمودار و اجزای شاخپس بانكها ۳۷٬۴۸۲ ⁦+۲٫۰۱٪⁩ ⁦+۷۳۷⁩ نمودار و اجزای شاخپس مالي ۶٬۳۰۸٬۴۱۶ ⁦+۱٫۸۴٪⁩ ⁦+۱۱۴٬۲۵۱⁩ نمودار و اجزای شاخپس فراورده نفتي ۶۰٬۷۱۱٬۷۹۹ ⁦+۱٫۷۳٪⁩ ⁦+۱٬۰۲۹٬۷۵۴⁩ نمودار و اجزای شاخپس كاشي و سراميك ۲۸۹٬۸۵۱ ⁦+۱٫۶۹٪⁩ ⁦+۴٬۸۲۸⁩ نمودار و اجزای شاخپس سرمايه گذاريها ۶۴٬۵۹۹ ⁦+۱٫۶۸٪⁩ ⁦+۱٬۰۷۰⁩ نمودار و اجزای شاخپس بازار دوم فرابورس ۲۹٬۳۷۷ ⁦+۱٫۶۶٪⁩ ⁦+۴۸۱⁩ نمودار و اجزای شاخپس سيمان ۱۳۴٬۰۸۱ ⁦+۱٫۵۶٪⁩ ⁦+۲٬۰۵۵⁩ نمودار و اجزای شاخپس شيميايي ۷۷۱٬۷۲۰ ⁦+۱٫۵۱٪⁩ ⁦+۱۱٬۴۶۶⁩ نمودار و اجزای شاخپس ماشين آلات ۱٬۱۱۲٬۴۷۳ ⁦+۱٫۴۳٪⁩ ⁦+۱۵٬۷۲۷⁩ نمودار و اجزای شاخپس اطلاعات و ارتباطات ۱٬۰۶۳ ⁦+۱٫۳۶٪⁩ ⁦+۱۴⁩ نمودار و اجزای شاخپس غذايي بجز قند ۴۱۷٬۰۲۴ ⁦+۱٫۳۳٪⁩ ⁦+۵٬۴۵۹⁩ نمودار و اجزای شاخپس حمل و نقل ۱۹۷٬۷۷۴ ⁦+۱٫۲۲٪⁩ ⁦+۲٬۳۸۶⁩ نمودار و اجزای شاخپس قند و شكر ۷۲۱٬۷۴۴ ⁦+۱٫۰۹٪⁩ ⁦+۷٬۷۸۴⁩ نمودار و اجزای شاخپس كاني غيرفلزي ۲۷۱٬۰۴۷ ⁦+۰٫۹۰٪⁩ ⁦+۲٬۴۲۰⁩ نمودار و اجزای شاخپس بيمه و بازنشسته66 ۳۶۲٬۲۹۸ ⁦+۰٫۸۹٪⁩ ⁦+۳٬۱۹۹⁩ نمودار و اجزای شاخپس بازار اول فرابورس ۳۵٬۱۶۲ ⁦+۰٫۸۴٪⁩ ⁦+۲۹۴⁩ نمودار و اجزای شاخپس ساير معادن ۷۴۸٬۹۴۴ ⁦+۰٫۶۵٪⁩ ⁦+۴٬۸۳۷⁩ نمودار و اجزای شاخپس سايرمالي ۳۶٬۹۵۴ ⁦+۰٫۵۶٪⁩ ⁦+۲۰۴⁩ نمودار و اجزای شاخپس خودرو ۶۳۹٬۳۱۲ ⁦+۰٫۲۶٪⁩ ⁦+۱٬۶۴۳⁩ نمودار و اجزای شاخپس دستگاههاي برقي ۲۰٬۹۶۵٬۷۷۲ ⁦+۰٫۱۱٪⁩ ⁦+۲۳٬۶۸۶⁩ نمودار و اجزای شاخپس كاشي و سراميك ۲۲۰ ⁦+۰٫۰۵٪⁩ ⁦۰⁩ نمودار و اجزای شاخپس زراعت ۱٬۷۶۰٬۰۹۲ ⁦+۰٫۰۳٪⁩ ⁦+۴۸۹⁩ نمودار و اجزای شاخپس ابزار physicians ۱۰٬۲۴۴ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخپس پيمانكاري ۹۲۰ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخپس حمل و نقل ۱٬۱۲۵ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخپس مبلمان ۲۷۳ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخپس انبوه سازي ۲۷٬۷۳۳ ⁦−۰٫۱۲٪⁩ ⁦−۳۲⁩ نمودار و اجزای شاخپس تامين آب، برق، گاز ۱۰٬۶۱۵ ⁦−۰٫۲۱٪⁩ ⁦−۲۲⁩ نمودار و اجزای شاخپس مواد دارويي ۹۸۰٬۴۱۲ ⁦−۱٫۳۶٪⁩ ⁦−۱۳٬۴۷۰⁩ نمودار و اجزای شاخپس منسوجات ۱۰۳٬۷۴۲ ⁦−۲٫۱۰٪⁩ ⁦−۲٬۲۲۳⁩ نمودار و اجزای شاخپس هتل و رستوران ۳٬۱۴۴ ⁦−۲٫۹۶٪⁩ ⁦−۹۶⁩ نمودار و اجزای شاخپس پربازدیدترین نمادها, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,"
       }
-    ],
-    "macro": {
-      "usd_rial": "NOT OBSERVED this run (no live print) — missing is not zero",
-      "gold_coin": "NOT OBSERVED (no live print)",
-      "rates_liquidity": "NOT OBSERVED (CBI reachable, no values pulled)",
-      "inflation": "Pezeshkian gasoline-hike hint = upside inflation risk (news, 🟡)",
-      "oil": "Brent ~$91–96, ~-20% Nov (first monthly loss since June); OPEC+ delayed 2027 decision (news, 🟡)",
-      "policy": "FX/fiscal policy unquantified; 'economic war' + sanctions + trade -25–35% (news, 🟡)"
-    },
-    "industry_rotation": {
-      "one_day_top": [
-        "محصولات کامپيوتری +2.99%",
-        "چرمی +2.98%",
-        "انتشار و چاپ +2.98%",
-        "ذغال سنگ +2.97%",
-        "فنی مهندسی +2.96%",
-        "فلزات اساسي +2.75%",
-        "كانه فلزي +2.64%"
-      ],
-      "one_day_weak": [
-        "هتل و رستوران -2.96%",
-        "چوب -2.89%",
-        "منسوجات -2.10%",
-        "مواد دارويي -1.36%"
-      ],
-      "five_day_flow": "NOT AVAILABLE (data gap)",
-      "twenty_day_flow": "NOT AVAILABLE (data gap)",
-      "relative_strength_note": "Metals/mining and large-cap banks/brokers leading today; RS ranking over 5/20d cannot be computed without the flow series."
-    },
-    "symbols": {
-      "best_opportunity_candidate": "فملی (FMLI) — fundamentals strong (Q1 EPS 691 rial, +262% YoY profit, +183% revenue) and price in uptrend, BUT entry must await real-money flow confirmation and thesis recalibration.",
-      "supportive_leaders": [
-        "فولاد",
-        "وبملت",
-        "وتجارت",
-        "شبندر",
-        "شپنا"
-      ],
-      "highest_risk_setup": "Chasing extended large-cap leaders (e.g., فملی, فولاد) after a multi-day run with NO flow confirmation and STALE thesis levels — distribution risk if price rises while real-money flow deteriorates.",
-      "weak_sectors_to_avoid_now": [
-        "هتل و رستوران",
-        "منسوجات",
-        "مواد دارويي"
-      ],
-      "note": "Symbol selection is evidence-limited; no live order-book/Client-Type verification was possible this run."
-    },
-    "funds_legal_whales": {
-      "what_large_participants_are_doing": "UNOBSERVED — Client-Type (حقیقی/قانونی) values not extracted; no fund portfolio/NAV changes pulled.",
-      "reliability": "🔴 low — cannot label any move as smart-money from available data; TSETMC Funds/Client-Type endpoints returned but values not parsed into this run."
-    },
-    "options": {
-      "structure": "FMLI calls OI-heavy at 24k–30k strikes; ضملی1005 (26000) OI≈106,602, delta≈0.70, IV≈0.68; ضملی1004 (24000) delta≈0.83. خودرو/وبملت/شستا chains most liquid by volume.",
-      "hard_rules_applied": "Expired contracts excluded; no Greek/IV ranking treated as a trade signal (no synchronized quote timestamp).",
-      "best_rr_candidate": "Only AFTER spot confirms direction: prefer liquid, moderate-IV calls (e.g., FMLI 26000/28000) over high-IV lottery calls; size by spread liquidity.",
-      "warning": "No IV/Greeks for the full universe; do not buy high-IV calls solely on a bullish copper/oil narrative."
-    },
-    "scenarios": {
-      "probabilities_sum": 1.0,
-      "bull": {
-        "prob": 0.4,
-        "catalysts": [
-          "Real-money inflow returns ≥3 sessions",
-          "TEDPIX holds >9,221,959 and breadth >500",
-          "Oil stabilizes >$95 / metals firm"
-        ],
-        "confirmation": [
-          "Cap-weighted and equal-weight both up with expanding value",
-          "FMLI holds >27,400 on volume"
-        ],
-        "invalidation": [
-          "Close <8,898,506 (7 آذر support)",
-          "Real-money outflow accelerates"
-        ],
-        "target": "TEDPIX new highs; FMLI thesis recalibrated upward only after flow confirms"
-      },
-      "base": {
-        "prob": 0.45,
-        "catalysts": [
-          "Breadth stays positive but large-cap-led",
-          "Oil choppy $88–98",
-          "Managed geopolitics"
-        ],
-        "confirmation": [
-          "TEDPIX oscillates 8,898,506–9,221,959",
-          "Equal-weight lags but stays positive"
-        ],
-        "invalidation": [
-          "Break <8,673,662",
-          "Breadth <300"
-        ],
-        "target": "Range continuation"
-      },
-      "bear": {
-        "prob": 0.15,
-        "catalysts": [
-          "US–Iran escalation / Hormuz disruption then oil spike fading into demand fear",
-          "Gasoline hike → inflation → liquidity tightening",
-          "Real-money outflow + large-cap distribution"
-        ],
-        "confirmation": [
-          "Close <8,898,506 with rising sell queues",
-          "Equal-weight turns negative"
-        ],
-        "invalidation": [
-          "Reclaim >9,221,959 with volume + flow"
-        ],
-        "target": "TEDPIX toward 8,673,662 then 8,513,669"
-      }
-    },
-    "decision": {
-      "regime": "Bull (large-cap-led) with unconfirmed flow",
-      "primary_strategy": "🟡 WAIT",
-      "score": "60/100",
-      "risk": "Medium-High",
-      "confidence": "/100 confidence = 45",
-      "best_industry": "فلزات اساسي / كانه فلزي (metals & mining) — leading today, commodity-supported",
-      "best_symbol": "فملی (FMLI) — pending flow confirmation & thesis recalibration",
-      "highest_risk_symbol": "فملی / فولاد if chased without flow confirmation (extended + stale thesis)",
-      "key_support": "TEDPIX 8,898,506 (7 آذر close); below that 8,673,662",
-      "key_resistance": "TEDPIX 9,221,959 (latest high, 9 آذر)",
-      "main_catalyst": "Return of ≥3 sessions of real-money net inflow + oil/metals stability",
-      "main_risk": "No flow confirmation + stale FMLI thesis + FX/inflation shock (gasoline hike) + decision/forecasting engines not connected",
-      "entry_trigger": "IF TEDPIX closes >9,221,959 on expanding value AND breadth >500 AND real-money inflow ≥3 sessions → THEN stage-in BUY on confirmed support (FMLI hold >27,400)",
-      "exit_trigger": "IF close <8,898,506 with accelerating real-money outflow AND equal-weight negative → THEN reduce risk / stop new buying",
-      "invalidation": "Break and hold <8,673,662, or FMLI loses leadership while breadth stays healthy (thesis downgrade), or a US–Iran kinetic/Hormuz shock with oil spike then demand collapse"
-    },
-    "if_i_were_investor": {
-      "1_buy_now_or_wait": "WAIT — bullish tape but the thesis-required real-money flow confirmation is unobserved and model engines are not connected.",
-      "2_if_holding_hold_reduce_sell": "HOLD with a structure-based stop just below the last breakout/support (not a fixed %); REDUCE if price rises while real-money flow deteriorates (distribution).",
-      "3_industry_priority": "Metals & mining (فلزات اساسي / كانه فلزي) and large liquid commodity leaders.",
-      "4_industry_avoid": "هتل و رستوران، منسوجات، مواد دارويي (weak today, no catalyst).",
-      "5_best_opportunity": "FMLI accumulation ONLY after flow confirms and thesis price map is recalibrated to current ~27,500 levels.",
-      "6_most_dangerous_setup": "Chasing extended large-cap leaders with no flow data and a stale (18,800-risk) thesis — high distribution risk.",
-      "7_single_event_reverse_view": "A confirmed close below TEDPIX 8,898,506 on accelerating real-money outflow (or a US–Iran/Hormuz shock) would flip the bullish view to defensive."
-    },
-    "conditional_playbook": [
-      "IF resistance (9,221,959) breaks + value expands + real-money inflow persists ≥3 sessions → THEN raise bullish confidence and consider staged entry.",
-      "IF support (8,898,506) breaks + outflow accelerates + equal-weight turns negative → THEN stop new buying and reduce risk.",
-      "IF FMLI price makes new highs but Client-Type flow is negative → THEN treat as distribution, do not add."
-    ],
-    "data_integrity": {
-      "missing_is_not_zero": true,
-      "coverage": "38/65 data sources active; 10 unavailable; news 74/97 ok; options partial (Greeks/IV incomplete); finpy market_watch timed out.",
-      "key_gaps": [
-        "Client-Type real/legal flow",
-        "live USD/gold/coin/rates",
-        "5d/20d industry flow & RS",
-        "Codal/IFB/IME/Statistical Center",
-        "global_market_snapshot pending",
-        "forecasting & decision engines not_connected",
-        "stale FMLI thesis price map",
-        "breadth parser-conflict (427/179 vs 561/561)"
-      ],
-      "source_conflicts": "Multiple intraday TEDPIX snapshots (9,068,859 / 9,182,182 / 9,221,959) reflect different collection times, not data errors; FMLI thesis levels conflict with current price (stale).",
-      "disclaimer": "Decision support only; not a guarantee of returns; no fabricated values; WAIT preferred where evidence/RR is inadequate."
     }
   }
 }
