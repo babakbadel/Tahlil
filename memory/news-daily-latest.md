@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-11-30 22:37 UTC
+# Daily Economic News Digest — 2026-12-01 23:10 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **30** · Total stored: **2500**
+> New items this run: **86** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| macro_monetary | Soaring gas prices leads to biggest monthly inflation spike in four years in March - PBS | PBS | Fri, 10 Apr 2026 07:00 |
-| macro_monetary | ‘This is very real’: Surging gas prices drive inflation to highest level in 2 years - Politico | Politico | Fri, 10 Apr 2026 07:00 |
-| macro_monetary | Implications of the Iran war for U.S. inflation - Federal Reserve Bank of Dallas | Federal Reserve Bank of Dallas | Fri, 17 Apr 2026 07:00 |
-| oil | Oil Prices Slide Nearly 20% in November - Wisevoter | Wisevoter | Mon, 30 Nov 2026 17:23 |
-| oil | Brent Crude Price $95.44: OPEC+ Set to Hold Q1 2027 Output - FinanceFeeds | FinanceFeeds | Sun, 29 Nov 2026 13:43 |
-| oil | Europe Brent Spot Price FOB (Dollars per Barrel) - U.S. Energy Information Administration (EIA) (.gov) | U.S. Energy Information Administration (EIA) (.gov) | Sun, 01 Apr 2018 07:36 |
-| oil | Oil Price Today (November 30): Brent crude below $95, heads for first monthly loss since June. Can the dec - The Economi | The Economic Times | Mon, 30 Nov 2026 02:24 |
-| oil | Brent Crude Climbs $1.30 to $94.75 a Barrel on Nov. 30 - www.tokenpost.com | www.tokenpost.com | Mon, 30 Nov 2026 13:33 |
-| oil | UAE fuel prices out today: Will petrol drop below Dh4 in December? - Gulf News | Gulf News | Sun, 29 Nov 2026 20:01 |
-| oil | Oil prices show mixed trend this week - News On AIR | News On AIR | Fri, 27 Nov 2026 14:18 |
-| oil | Brent crude oil prices end a three-week losing streak. - Vietnam.vn | Vietnam.vn | Thu, 26 Nov 2026 08:00 |
-| oil | Bank Shares Rebound Up to 3% as Bank Nifty Reclaims 64,000; 3 Factors Behind Monday’s Rally - Kotak Neo | Kotak Neo | Mon, 30 Nov 2026 08:02 |
-| oil | Pre-Market 30 November 2026: GIFT Nifty Points To Positive Start For Indian Markets On Monday - Kotak Neo | Kotak Neo | Mon, 30 Nov 2026 03:01 |
-| oil | Let falling crude prices reach the pumps - The Guardian Nigeria News | The Guardian Nigeria News | Mon, 30 Nov 2026 03:33 |
-| oil | Oil prices rose slightly due to supply uncertainty - електронна зернова біржа України | електронна зернова біржа України | Mon, 30 Nov 2026 07:34 |
-| oil | Oil prices fall Friday, but post sharp weekly gains as tensions in the Middle East rise - CNBC | CNBC | Fri, 11 Sep 2026 07:00 |
-| oil | Brent settles at over $100 a barrel as Middle East conflict intensifies - Reuters | Reuters | Wed, 09 Sep 2026 07:00 |
-| oil | Brent crude oil tops $101 to close at highest level since May as fighting escalates in Persian Gulf - CNBC | CNBC | Tue, 08 Sep 2026 07:00 |
-| oil | IEA Warns Harsh Winter Could Send European Energy Bills Soaring - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 30 Nov 2026 17:00 |
-| oil | Oil Price Forecast for December 2026: Can Brent Stay Above $90? - Coinpaper | Coinpaper | Mon, 30 Nov 2026 20:38 |
-| oil | U.S. crude oil posts biggest monthly loss since March 2020 - CNBC | CNBC | Mon, 30 Nov 2026 09:24 |
-| pezeshkian | Iran Faces Financial Shortages Amid Economic Warfare, Says Pezeshkian - Aurora News | Aurora News | Mon, 30 Nov 2026 05:55 |
-| fx | Plunging rial deepens Iran's economic crisis as US blockade and sanctions bite - The National | The National | Mon, 30 Nov 2026 17:37 |
-| bourse | Iran’s rial nears 3 million to the US dollar as families struggle to get by - Iran International | Iran International | Sun, 29 Nov 2026 00:32 |
-| bourse | Stock markets slump amid Iran war as gas prices jump 30% to three-year high - The Guardian | The Guardian | Tue, 03 Mar 2026 08:00 |
-| bourse | Gulf stock markets end higher as investors await signs of progress in US-Iran talks - Reuters | Reuters | Wed, 05 Aug 2026 07:00 |
-| bourse | Gulf shares slide after US and Iran exchange strikes - Reuters | Reuters | Wed, 02 Sep 2026 07:00 |
-| oil | صعود نفت برنت به ۹۶ دلار؛ قیمت نفت افزایش یافت/6 عصر - خبرپو | خبرپو | Mon, 30 Nov 2026 06:37 |
-| macro_monetary | از عوامل موثر بر رشد پایه پولی تا عملکرد خوب بخش خصوصی در جر/باشگاه خبرنگاران - خبرپو | خبرپو | Mon, 30 Nov 2026 06:25 |
-| macro_monetary | اصلاح ناترازی بانک‌ها؛ شرط مهم مهار پایدار تورم و حفظ ارزش پ/باشگاه خبرنگاران - خبرپو | خبرپو | Sun, 29 Nov 2026 07:14 |
-| oil | Analysts trim 2026 oil price forecasts, but still see Brent averaging above $90 / Gulf Times - Gulf Times | Gulf Times | Sun, 29 Nov 2026 21:00 |
-| oil | Oil Prices Sink as U.S. Midterms Raise Market Hopes for Middle East Solution - WSJ | WSJ | Wed, 04 Nov 2026 08:00 |
-| oil | Oil heads for first monthly loss in five on Middle East exports - The Straits Times | The Straits Times | Mon, 30 Nov 2026 05:10 |
-| oil | Brent Crude Oil Rebounds Above $94 as Supply Risks Persist - VT Markets | VT Markets | Mon, 30 Nov 2026 10:33 |
-| oil | WTI and Brent Crude Oil Prices Extend as OPEC+ Delays 2027 Production Target - FXLeaders | FXLeaders | Sun, 29 Nov 2026 23:38 |
-| oil | Oil prices set for roughly 20% fall in November as Middle East crude exports continue - 联合早报 | 联合早报 | Mon, 30 Nov 2026 03:08 |
-| oil | Global Oil Prices Strengthen Today, Brent Hits $96 per Barrel but Plummets Throughout November - Aktualita.co | Aktualita.co | Mon, 30 Nov 2026 12:50 |
-| oil | Oil Prices Rise as Brent Heads for 18% Monthly Loss Despite Middle East Supply Disruptions - Share Talk | Share Talk | Mon, 30 Nov 2026 11:04 |
-| oil | Oil Price Forecast: OPEC+ Faces Growing Divisions Over Its 2027 Production Strategy - Coinpaper | Coinpaper | Sun, 29 Nov 2026 21:07 |
-| oil | OPEC+ Blinks on 2027 Targets as Geopolitics Roil Oil Flows - CMB News | CMB News | Mon, 30 Nov 2026 07:34 |
+| macro_monetary | US-Israel-Iran War Live Updates: Why Iran is Running Out of Easy Fuel Options? Tehran Faces Petrol Price Hike as War, US | The Sunday Guardian | Mon, 24 Aug 2026 07:00 |
+| macro_monetary | Iran increases gasoline price for heavy users amid economic pressures - Daily Pioneer | Daily Pioneer | Tue, 08 Sep 2026 07:00 |
+| macro_monetary | US consumer inflation hot in March amid record surge in gasoline prices - Reuters | Reuters | Fri, 10 Apr 2026 07:00 |
+| macro_monetary | Subsidy for gas trebles in Iran war fallout - The Daily Star | The Daily Star | Mon, 15 Jun 2026 07:10 |
+| macro_monetary | Iran’s gasoline price hike may add to revenues, but can it ease fuel shortage? - Iran International | Iran International | Tue, 08 Sep 2026 07:00 |
+| oil | Oil Prices Retreat As Demand Signals Weigh On Markets - Forbes | Forbes | Fri, 26 Sep 2025 17:42 |
+| oil | Petrol, diesel prices decrease ahead of festive season - South African Government News Agency | South African Government News Agency | Tue, 01 Dec 2026 12:03 |
+| oil | WTI and Brent Crude Oil Prices Extend as OPEC+ Delays 2027 Production Output Target - FXLeaders | FXLeaders | Sun, 29 Nov 2026 08:00 |
+| oil | Nifty 50 and Sensex Open Lower on Higher Crude Oil Prices; Rupee Gains - Investing.com India | Investing.com India | Tue, 01 Dec 2026 09:31 |
+| oil | 🛢️Brent Crude Rises Nearly 4% - XTB.com | XTB.com | Tue, 01 Dec 2026 14:59 |
+| oil | Oil Prices Fall, Recording First Monthly Loss Since June... - Jordan News | Jordan News | Tue, 01 Dec 2026 05:03 |
+| oil | Crude oil upside likely limited on supply surplus: Mirae Asset Sharekhan - Business Standard | Business Standard | Tue, 01 Dec 2026 07:08 |
+| oil | Brent Crude Surges Nearly 5% Poised to Return to $95: What Is Driving Oil Prices Higher Again? - TradingKey | TradingKey | Tue, 01 Dec 2026 16:20 |
+| oil | Oil rebounds after US crude's worst month since 2020 - MLQ.ai | MLQ.ai | Tue, 01 Dec 2026 08:22 |
+| oil | Dangote Refinery IPO Raises $2 Billion Amid Strong Interest - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 30 Nov 2026 14:30 |
+| oil | Global crude oil prices decline significantly in November - Nepalnews.com | Nepalnews.com | Tue, 01 Dec 2026 04:13 |
+| oil | Brent crude price trends watched as traders monitor Middle East export stability - Traders Union | Traders Union | Tue, 01 Dec 2026 18:37 |
+| oil | Crude Oil Futures Rise on Global Cues, MCX Up Rs 11 - Rediff Money | Rediff Money | Tue, 01 Dec 2026 07:36 |
+| oil | Rystad Warns Oil Market Could Face 5 Million Barrel Daily Surplus in 2027, Brent Average Seen Sliding to $80 - BigGo Fin | BigGo Finance | Tue, 01 Dec 2026 08:06 |
+| oil | Oil Prices Fall as Middle East Producers Sustain Crude Exports / - Business Post Nigeria | Business Post Nigeria | Tue, 01 Dec 2026 04:30 |
+| oil | Crude Oil Prices Rise As Strait Of Hormuz Attacks Persist - MarketForces Africa | MarketForces Africa | Tue, 01 Dec 2026 08:28 |
+| oil | Oil edges higher as Mideast disruptions counter supply glut concern - ET EnergyWorld | ET EnergyWorld | Tue, 01 Dec 2026 05:06 |
+| oil | Brent Crude Jumps 3% Intraday, Tops $93 a Barrel - bloomingbit | bloomingbit | Tue, 01 Dec 2026 13:39 |
+| oil | Will Brent crude oil price break higher as buyer support and resistance cap volatility? - Traders Union | Traders Union | Tue, 01 Dec 2026 09:19 |
+| oil | Oil Prices Set For First Monthly Decline Since June - Marine News Magazine | Marine News Magazine | Mon, 30 Nov 2026 08:55 |
+| oil | Brent falls nearly 19% in November as Gulf oil exports rise - Nation Thailand | Nation Thailand | Tue, 01 Dec 2026 00:12 |
+| oil | Brent Crude Jumps as Tanker Incidents Raise Hormuz Fears - Caspian Post | Caspian Post | Tue, 01 Dec 2026 18:25 |
+| oil | Oil Prices Recover as Hormuz Shipping Risks Counter Expectations of a Global Supply Surplus - Yahoo Finance UK | Yahoo Finance UK | Tue, 01 Dec 2026 10:22 |
+| oil | Brent Oil Slips as Supply Builds, EUR/USD and Metals Weaken on Strong Dollar - FXEmpire | FXEmpire | Tue, 01 Dec 2026 12:54 |
+| oil | Asia's Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 01 Dec 2026 08:45 |
+| oil | Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 01 Dec 2026 10:00 |
+| oil | Oil Prices Climb as Iran Intensifies Attacks on Tankers - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 01 Dec 2026 06:00 |
+| oil | Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook - WSJ | WSJ | Mon, 30 Nov 2026 21:37 |
+| oil | Oil Price Forecast: WTI and Brent Risk Deeper Losses as Exports Rise - FXEmpire | FXEmpire | Tue, 01 Dec 2026 06:43 |
+| oil | US Crude Oil Inventories Dip As Product Inventories Increase - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 01 Dec 2026 21:52 |
+| oil | Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy - MarketWat | MarketWatch | Tue, 01 Dec 2026 22:22 |
+| oil | Oil Price Forecast: Brent Jumps 3% as Middle East Supply Risks Return - Coinpaper | Coinpaper | Tue, 01 Dec 2026 14:28 |
+| oil | Oil Prices Rebound on Middle East Shipping Threats After WTI and Brent Suffer Steep November Losses - EnergyNow.com | EnergyNow.com | Tue, 01 Dec 2026 11:26 |
+| oil | Current price of oil as of December 1, 2026 - Fortune | Fortune | Tue, 01 Dec 2026 13:02 |
+| oil | Oil rises nearly 5% as demand rebounds, Middle East supply disrupted - Reuters | Reuters | Tue, 01 Dec 2026 01:45 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-11-30 22:37 UTC | 30 new | 2500 total
+NEWS_DIGEST | 2026-12-01 23:10 UTC | 86 new | 2500 total
