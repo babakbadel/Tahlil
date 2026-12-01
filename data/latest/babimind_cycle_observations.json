@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-11-30T22:47:49.729097+00:00",
+  "as_of": "2026-12-01T23:13:27.567302+00:00",
   "source": "Federal Reserve Bank of St. Louis FRED public CSV",
   "series": {
     "us_treasury_10y": {
       "status": "available",
-      "value": 4.94,
-      "observed_at": "2026-11-27",
-      "previous_value": 4.85,
+      "value": 4.93,
+      "observed_at": "2026-11-30",
+      "previous_value": 4.94,
       "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "us_treasury_2y": {
       "status": "available",
-      "value": 4.69,
-      "observed_at": "2026-11-27",
-      "previous_value": 4.61,
+      "value": 4.74,
+      "observed_at": "2026-11-30",
+      "previous_value": 4.69,
       "source": "https://fred.stlouisfed.org/series/DGS2"
     },
     "us_unemployment": {
@@ -26,7 +26,7 @@
     "us_policy_upper": {
       "status": "available",
       "value": 4.0,
-      "observed_at": "2026-11-30",
+      "observed_at": "2026-12-01",
       "previous_value": 4.0,
       "source": "https://fred.stlouisfed.org/series/DFEDTARU"
     },
@@ -46,9 +46,9 @@
     },
     "us_real_yield_10y": {
       "status": "available",
-      "value": 2.79,
-      "observed_at": "2026-11-27",
-      "previous_value": 2.73,
+      "value": 2.78,
+      "observed_at": "2026-11-30",
+      "previous_value": 2.79,
       "source": "https://fred.stlouisfed.org/series/DFII10"
     },
     "us_oil_wti": {
@@ -60,21 +60,15 @@
     }
   },
   "indicators": {
-    "us_unemployment_change": {
-      "signal": -0.10000000000000053,
-      "observed_at": "2026-10-01",
-      "source": "https://fred.stlouisfed.org/series/UNRATE",
-      "method": "last_observation_change_clipped_to_unit_range"
-    },
     "us_real_yield": {
-      "signal": 0.06000000000000005,
-      "observed_at": "2026-11-27",
+      "signal": -0.010000000000000231,
+      "observed_at": "2026-11-30",
       "source": "https://fred.stlouisfed.org/series/DFII10",
       "method": "last_observation_change_clipped_to_unit_range"
     },
     "us_yield_curve_10y_2y": {
-      "signal": 0.125,
-      "observed_at": "2026-11-27",
+      "signal": 0.09499999999999975,
+      "observed_at": "2026-11-30",
       "source": "https://fred.stlouisfed.org/series/DGS10; https://fred.stlouisfed.org/series/DGS2",
       "method": "spread_percentage_points_divided_by_two_clipped"
     }
