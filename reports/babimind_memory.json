@@ -3672,7 +3672,86 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "dc9df9abc0fae2cb4c2d"
+    },
+    {
+      "timestamp": "2026-12-02T05:07:59.305479+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "probabilities_sum": 1.0,
+        "bull": {
+          "probability": 0.35,
+          "label": "🟢",
+          "catalysts": [
+            "Hormuz/Iran escalation persists, Brent >$95",
+            "real-money net buying returns ≥3 sessions",
+            "equal-weight keeps leading cap-weighted"
+          ],
+          "confirmation": [
+            "TEDPIX holds >9,172,459 and breadth >500",
+            "cap-weighted and equal-weight both up with expanding value",
+            "FMLI holds high with volume + flow"
+          ],
+          "invalidation": [
+            "close <8,898,506 (7 آذر support)",
+            "real-money outflow accelerates"
+          ],
+          "target": "TEDPIX new highs; FMLI thesis recalibrated upward only after flow confirms"
+        },
+        "base": {
+          "probability": 0.45,
+          "label": "🟡",
+          "catalysts": [
+            "Brent choppy $88–98",
+            "managed geopolitics",
+            "continued large-cap drag / small-mid resilience"
+          ],
+          "confirmation": [
+            "TEDPIX oscillates ~9,055,743–9,194,207",
+            "equal-weight stays positive but lags",
+            "breadth 400–550"
+          ],
+          "invalidation": [
+            "break <8,898,506",
+            "breadth <300"
+          ],
+          "target": "range/transition continuation"
+        },
+        "bear": {
+          "probability": 0.2,
+          "label": "🔴",
+          "catalysts": [
+            "US-Iran de-escalation → Brent <$80",
+            "gasoline hike → inflation → liquidity tightening",
+            "real-money outflow + large-cap distribution; rial slide accelerates"
+          ],
+          "confirmation": [
+            "close <8,898,506 with rising sell queues",
+            "equal-weight turns negative",
+            "breadth <250"
+          ],
+          "invalidation": [
+            "reclaim >9,194,207 with volume + flow"
+          ],
+          "target": "TEDPIX toward 8,673,662 then 8,513,669"
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [
+        "Real/legal (Client Type) money flow — not extracted",
+        "Fund NAV / discount / portfolio-change series — not parsed",
+        "Synchronized domestic gold/coin and interest-rate quotes — missing",
+        "5-day and 20-day industry flow & relative-strength series — missing",
+        "Codal / TSE Official Gateway / IME / IFB / Statistical Center — unavailable",
+        "Options IV & Greeks synchronized source — missing (main snapshot) / incomplete quotes (BRS ask=0)",
+        "Forecasting & Decision engines — not_connected",
+        "Breadth conflict (422/184 pulse vs 558/558 daily-report) — suspected parser error",
+        "FMLI thesis price map stale (2026-09-04) vs spot ~27,810"
+      ],
+      "fingerprint": "6b3dc5e70e5ae960d2e1"
     }
   ],
-  "updated_at": "2026-12-01T23:12:56.478669+00:00"
+  "updated_at": "2026-12-02T05:07:59.312283+00:00"
 }

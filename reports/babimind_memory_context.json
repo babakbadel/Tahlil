@@ -1,42 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 59,
+  "historical_runs_available": 60,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-11-17T17:18:16.844077+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {
-        "bull": {
-          "probability": 0.45,
-          "target": "FMLI 23,000 rial / TEDPIX >8,500",
-          "catalysts": "Copper breakout >$4.80/lb, real-money net buying returns (Client Type recovery ≥3 sessions), Fiscal relief: gasoline subsidy maintained, no VAT hike",
-          "confirmation": "FMLI closes >20,000 on expanding volume + real-money inflow, TEDPIX breadth >600 advancers, Equal-weight leads cap-weighted, Copper holds >$4.50/lb",
-          "invalidation": "FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates, Hormuz closure / US-Iran kinetic conflict",
-          "probability_sum_note": "0.45 + 0.40 + 0.15 = 1.0"
-        },
-        "base": {
-          "probability": 0.4,
-          "target": "FMLI 21,500 rial / TEDPIX 7,800-8,200",
-          "catalysts": "Steady sales growth 100%+ YoY, Stable copper $4.00-4.50, Managed FX regime (NIMA ~2.0-2.2M), No new sanctions escalation",
-          "confirmation": "FMLI trades 19,400-21,500 band with moderate volume, Fundamental growth >100% YoY, Breadth 450-550",
-          "invalidation": "Sales growth slows <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.2M"
-        },
-        "bear": {
-          "probability": 0.15,
-          "target": "FMLI 18,800 rial / TEDPIX <7,500",
-          "catalysts": "Copper breakdown <$3.50/lb, Volume collapse + breadth <300, Real-money outflow accelerates, US-Iran conflict / Hormuz closure, Gasoline hike → inflation → rate hike",
-          "confirmation": "FMLI breaks <18,800 on expanding volume, Equal-weight leads down, Breadth <300",
-          "invalidation": "Price rebounds >20,000 with volume, Fundamentals re-accelerate, Geopolitical de-escalation"
-        }
-      },
-      "market_implications": null,
-      "confidence": "medium",
-      "data_gaps": [],
-      "fingerprint": "b53ccfd8c0e7824e7b6b"
-    },
     {
       "timestamp": "2026-11-17T18:47:41.844515+00:00",
       "provider": "openrouter",
@@ -980,6 +946,17 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "381f065e46b57b1f7430"
+    },
+    {
+      "timestamp": "2026-12-01T23:12:56.474767+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": "Bull / Base / Bear with probabilities:\n- Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500\n  * Key triggers: copper breakout >$4.80/lb (LME inventory draw), real-money net buying returns (≥3 sessions), Hormuz de-escalation / Qatar mediation, Fiscal relief: gasoline subsidy maintained\n  * Confirmation: FMLI closes >20,000 on expanding volume + real-money inflow, TEDPIX breadth >600 advancers, Equal-weight leads cap-weighted, Copper holds >$4.50/lb\n  * Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates, Hormuz closure / US-Iran kinetic conflict\n\n- Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200\n  * Key triggers: Steady sales growth 100%+ YoY, Stable copper $4.00-4.50, Managed FX regime (NIMA ~2.0-2.2M), No new sanctions escalation\n  * Confirmation: FMLI trades 19,400-21,500 band with moderate volume, Fundamental growth >100% YoY, Breadth 450-550\n  * Invalidation: Sales growth slows <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.2M\n\n- Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500\n  * Key triggers: Copper breakdown <$3.50/lb, Volume collapse + breadth <300, Real-money outflow accelerates, US-Iran conflict / Hormuz closure, Gasoline hike → inflation spiral → rate hike\n  * Confirmation: FMLI breaks <18,800 on expanding volume, Equal-weight leads down, Breadth <300\n  * Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate, Geopolitical de-escalation\n\n- Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0)",
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "dc9df9abc0fae2cb4c2d"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."
