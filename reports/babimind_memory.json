@@ -3751,7 +3751,85 @@
         "FMLI thesis price map stale (2026-09-04) vs spot ~27,810"
       ],
       "fingerprint": "6b3dc5e70e5ae960d2e1"
+    },
+    {
+      "timestamp": "2026-12-02T07:05:25.395594+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.42,
+          "label": "🟢 Bull",
+          "catalysts": [
+            "Copper breakout >$4.80/lb (LME inventory draw)",
+            "Real-money net buying returns ≥3 sessions",
+            "Hormuz de-escalation / Qatar mediation",
+            "Fiscal relief: gasoline subsidy maintained"
+          ],
+          "confirmation": [
+            "فملی closes >28,500 on expanding volume + real-money inflow",
+            "TEDPIX breadth >600 advancers",
+            "Equal-weight leads cap-weighted",
+            "Copper holds >$4.50/lb"
+          ],
+          "invalidation": [
+            "فملی <26,000 on volume",
+            "Copper <$4.00/lb",
+            "Real-money outflow accelerates",
+            "Hormuz closure / US-Iran kinetic conflict"
+          ],
+          "target": "TEDPIX >9,500,000 | فملی 30,000-33,000"
+        },
+        "base": {
+          "probability": 0.43,
+          "label": "🟡 Base",
+          "catalysts": [
+            "Steady sales growth 100%+ YoY for فملی",
+            "Stable copper $4.00-4.50",
+            "Managed FX regime (NIMA ~2.0-2.2M)",
+            "No new sanctions escalation"
+          ],
+          "confirmation": [
+            "فملی trades 26,000-29,000 moderate volume",
+            "Fundamental growth >100% YoY",
+            "Breadth 450-550"
+          ],
+          "invalidation": [
+            "Sales growth <50% YoY for 2 quarters",
+            "Copper -20%",
+            "USD/IRR >2.3M"
+          ],
+          "target": "TEDPIX 9,000,000-9,300,000 | فملی 27,000-29,000"
+        },
+        "bear": {
+          "probability": 0.15,
+          "label": "🔴 Bear",
+          "catalysts": [
+            "Copper breakdown <$3.50/lb",
+            "Volume collapse + breadth <300",
+            "Real-money outflow accelerates",
+            "US-Iran conflict / Hormuz closure",
+            "Gasoline hike → inflation spiral → rate hike"
+          ],
+          "confirmation": [
+            "فملی breaks <26,000 on expanding volume",
+            "Equal-weight leads down",
+            "Breadth <300"
+          ],
+          "invalidation": [
+            "Price rebounds >28,500 with volume",
+            "Fundamentals re-accelerate",
+            "Geopolitical de-escalation"
+          ],
+          "target": "TEDPIX <8,700,000 | فملی <25,000"
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "813e46d7f3afbd33797b"
     }
   ],
-  "updated_at": "2026-12-02T05:07:59.312283+00:00"
+  "updated_at": "2026-12-02T07:05:25.402580+00:00"
 }

@@ -1,83 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 60,
+  "historical_runs_available": 61,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-11-17T18:47:41.844515+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {
-        "bull": {
-          "probability": 0.45,
-          "target": "فملی 23,000 / TEDPIX >8,500",
-          "catalysts": [
-            "Copper breakout >$4.80/lb (LME inventory draw)",
-            "Hormuz de-escalation / Qatar mediation success",
-            "Real-money net buying returns (Client Type recovery ≥3 sessions)",
-            "Fiscal relief: gasoline subsidy maintained, no VAT hike"
-          ],
-          "confirmation": [
-            "فملی closes >20,000 on expanding volume + real-money inflow",
-            "TEDPIX breadth >600 advancers",
-            "Equal-weight leads cap-weighted",
-            "Copper holds >$4.50/lb"
-          ],
-          "invalidation": [
-            "فملی <18,800 on volume",
-            "Copper <$4.00/lb",
-            "Real-money outflow accelerates",
-            "Hormuz closure / US-Iran kinetic conflict"
-          ]
-        },
-        "base": {
-          "probability": 0.4,
-          "target": "فملی 21,500 / TEDPIX 7,800-8,200",
-          "catalysts": [
-            "Steady sales growth 100%+ YoY",
-            "Stable copper $4.00-4.50",
-            "Managed FX regime (NIMA ~2.0-2.2M)",
-            "No new sanctions escalation"
-          ],
-          "confirmation": [
-            "فملی trades 19,400-21,500 with moderate volume",
-            "Fundamental growth >100% YoY",
-            "Breadth 450-550"
-          ],
-          "invalidation": [
-            "Sales growth <50% YoY for 2 quarters",
-            "Copper -20%",
-            "USD/IRR >2.3M"
-          ]
-        },
-        "bear": {
-          "probability": 0.15,
-          "target": "فملی 18,800 / TEDPIX <7,500",
-          "catalysts": [
-            "Copper breakdown <$3.50/lb",
-            "Volume collapse + breadth <300",
-            "Real-money outflow accelerates",
-            "US-Iran conflict / Hormuz closure",
-            "Gasoline hike → inflation spiral → rate hike"
-          ],
-          "confirmation": [
-            "فملی breaks <18,800 on expanding volume",
-            "Equal-weight leads down",
-            "Breadth <300"
-          ],
-          "invalidation": [
-            "Price rebounds >20,000 with volume",
-            "Fundamentals re-accelerate",
-            "Geopolitical de-escalation"
-          ]
-        }
-      },
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [],
-      "fingerprint": "59d5bb1f30b8038bafce"
-    },
     {
       "timestamp": "2026-11-18T16:55:05.341305+00:00",
       "provider": "openrouter",
@@ -957,6 +882,85 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "dc9df9abc0fae2cb4c2d"
+    },
+    {
+      "timestamp": "2026-12-02T05:07:59.305479+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "probabilities_sum": 1.0,
+        "bull": {
+          "probability": 0.35,
+          "label": "🟢",
+          "catalysts": [
+            "Hormuz/Iran escalation persists, Brent >$95",
+            "real-money net buying returns ≥3 sessions",
+            "equal-weight keeps leading cap-weighted"
+          ],
+          "confirmation": [
+            "TEDPIX holds >9,172,459 and breadth >500",
+            "cap-weighted and equal-weight both up with expanding value",
+            "FMLI holds high with volume + flow"
+          ],
+          "invalidation": [
+            "close <8,898,506 (7 آذر support)",
+            "real-money outflow accelerates"
+          ],
+          "target": "TEDPIX new highs; FMLI thesis recalibrated upward only after flow confirms"
+        },
+        "base": {
+          "probability": 0.45,
+          "label": "🟡",
+          "catalysts": [
+            "Brent choppy $88–98",
+            "managed geopolitics",
+            "continued large-cap drag / small-mid resilience"
+          ],
+          "confirmation": [
+            "TEDPIX oscillates ~9,055,743–9,194,207",
+            "equal-weight stays positive but lags",
+            "breadth 400–550"
+          ],
+          "invalidation": [
+            "break <8,898,506",
+            "breadth <300"
+          ],
+          "target": "range/transition continuation"
+        },
+        "bear": {
+          "probability": 0.2,
+          "label": "🔴",
+          "catalysts": [
+            "US-Iran de-escalation → Brent <$80",
+            "gasoline hike → inflation → liquidity tightening",
+            "real-money outflow + large-cap distribution; rial slide accelerates"
+          ],
+          "confirmation": [
+            "close <8,898,506 with rising sell queues",
+            "equal-weight turns negative",
+            "breadth <250"
+          ],
+          "invalidation": [
+            "reclaim >9,194,207 with volume + flow"
+          ],
+          "target": "TEDPIX toward 8,673,662 then 8,513,669"
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [
+        "Real/legal (Client Type) money flow — not extracted",
+        "Fund NAV / discount / portfolio-change series — not parsed",
+        "Synchronized domestic gold/coin and interest-rate quotes — missing",
+        "5-day and 20-day industry flow & relative-strength series — missing",
+        "Codal / TSE Official Gateway / IME / IFB / Statistical Center — unavailable",
+        "Options IV & Greeks synchronized source — missing (main snapshot) / incomplete quotes (BRS ask=0)",
+        "Forecasting & Decision engines — not_connected",
+        "Breadth conflict (422/184 pulse vs 558/558 daily-report) — suspected parser error",
+        "FMLI thesis price map stale (2026-09-04) vs spot ~27,810"
+      ],
+      "fingerprint": "6b3dc5e70e5ae960d2e1"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."
