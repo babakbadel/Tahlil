@@ -1,77 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 61,
+  "historical_runs_available": 62,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-11-18T16:55:05.341305+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {
-        "bull": {
-          "probability": 0.3,
-          "label": "🟢 Bull",
-          "catalysts": [
-            "بازگشت پایدار پول حقیقی",
-            "عبور شاخص از ۸٬۵۱۳٬۶۶۹ با عرض بازار >۳۵۰",
-            "ادامه قدرت پالایشی‌ها و فلزات",
-            "کاهش تنش خلیج فارس"
-          ],
-          "confirmation": [
-            "شاخص کل > ۸٬۵۱۳٬۶۶۹",
-            "هم‌وزن مثبت و breadth > 350",
-            "خالص خرید حقیقی مثبت ≥ ۳ جلسه"
-          ],
-          "invalidation": [
-            "شکست ۸٬۳۵۴٬۰۰۰",
-            "تشدید خروج پول حقیقی"
-          ]
-        },
-        "base": {
-          "probability": 0.45,
-          "label": "🟡 Base",
-          "catalysts": [
-            "نوسان بین ۸٬۳۵۴٬۰۰۰ تا ۸٬۵۱۳٬۶۶۹",
-            "چرخش صنعتی محدود",
-            "نفت حول ۹۳ دلار",
-            "ریسک ژئوپلیتیک کنترل‌شده"
-          ],
-          "confirmation": [
-            "حفظ محدوده ۸٬۳۵۴٬۰۰۰–۸٬۵۱۳٬۶۶۹",
-            "breadth بین ۲۵۰ تا ۳۵۰",
-            "خروج پول حقیقی کاهشی"
-          ],
-          "invalidation": [
-            "شکست ۸٬۱۳۷٬۹۶۴",
-            "جهش شاخص با حجم بدون پول حقیقی"
-          ]
-        },
-        "bear": {
-          "probability": 0.25,
-          "label": "🔴 Bear",
-          "catalysts": [
-            "تشدید محاصره/تنش نظامی",
-            "افزایش ذخایر نفت و افت شدید برنت",
-            "تشدید خروج پول حقیقی",
-            "ضعف ادامه‌دار بزرگ‌ها"
-          ],
-          "confirmation": [
-            "شکست ۸٬۱۳۷٬۹۶۴",
-            "صف فروش > صف خرید",
-            "خروج پول حقیقی加速"
-          ],
-          "invalidation": [
-            "بازگشت > ۸٬۵۱۳٬۶۶۹ با حجم",
-            "بهبود پایدار breadth"
-          ]
-        }
-      },
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [],
-      "fingerprint": "67307b05a55649783275"
-    },
     {
       "timestamp": "2026-11-18T18:14:28.777251+00:00",
       "provider": "openrouter",
@@ -961,6 +892,84 @@
         "FMLI thesis price map stale (2026-09-04) vs spot ~27,810"
       ],
       "fingerprint": "6b3dc5e70e5ae960d2e1"
+    },
+    {
+      "timestamp": "2026-12-02T07:05:25.395594+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.42,
+          "label": "🟢 Bull",
+          "catalysts": [
+            "Copper breakout >$4.80/lb (LME inventory draw)",
+            "Real-money net buying returns ≥3 sessions",
+            "Hormuz de-escalation / Qatar mediation",
+            "Fiscal relief: gasoline subsidy maintained"
+          ],
+          "confirmation": [
+            "فملی closes >28,500 on expanding volume + real-money inflow",
+            "TEDPIX breadth >600 advancers",
+            "Equal-weight leads cap-weighted",
+            "Copper holds >$4.50/lb"
+          ],
+          "invalidation": [
+            "فملی <26,000 on volume",
+            "Copper <$4.00/lb",
+            "Real-money outflow accelerates",
+            "Hormuz closure / US-Iran kinetic conflict"
+          ],
+          "target": "TEDPIX >9,500,000 | فملی 30,000-33,000"
+        },
+        "base": {
+          "probability": 0.43,
+          "label": "🟡 Base",
+          "catalysts": [
+            "Steady sales growth 100%+ YoY for فملی",
+            "Stable copper $4.00-4.50",
+            "Managed FX regime (NIMA ~2.0-2.2M)",
+            "No new sanctions escalation"
+          ],
+          "confirmation": [
+            "فملی trades 26,000-29,000 moderate volume",
+            "Fundamental growth >100% YoY",
+            "Breadth 450-550"
+          ],
+          "invalidation": [
+            "Sales growth <50% YoY for 2 quarters",
+            "Copper -20%",
+            "USD/IRR >2.3M"
+          ],
+          "target": "TEDPIX 9,000,000-9,300,000 | فملی 27,000-29,000"
+        },
+        "bear": {
+          "probability": 0.15,
+          "label": "🔴 Bear",
+          "catalysts": [
+            "Copper breakdown <$3.50/lb",
+            "Volume collapse + breadth <300",
+            "Real-money outflow accelerates",
+            "US-Iran conflict / Hormuz closure",
+            "Gasoline hike → inflation spiral → rate hike"
+          ],
+          "confirmation": [
+            "فملی breaks <26,000 on expanding volume",
+            "Equal-weight leads down",
+            "Breadth <300"
+          ],
+          "invalidation": [
+            "Price rebounds >28,500 with volume",
+            "Fundamentals re-accelerate",
+            "Geopolitical de-escalation"
+          ],
+          "target": "TEDPIX <8,700,000 | فملی <25,000"
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "813e46d7f3afbd33797b"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."
