@@ -1,41 +1,78 @@
 {
-  "as_of": "2026-12-02T07:06:02.319873+00:00",
+  "as_of": "2026-12-03T04:21:44.973822+00:00",
   "source": "Federal Reserve Bank of St. Louis FRED public CSV",
   "series": {
     "us_treasury_10y": {
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "status": "available",
+      "value": 5.06,
+      "observed_at": "2026-12-01",
+      "previous_value": 4.93,
+      "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "us_treasury_2y": {
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "status": "available",
+      "value": 4.84,
+      "observed_at": "2026-12-01",
+      "previous_value": 4.74,
+      "source": "https://fred.stlouisfed.org/series/DGS2"
     },
     "us_unemployment": {
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "status": "available",
+      "value": 4.1,
+      "observed_at": "2026-10-01",
+      "previous_value": 4.2,
+      "source": "https://fred.stlouisfed.org/series/UNRATE"
     },
     "us_policy_upper": {
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "status": "available",
+      "value": 4.0,
+      "observed_at": "2026-12-02",
+      "previous_value": 4.0,
+      "source": "https://fred.stlouisfed.org/series/DFEDTARU"
     },
     "us_cpi": {
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "status": "available",
+      "value": 337.476,
+      "observed_at": "2026-10-01",
+      "previous_value": 336.298,
+      "source": "https://fred.stlouisfed.org/series/CPIAUCSL"
     },
     "us_payrolls": {
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "status": "available",
+      "value": 159293.0,
+      "observed_at": "2026-10-01",
+      "previous_value": 159128.0,
+      "source": "https://fred.stlouisfed.org/series/PAYEMS"
     },
     "us_real_yield_10y": {
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "status": "available",
+      "value": 2.88,
+      "observed_at": "2026-12-01",
+      "previous_value": 2.78,
+      "source": "https://fred.stlouisfed.org/series/DFII10"
     },
     "us_oil_wti": {
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "status": "available",
+      "value": 86.72,
+      "observed_at": "2026-12-01",
+      "previous_value": 82.77,
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     }
   },
-  "indicators": {},
+  "indicators": {
+    "us_real_yield": {
+      "signal": 0.10000000000000009,
+      "observed_at": "2026-12-01",
+      "source": "https://fred.stlouisfed.org/series/DFII10",
+      "method": "last_observation_change_clipped_to_unit_range"
+    },
+    "us_yield_curve_10y_2y": {
+      "signal": 0.10999999999999988,
+      "observed_at": "2026-12-01",
+      "source": "https://fred.stlouisfed.org/series/DGS10; https://fred.stlouisfed.org/series/DGS2",
+      "method": "spread_percentage_points_divided_by_two_clipped"
+    }
+  },
   "iran_reference": {
     "unemployment_rate": {
       "value": 9.1,
