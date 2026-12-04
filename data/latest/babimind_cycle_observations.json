@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-03T11:41:15.687391+00:00",
+  "as_of": "2026-12-04T05:42:27.060947+00:00",
   "source": "Federal Reserve Bank of St. Louis FRED public CSV",
   "series": {
     "us_treasury_10y": {
       "status": "available",
-      "value": 5.06,
-      "observed_at": "2026-12-01",
-      "previous_value": 4.93,
+      "value": 5.07,
+      "observed_at": "2026-12-02",
+      "previous_value": 5.06,
       "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "us_treasury_2y": {
       "status": "available",
-      "value": 4.84,
-      "observed_at": "2026-12-01",
-      "previous_value": 4.74,
+      "value": 4.86,
+      "observed_at": "2026-12-02",
+      "previous_value": 4.84,
       "source": "https://fred.stlouisfed.org/series/DGS2"
     },
     "us_unemployment": {
@@ -26,7 +26,7 @@
     "us_policy_upper": {
       "status": "available",
       "value": 4.0,
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-03",
       "previous_value": 4.0,
       "source": "https://fred.stlouisfed.org/series/DFEDTARU"
     },
@@ -46,9 +46,9 @@
     },
     "us_real_yield_10y": {
       "status": "available",
-      "value": 2.88,
-      "observed_at": "2026-12-01",
-      "previous_value": 2.78,
+      "value": 2.91,
+      "observed_at": "2026-12-02",
+      "previous_value": 2.88,
       "source": "https://fred.stlouisfed.org/series/DFII10"
     },
     "us_oil_wti": {
@@ -61,14 +61,14 @@
   },
   "indicators": {
     "us_real_yield": {
-      "signal": 0.10000000000000009,
-      "observed_at": "2026-12-01",
+      "signal": 0.03000000000000025,
+      "observed_at": "2026-12-02",
       "source": "https://fred.stlouisfed.org/series/DFII10",
       "method": "last_observation_change_clipped_to_unit_range"
     },
     "us_yield_curve_10y_2y": {
-      "signal": 0.10999999999999988,
-      "observed_at": "2026-12-01",
+      "signal": 0.10499999999999998,
+      "observed_at": "2026-12-02",
       "source": "https://fred.stlouisfed.org/series/DGS10; https://fred.stlouisfed.org/series/DGS2",
       "method": "spread_percentage_points_divided_by_two_clipped"
     }
