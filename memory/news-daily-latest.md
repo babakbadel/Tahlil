@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-03 11:38 UTC
+# Daily Economic News Digest — 2026-12-04 05:40 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **11** · Total stored: **2500**
+> New items this run: **51** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| oil | Oil rises for a third day as Gulf shipping attacks increase supply worries - ET EnergyWorld | ET EnergyWorld | Thu, 03 Dec 2026 10:47 |
-| oil | Brent Crude Falls Below $90 for First Time Since August - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 10 Nov 2026 08:00 |
-| oil | Oil News: Crude Oil Sellers Press as US Stock Build Tests Gulf Risk Premium - FXEmpire | FXEmpire | Thu, 03 Dec 2026 11:02 |
-| oil | Oil Price Forecast 2027: How Far Could Brent Crude Fall? - Morningstar | Morningstar | Thu, 03 Dec 2026 11:22 |
-| geopolitics | Iranian Oil Transferred Between Tankers as US Widens Blockade - gCaptain | gCaptain | Fri, 20 Nov 2026 08:00 |
-| geopolitics | Live - Iran enters winter with two-thirds of war-lost gas capacity still offline - Iran International | Iran International | Thu, 03 Dec 2026 06:58 |
-| geopolitics | Iran is testing the limits of Trump’s blockade, but struggling to break through - The Washington Post | The Washington Post | Thu, 03 Dec 2026 11:07 |
-| geopolitics | Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed - Time Magazine | Time Magazine | Thu, 03 Dec 2026 10:45 |
-| pezeshkian | Embattled Iranian president admits crippling US sanctions suffocating Tehran: ‘We are in a war situation’ - New York Pos | New York Post | Sat, 29 Aug 2026 07:00 |
-| oil | نفت برنت صعودی شد / سایه تنش‌های خاورمیانه بر بازار جهانی نفت - خبرپو | خبرپو | Wed, 02 Dec 2026 05:44 |
-| macro_monetary | داده‌های پولی در برابر ادعای فروپاشی - روزنامه ایران | روزنامه ایران | Thu, 03 Dec 2026 11:11 |
-| macro_monetary | Iran increases gasoline price for heavy users amid economic pressures - The Pioneer | The Pioneer | Tue, 08 Sep 2026 07:00 |
-| oil | Global Oil Price Hits $100 a Barrel for First Time Since May - The New York Times | The New York Times | Thu, 23 Jul 2026 07:00 |
-| oil | U.S. Crude Inventories Fall As Brent Prices Soar - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 10 Sep 2026 07:00 |
-| oil | Malaysia's Crude Oil Production Declines In 3Q, Lower Prices Weigh On Petroleum Export Revenue - BusinessToday Malaysia | BusinessToday Malaysia | Thu, 03 Dec 2026 07:20 |
-| oil | EIA raises third-quarter Brent forecast to $85/bbl on Strait of Hormuz disruptions - Oil & Gas Journal | Oil & Gas Journal | Wed, 12 Aug 2026 07:00 |
-| oil | Crude oil futures trade flat amid continued attacks in West Asia - BusinessLine | BusinessLine | Thu, 03 Dec 2026 04:14 |
-| oil | Oil extends rally as fresh attacks on Hormuz shipments raise supply fears - Business Standard | Business Standard | Thu, 03 Dec 2026 02:30 |
-| oil | J.P. Morgan Commodities Outlook: Gold Target at $4,500 in Q4 2027, Brent Crude Under Medium-to-Long-Term Pressure - 深潮Te | 深潮TechFlow | Thu, 03 Dec 2026 08:54 |
-| oil | Strait of Hormuz Attacks Push Crude Oil Higher, Revive Supply Concerns - APAC Media | APAC Media | Thu, 03 Dec 2026 05:42 |
-| oil | Crude Oil Prices Rally as Iran Attacks Raise Supply Fears - Business Post Nigeria | Business Post Nigeria | Thu, 03 Dec 2026 07:47 |
-| oil | Brent crude tops USD 95, what is driving the rise? - IDNFinancials | IDNFinancials | Thu, 03 Dec 2026 04:40 |
-| oil | Oil Prices Up - 02-12-26 - Armenpress | Armenpress | Thu, 03 Dec 2026 05:11 |
-| oil | Crude Oil Futures Fall on Weak Global Cues & Profit Taking - Rediff MoneyWiz | Rediff MoneyWiz | Thu, 03 Dec 2026 07:59 |
-| oil | Natural Gas and Oil Forecast: Hormuz Attacks Lift Oil a Third Day, Can Brent Clear $96.51? - FXEmpire | FXEmpire | Thu, 03 Dec 2026 05:55 |
-| oil | Oil prices tumble for the week as investors weigh Iran conflict risk after midterm elections - CNBC | CNBC | Fri, 06 Nov 2026 08:00 |
-| oil | Shafaq News..Oil extends gains amid Middle East supply concerns - شفق نيوز | شفق نيوز | Thu, 03 Dec 2026 05:49 |
-| oil | Oil prices fall as Brent crude drops 0.7% - grafa.com | grafa.com | Thu, 03 Dec 2026 09:19 |
-| oil | Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters | Reuters | Thu, 03 Dec 2026 02:13 |
-| oil | December 3, 2026: Brent crude oil price on Dec 3, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood | Robinhood | Wed, 02 Dec 2026 13:10 |
-| oil | The 2027 Oil Glut Exists on Paper, Not in the Tanks - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 01:00 |
-| geopolitics | Iran’s export floor disappears as crude falls to 210kbd - Vortexa | Vortexa | Tue, 15 Sep 2026 07:00 |
-| geopolitics | Iran oil and gas exports nearly zero, Malaysia EOPL reserves dry up - Seatrade Maritime News | Seatrade Maritime News | Mon, 09 Nov 2026 08:00 |
-| geopolitics | Iran’s tanker transfer fuels talk of challenge to US blockade - Arabian Gulf Business Insight / AGBI | Arabian Gulf Business Insight | AGBI | Fri, 20 Nov 2026 08:00 |
-| geopolitics | Reports Claim Iran Is Preparing Oil Convoy to Test U.S. Blockade - The Maritime Executive | The Maritime Executive | Fri, 20 Nov 2026 08:00 |
-| geopolitics | The Iran war is squeezing the Gulf’s plans for life after oil - Chatham House | Chatham House | Tue, 01 Dec 2026 13:44 |
-| geopolitics | How is Iran’s regime still in power? - GZERO Media | GZERO Media | Wed, 02 Dec 2026 20:48 |
-| geopolitics | Trump says US no longer seeking Iran agreement as Middle East tensions persist - CGTN | CGTN | Wed, 02 Dec 2026 02:33 |
-| geopolitics | Iran Update, December 2, 2026 - Critical Threats | Critical Threats | Wed, 02 Dec 2026 22:38 |
-| geopolitics | Iran war updates: Tanker attacked in Hormuz as energy threats continue - Al Jazeera | Al Jazeera | Wed, 02 Dec 2026 12:48 |
+| macro_monetary | Gas prices up 16 cents in Calgary — biggest hike in Canada — as Iran war stokes inflation fears - Calgary Herald | Calgary Herald | Mon, 09 Nov 2026 08:00 |
+| oil | Oil Prices Edge Higher After More Than 2% Drop, Middle East Risks Persist - BusinessToday Malaysia | BusinessToday Malaysia | Fri, 04 Dec 2026 02:08 |
+| oil | Venezuela's Opposition Vows to Attract $200 Billion Energy Investment - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 02 Dec 2026 23:00 |
+| oil | Brent rises 0.6% on 2 Dec after Iran reports tanker fires - Nation Thailand | Nation Thailand | Thu, 03 Dec 2026 00:33 |
+| oil | Oil prices steady as rising US inventories ease West Asian supply fears - Business Standard | Business Standard | Fri, 04 Dec 2026 03:08 |
+| oil | Oil falls as market weighs mounting supply and Gulf tanker attacks - CNBC | CNBC | Thu, 03 Dec 2026 06:37 |
+| oil | Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper | Coinpaper | Thu, 03 Dec 2026 13:39 |
+| oil | Oil prices increase after biggest gain in 2 months - Transport Topics | Transport Topics | Wed, 02 Dec 2026 13:23 |
+| oil | Brent Oil Forecast: Iraq Eyes OPEC Exit — Is the 2027 Supply Glut Priced In? - FXEmpire | FXEmpire | Thu, 03 Dec 2026 18:56 |
+| oil | Oil Prices Down - 03-12-26 - Armenpress | Armenpress | Fri, 04 Dec 2026 04:53 |
+| oil | Oil Prices Rise Again After Tanker Mine Strikes Near Strait of Hormuz - Around Prague | Around Prague | Thu, 03 Dec 2026 23:11 |
+| oil | Oil prices fall as Brent crude drops 0.7% - grafa.com | grafa.com | Thu, 03 Dec 2026 14:12 |
+| oil | Oil Prices Drop As US Inventories Surge, Brent Dips Below $94 - MarketForces Africa | MarketForces Africa | Thu, 03 Dec 2026 19:32 |
+| oil | Oil prices ease as traders assess fighting over Hormuz - Transport Topics | Transport Topics | Thu, 03 Dec 2026 16:22 |
+| oil | Crude Oil Price Forecast: Four Straight Inventory Builds Challenge Bulls - FXEmpire | FXEmpire | Thu, 03 Dec 2026 13:04 |
+| oil | Oil Prices Retreat as Rising U.S. Crude Inventories and Record Production Offset Middle East Supply Risks - EnergyNow.co | EnergyNow.com | Thu, 03 Dec 2026 11:32 |
+| oil | Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks - Yahoo Finance | Yahoo Finance | Thu, 03 Dec 2026 19:01 |
+| oil | Shafaq News..Oil prices extend losses on rising US supplies - شفق نيوز | شفق نيوز | Fri, 04 Dec 2026 05:19 |
+| oil | Crude oil price today: Brent futures fall as US production increases - BusinessLine | BusinessLine | Fri, 04 Dec 2026 04:14 |
+| oil | Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters | Reuters | Thu, 03 Dec 2026 02:13 |
+| oil | Current price of oil as of Dec. 3, 2026 - Fortune | Fortune | Thu, 03 Dec 2026 14:31 |
+| oil | Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears - WSJ | WSJ | Thu, 03 Dec 2026 13:15 |
+| oil | Oil Price Forecast 2027: How Far Could Brent Crude Fall? - Morningstar | Morningstar | Thu, 03 Dec 2026 11:06 |
+| oil | Trump's Diesel Deal With Putin Ends Without a Single Delivery - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 16:00 |
+| oil | ExxonMobil Unleashes Its Next Wave of Oil Production Growth - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 02 Dec 2026 20:00 |
+| oil | Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 17:00 |
+| oil | A Democratic Congress Can't Fix Clean Energy's Cost of Capital - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 00:00 |
+| oil | Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 02 Dec 2026 21:00 |
+| oil | Dangote Eyes Third Megarefinery as European Refiners Retreat - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 18:31 |
+| oil | Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 14:20 |
+| geopolitics | Iran Oil Exports Near Zero But Peace Deal Not Likely, FGE Says - gCaptain | gCaptain | Fri, 06 Nov 2026 08:00 |
+| geopolitics | Trump's 'Ironclad' Blockade Has Cost Iran Over $33 Billion, U.S. Says. Washington Believes Tehran Is 'Running Out Of Tim | International Business Times | Thu, 03 Dec 2026 23:14 |
+| geopolitics | Iran Seeks to Expand Scope of Its Strait of Hormuz Attacks - The Maritime Executive | The Maritime Executive | Wed, 02 Dec 2026 18:44 |
+| geopolitics | Energy markets adapt to the Hormuz shock - GIS Reports | GIS Reports | Thu, 03 Dec 2026 07:00 |
+| geopolitics | ‘Ghost ships’ litter Strait of Hormuz as crews flee vessels due to US blockade and Iranian attacks - The Independent | The Independent | Thu, 03 Dec 2026 17:26 |
+| geopolitics | Iran Update, December 2, 2026 - Institute for the Study of War | Institute for the Study of War | Thu, 03 Dec 2026 05:35 |
+| geopolitics | Oil Prices Edge Lower Despite Mounting Middle East Supply Risks - Yahoo Finance | Yahoo Finance | Thu, 03 Dec 2026 05:50 |
+| geopolitics | Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war - Al Jazeera | Al Jazeera | Fri, 04 Dec 2026 05:29 |
+| geopolitics | Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News | CBS News | Fri, 04 Dec 2026 00:17 |
+| pezeshkian | Brent Crude Rises to $103 as Iran Vows Never to Surrender to US / - Business Post Nigeria | Business Post Nigeria | Thu, 24 Sep 2026 07:00 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-03 11:38 UTC | 11 new | 2500 total
+NEWS_DIGEST | 2026-12-04 05:40 UTC | 51 new | 2500 total
