@@ -1,19 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 63,
+  "historical_runs_available": 64,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-11-19T13:56:40.961404+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {},
-      "market_implications": null,
-      "confidence": 75,
-      "data_gaps": [],
-      "fingerprint": "48f2bf677d9b82c916bb"
-    },
     {
       "timestamp": "2026-11-19T17:01:23.612259+00:00",
       "provider": "openrouter",
@@ -911,6 +900,82 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "f9a90ebbae246ccc6ef1"
+    },
+    {
+      "timestamp": "2026-12-04T05:41:55.982956+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.4,
+          "label": "🟢 Bull",
+          "target": "TEDPIX سقفهای جدید >۹٬۳۹۰٬۵۸۲ / فملی ۳۰٬۰۰۰–۳۲٬۰۰۰",
+          "catalysts": [
+            "تداوم ورود پول حقیقی ≥۳ جلسه",
+            "ثبت برنت >۹۰ و فلزات/مس قوی",
+            "هموزن سبقت بگیرد و عرض >۵۰۰"
+          ],
+          "confirmation": [
+            "close >۹٬۳۹۰٬۵۸۲ با حجم و جریان مثبت",
+            "فملی close >۲۹٬۰۰۰ با حجم"
+          ],
+          "invalidation": [
+            "close <۸٬۸۹۸٬۵۰۶",
+            "خروج حقیقی تشدید شود"
+          ]
+        },
+        "base": {
+          "probability": 0.4,
+          "label": "🟡 Base",
+          "target": "TEDPIX ۹٬۱۷۲٬۴۵۹–۹٬۳۹۰٬۵۸۲ / فملی ۲۷٬۰۰۰–۲۹٬۰۰۰",
+          "catalysts": [
+            "نفت نوسانی ۸۸–۹۸",
+            "ژئوپلیتیک مدیریتشده",
+            "چرخش صنعتی محدود"
+          ],
+          "confirmation": [
+            "حفظ محدوده",
+            "عرض ۴۰۰–۵۵۰"
+          ],
+          "invalidation": [
+            "شکست <۸٬۸۹۸٬۵۰۶",
+            "برنت پایدار <۸۵"
+          ]
+        },
+        "bear": {
+          "probability": 0.2,
+          "label": "🔴 Bear",
+          "target": "TEDPIX ۸٬۶۷۳٬۶۶۲ سپس ۸٬۳۵۴٬۰۰۷ / فملی <۲۶٬۰۰۰",
+          "catalysts": [
+            "توافق/تنشزدایی → سقوط برنت <۸۰",
+            "گرانی بنزین → تورم → انقباض نقدینگی",
+            "خروج حقیقی + توزیع توسط بزرگها"
+          ],
+          "confirmation": [
+            "close <۸٬۸۹۸٬۵۰۶ با صف فروش",
+            "هموزن منفی",
+            "عرض <۳۰۰"
+          ],
+          "invalidation": [
+            "بازگشت >۹٬۳۹۰٬۵۸۲ با حجم و جریان"
+          ]
+        },
+        "probability_sum": 1.0
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [
+        "جریان حقیقی/قانونی (Client Type) — بدون مقدار",
+        "NAV/حباب/پرتفوی صندوقها — استخراج نشد",
+        "قیمتهای همگام دلار/طلا/سکه و نرخ سود — موجود نیست",
+        "سری ۵ و ۲۰ روزهٔ جریان و RS صنعت — موجود نیست",
+        "Codal / دروازهٔ رسمی TSE / IME / IFB / مرکز آمار — unavailable",
+        "finpy TSE price history — timeout برای همهٔ نمادها",
+        "global_market_snapshot و Forecasting/Decision engine — not_connected",
+        "خبرگزاریهای بزرگ (رویترز/بلومبرگ/FT/WSJ/Investing) — مسدود (401/403)"
+      ],
+      "fingerprint": "6f02f07ddf6c972be152"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."

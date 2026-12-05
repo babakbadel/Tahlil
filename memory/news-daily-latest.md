@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-04 05:40 UTC
+# Daily Economic News Digest — 2026-12-05 13:51 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **51** · Total stored: **2500**
+> New items this run: **102** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| macro_monetary | Gas prices up 16 cents in Calgary — biggest hike in Canada — as Iran war stokes inflation fears - Calgary Herald | Calgary Herald | Mon, 09 Nov 2026 08:00 |
-| oil | Oil Prices Edge Higher After More Than 2% Drop, Middle East Risks Persist - BusinessToday Malaysia | BusinessToday Malaysia | Fri, 04 Dec 2026 02:08 |
-| oil | Venezuela's Opposition Vows to Attract $200 Billion Energy Investment - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 02 Dec 2026 23:00 |
-| oil | Brent rises 0.6% on 2 Dec after Iran reports tanker fires - Nation Thailand | Nation Thailand | Thu, 03 Dec 2026 00:33 |
-| oil | Oil prices steady as rising US inventories ease West Asian supply fears - Business Standard | Business Standard | Fri, 04 Dec 2026 03:08 |
-| oil | Oil falls as market weighs mounting supply and Gulf tanker attacks - CNBC | CNBC | Thu, 03 Dec 2026 06:37 |
-| oil | Oil Price Forecast: Could Crude Fall Below $80 as US Inventories Rise? - Coinpaper | Coinpaper | Thu, 03 Dec 2026 13:39 |
-| oil | Oil prices increase after biggest gain in 2 months - Transport Topics | Transport Topics | Wed, 02 Dec 2026 13:23 |
-| oil | Brent Oil Forecast: Iraq Eyes OPEC Exit — Is the 2027 Supply Glut Priced In? - FXEmpire | FXEmpire | Thu, 03 Dec 2026 18:56 |
-| oil | Oil Prices Down - 03-12-26 - Armenpress | Armenpress | Fri, 04 Dec 2026 04:53 |
-| oil | Oil Prices Rise Again After Tanker Mine Strikes Near Strait of Hormuz - Around Prague | Around Prague | Thu, 03 Dec 2026 23:11 |
-| oil | Oil prices fall as Brent crude drops 0.7% - grafa.com | grafa.com | Thu, 03 Dec 2026 14:12 |
-| oil | Oil Prices Drop As US Inventories Surge, Brent Dips Below $94 - MarketForces Africa | MarketForces Africa | Thu, 03 Dec 2026 19:32 |
-| oil | Oil prices ease as traders assess fighting over Hormuz - Transport Topics | Transport Topics | Thu, 03 Dec 2026 16:22 |
-| oil | Crude Oil Price Forecast: Four Straight Inventory Builds Challenge Bulls - FXEmpire | FXEmpire | Thu, 03 Dec 2026 13:04 |
-| oil | Oil Prices Retreat as Rising U.S. Crude Inventories and Record Production Offset Middle East Supply Risks - EnergyNow.co | EnergyNow.com | Thu, 03 Dec 2026 11:32 |
-| oil | Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks - Yahoo Finance | Yahoo Finance | Thu, 03 Dec 2026 19:01 |
-| oil | Shafaq News..Oil prices extend losses on rising US supplies - شفق نيوز | شفق نيوز | Fri, 04 Dec 2026 05:19 |
-| oil | Crude oil price today: Brent futures fall as US production increases - BusinessLine | BusinessLine | Fri, 04 Dec 2026 04:14 |
-| oil | Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters | Reuters | Thu, 03 Dec 2026 02:13 |
-| oil | Current price of oil as of Dec. 3, 2026 - Fortune | Fortune | Thu, 03 Dec 2026 14:31 |
-| oil | Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears - WSJ | WSJ | Thu, 03 Dec 2026 13:15 |
-| oil | Oil Price Forecast 2027: How Far Could Brent Crude Fall? - Morningstar | Morningstar | Thu, 03 Dec 2026 11:06 |
-| oil | Trump's Diesel Deal With Putin Ends Without a Single Delivery - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 16:00 |
-| oil | ExxonMobil Unleashes Its Next Wave of Oil Production Growth - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 02 Dec 2026 20:00 |
-| oil | Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 17:00 |
-| oil | A Democratic Congress Can't Fix Clean Energy's Cost of Capital - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 00:00 |
-| oil | Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 02 Dec 2026 21:00 |
-| oil | Dangote Eyes Third Megarefinery as European Refiners Retreat - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 18:31 |
-| oil | Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 03 Dec 2026 14:20 |
-| geopolitics | Iran Oil Exports Near Zero But Peace Deal Not Likely, FGE Says - gCaptain | gCaptain | Fri, 06 Nov 2026 08:00 |
-| geopolitics | Trump's 'Ironclad' Blockade Has Cost Iran Over $33 Billion, U.S. Says. Washington Believes Tehran Is 'Running Out Of Tim | International Business Times | Thu, 03 Dec 2026 23:14 |
-| geopolitics | Iran Seeks to Expand Scope of Its Strait of Hormuz Attacks - The Maritime Executive | The Maritime Executive | Wed, 02 Dec 2026 18:44 |
-| geopolitics | Energy markets adapt to the Hormuz shock - GIS Reports | GIS Reports | Thu, 03 Dec 2026 07:00 |
-| geopolitics | ‘Ghost ships’ litter Strait of Hormuz as crews flee vessels due to US blockade and Iranian attacks - The Independent | The Independent | Thu, 03 Dec 2026 17:26 |
-| geopolitics | Iran Update, December 2, 2026 - Institute for the Study of War | Institute for the Study of War | Thu, 03 Dec 2026 05:35 |
-| geopolitics | Oil Prices Edge Lower Despite Mounting Middle East Supply Risks - Yahoo Finance | Yahoo Finance | Thu, 03 Dec 2026 05:50 |
-| geopolitics | Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war - Al Jazeera | Al Jazeera | Fri, 04 Dec 2026 05:29 |
-| geopolitics | Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News | CBS News | Fri, 04 Dec 2026 00:17 |
-| pezeshkian | Brent Crude Rises to $103 as Iran Vows Never to Surrender to US / - Business Post Nigeria | Business Post Nigeria | Thu, 24 Sep 2026 07:00 |
+| macro_monetary | Brazil to Subsidize Gasoline as Lula Ramps Up Election Stimulus - Bloomberg | Bloomberg | Wed, 13 May 2026 07:00 |
+| macro_monetary | Iran War Fans Steep Fuel Hikes in Africa, Presidential Pay Cut - Bloomberg | Bloomberg | Wed, 01 Apr 2026 07:00 |
+| macro_monetary | Iranian State Media Warns of Social Explosion Over Looming Fuel Price Hikes - National Council of Resistance of Iran - N | National Council of Resistance of Iran - NCRI | Tue, 25 Aug 2026 07:00 |
+| macro_monetary | Iran’s Fuel Freeze and $127 Billion IOU: Why Economic Failure Is Becoming a Political Crisis - National Council of Resis | National Council of Resistance of Iran - NCRI | Sat, 15 Aug 2026 07:00 |
+| oil | Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption - The National | The National | Fri, 04 Dec 2026 13:49 |
+| oil | Brent crude oil price falls as short-term sellers pressure the contract - Traders Union | Traders Union | Fri, 04 Dec 2026 09:18 |
+| oil | India's Gasoline Benchmark Falls 28% but Pain at the Pump Persists - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 09:00 |
+| oil | Oil Prices Rebound on Middle East Shipping Threats After WTI and Brent Suffer Steep November Losses - EnergyNow | EnergyNow | Tue, 01 Dec 2026 11:26 |
+| oil | Iran Claims Three More Tankers Hit Mines in Hormuz - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 15:12 |
+| oil | Brent Crude Price Falls Below $93 as Rising US Inventories and Recovering Gulf Supplies Weigh on Oil - Kotak Neo | Kotak Neo | Fri, 04 Dec 2026 10:40 |
+| oil | Oil Price Today in UAE: Brent Nears $96 as Hormuz Supply Risks Persist - Markets.com | Markets.com | Wed, 02 Dec 2026 16:03 |
+| oil | Brent Crude Oil Price Confirms Our Target – Analysis – 02-12-2026 - Economies.com | Economies.com | Wed, 02 Dec 2026 03:08 |
+| oil | Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 05:45 |
+| oil | Oil Price Today (December 4): Brent crude dips to $93 despite rising Iran attacks. What are experts saying - The Economi | The Economic Times | Fri, 04 Dec 2026 02:12 |
+| oil | Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St. | 24/7 Wall St. | Fri, 04 Dec 2026 14:24 |
+| oil | Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 12:30 |
+| oil | Brent Crude Oil Price Forecast – 02-12-2026 - Economies.com | Economies.com | Wed, 02 Dec 2026 11:59 |
+| oil | Oil Prices Dip As Supply Fears Ease, Brent Hovers At $92 - MarketForces Africa | MarketForces Africa | Fri, 04 Dec 2026 08:16 |
+| oil | Oil Prices Fall as US Inventories Ease Supply Concerns - grafa.com | grafa.com | Fri, 04 Dec 2026 14:04 |
+| oil | Oil Prices Fall for Second Straight Day as Rising U.S. Stockpiles, Record Output Overwhelm Middle East Risk Premium - Bi | BigGo Finance | Sat, 05 Dec 2026 05:35 |
+| oil | Oil Prices Down - 04-12-26 - Armenpress | Armenpress | Sat, 05 Dec 2026 06:54 |
+| oil | Brent dips 1.4% on Dec 4 as US jobs fall and oil stocks rise - Nation Thailand | Nation Thailand | Sat, 05 Dec 2026 00:03 |
+| oil | Brent crude settles near $93 as Strait of Hormuz attacks and US-Iran exchanges drive volatile oil trading - Energies Med | Energies Media | Sat, 05 Dec 2026 02:41 |
+| oil | Oil falls after US employment declines, crude inventories build - Yahoo Finance | Yahoo Finance | Fri, 04 Dec 2026 19:31 |
+| oil | Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80 - FXEmpire | FXEmpire | Sat, 05 Dec 2026 01:57 |
+| oil | Oil Price Forecast: EIA Expects Brent to Fall to $77 by Late 2027 - Coinpaper | Coinpaper | Fri, 04 Dec 2026 19:45 |
+| oil | Oil Prices Extend Losses as Rising U.S. Petroleum Supplies Offset Middle East Shipping Risks - EnergyNow.com | EnergyNow.com | Fri, 04 Dec 2026 11:32 |
+| oil | Oil Prices Fall as Brent Nears $90, and WTI Traders Watch $80 - FXEmpire | FXEmpire | Fri, 04 Dec 2026 15:38 |
+| oil | Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent  | EnergyNow.com | Fri, 04 Dec 2026 22:32 |
+| oil | Brent Crude Falls 4% to $91.39 as 3.3 Million Barrel US Inventory Build Counters Hormuz Attacks - HDFC Sky | HDFC Sky | Sat, 05 Dec 2026 04:20 |
+| oil | Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 16:44 |
+| oil | Oil Posts Back-to-Back Losses on Abundant Supply Outlook - WSJ | WSJ | Fri, 04 Dec 2026 20:35 |
+| oil | Oil falls after US employment declines, crude inventories build - Reuters | Reuters | Fri, 04 Dec 2026 01:39 |
+| oil | Brent crude oil price on Dec 11, 2026 at 5:00 PM EST - Robinhood | Robinhood | Sat, 05 Dec 2026 05:25 |
+| oil | NATO Divided Over Shooting Down Russian Missiles Over Ukraine - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 15:00 |
+| oil | Renewables Hit Record 65.4% Share of Germany's Power Generation - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 16:30 |
+| oil | Oil Markets Torn Between Tanker Attacks and Record U.S. Production - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 12:30 |
+| oil | OPEC Is Fighting Over Market Share Before the Glut Even Arrives - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 01:00 |
+| oil | The Permian's Next Oil Boom Lies Deeper - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 00:00 |
+| oil | Current price of oil as of December 4, 2026 - Fortune | Fortune | Fri, 04 Dec 2026 11:15 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-04 05:40 UTC | 51 new | 2500 total
+NEWS_DIGEST | 2026-12-05 13:51 UTC | 102 new | 2500 total

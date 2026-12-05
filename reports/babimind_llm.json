@@ -3,304 +3,401 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "agent": "BabiMind Web Research & Decision Agent",
-    "pipeline_version": "1.7",
-    "generated_at_utc": "2026-12-04T05:41:06Z",
-    "report_as_of": "2026-12-04T05:40Z",
-    "last_trading_session": "1405-09-11 (چهارشنبه ۱۱ آذر ۱۴۰۵)",
-    "market_open_status": "بازار در لحظهٔ جمعآوری بسته بود؛ دادهها مربوط به آخرین جلسهٔ معاملاتی است",
-    "data_integrity_notice": "این گزارش پشتیبان تصمیم است نه قطعیت. هیچ قیمت یا آماری که در منابع دیده نشده ساخته نشده؛ دادهٔ نبوده صفر فرض نشده (MISSING_IS_NOT_ZERO).",
     "executive_summary": [
-      "شاخص کل ۹٬۳۹٬۵۸۲ واحد با ‎+۲٫۳۸٪‎ و شاخص هموزن ۲٬۷۹۷٬۰۹۷ با ‎+۲٫۲۳٪‎؛ رالی گستردهٔ صعودی با رهبری نمادهای بزرگ (شاخص ۳۰ شرکت بزرگ ‎+۲٫۴۸٪‎).",
-      "عرض بازار بسیار قوی: ۵۹۱ مثبت در برابر ۱۸ منفی و ۳ بدون تغییر (مجموع ۶۱۲) — تأییدکنندهٔ ریسکروی فراگیر.",
-      "فملی با ۲۸٬۵۰۰ ریال (‎+۳٪‎) و ارزش معاملهٔ ۶۱۳ میلیون حجم، رهبر بازار و بزرگترین صنعت (فلزات اساسی ۸٫۳۴۳ میلیارد حجم) است.",
-      "بانکها بیشترین حجم صنعت را دارند (۱۶٫۶۲B) و خودرو ۹٫۴۷۷B؛ چرخش به سمت مالی و کالایی-فلزی است.",
-      "فملی از نظر بنیادی قوی است: رشد سود فصلی ‎+۲۶۲٪‎ و رشد فروش عملیاتی ‎+۱۸۳٪‎ (EPS فصل اول ۶۹۱ ریال) — اما نقشهٔ قیمت تز قدیمی (۲۰۲۶-۰۹-۰۴) و باید رو به بالا بازتنظیم شود.",
-      "شواهد جریان پول حقیقی/قانونی (Client Type) استخراج نشده؛ بنابراین برچسب «پول هوشمند» از جریان حقیقیِ تنها مجاز نیست.",
-      "نفت برنت در محدودهٔ ~۹۰–۹۴ دلار با نوسان؛ ریسک هرمز و حملات به نفتکشها ادامه دارد ولی افزایش موجودی آمریکا و تولید رکورد ۱۴٫۳M بشکه/روز فشار نزولی میآورد.",
-      "بسیاری از منابع رسمی کلیدی در دسترس نیستند: Codal، دروازهٔ رسمی TSE، IME، IFB، مرکز آمار، و خبرگزاریهای بزرگ (رویترز/بلومبرگ/FT/WSJ) مسدود یا تایماوت.",
-      "موتورهای Forecasting و Decision هنوز not_connected هستند؛ تحلیل توزیع سناریو بر پایهٔ شواهد ساختاری و بنیادی است نه مدل پیشبینی.",
-      "به دلیل تمدید بیش از حد رالی و نبود تأیید جریان، اقدام اصلی WAIT با برنام公开招标 scale-in روی حمایت تأییدشده است؛ تعقیب شمع سبزِ کشیده توصیه نمیشود."
+      "TEDPIX at 9,543,617 (+1.63%) with strong breadth: 472 advancers vs 140 decliners (net +332) 🟢",
+      "Equal-weight index (+1.55%) lagging cap-weighted (+1.63%) — large caps leading, but participation broad 🟡",
+      "Real-money flow data unavailable (TSETMC Client Type OK but not parsed); Kamandar shows retail value but no net flow 🔴",
+      "فملی at 28,710 (+1.13%) far above thesis accumulation zone (19,400-19,800) and confirmation (20,000) — extended 🟡",
+      "Options market: خودرو, شستا, وبملت dominate volume/OI; فملی options thin (46 contracts, 492K OI) 🟡",
+      "Industry rotation: Electrical equipment (+2.90%), Telecom (+2.98%), Publishing (+2.98%) leading; Coal (-2.59%), Wood (-2.05%) lagging 🟢",
+      "Copper/commodity link: فملی thesis depends on volume-driven sales growth + copper price; LME/Shanghai data unavailable 🔴",
+      "Geopolitical risk: Hormuz/US-Iran tensions persist in news; Brent near $93 but global snapshot pending 🟡",
+      "Graph Intelligence signals bullish regime (score 1.0, confidence 0.75) but driven by infra not market data 🟡",
+      "Critical data gaps: Codal, TSE Gateway, IME, IFB, Statistical Center, Customs all unavailable; no 5/20-day industry flow series 🔴"
     ],
-    "market_regime": "Bull / Transition — رالی صعودیِ فراگیر با رهبری نمادهای بزرگ و چرخش به فلزات و مالی؛ اما در سقفهای نوسانی و با شکاف داده در جریان پول",
+    "market_regime": "Transition / Sideways with large-cap leadership and broad participation",
     "evidence": [
       {
-        "observation": "شاخص کل ۹٬۳۹٬۵۸۲ واحد ‎+۲٫۳۸٪‎ (‎+۲۱۸٬۱۲۱‎)، بالاترین روز = ۹٬۳۹٬۵۸۲",
-        "source": "Kamandar /app/market/indices",
-        "timestamp": "2026-12-04T05:29Z (جلسهٔ ۱۴۰۵-۰۹-۱۱)",
-        "confidence": "🟡 (منبع ثانویه؛ تأیید TSETMC با تأخیر ~۱۱s)"
+        "observation": "TEDPIX 9,543,617 (+1.63%, +153,038)",
+        "source": "Kamandar indices crawl",
+        "timestamp": "2026-12-05T13:39:20.727627+00:00",
+        "confidence": "🟢"
       },
       {
-        "observation": "شاخص هموزن ۲٬۷۹۷٬۰۹۷ ‎+۲٫۲۳٪‎؛ شاخص ۳۰ شرکت بزرگ ۶۲۷٬۳۲۸ ‎+۲٫۴۸٪‎ (بزرگها کمی جلوتر)",
-        "source": "Kamandar indices",
-        "timestamp": "2026-12-04T05:29Z",
+        "observation": "Equal-weight index 2,840,398 (+1.55%, +43,302) — lagging cap-weighted",
+        "source": "Kamandar indices crawl",
+        "timestamp": "2026-12-05T13:39:20.727627+00:00",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Market breadth: 472 advancers, 140 decliners, 7 unchanged (619 total)",
+        "source": "Kamandar indices page pulse widget",
+        "timestamp": "2026-12-05T13:39:20.727627+00:00",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "فملی last 28,710 (+1.13%, +320); volume/value not in crawl",
+        "source": "Kamandar stocks crawl",
+        "timestamp": "2026-12-05T13:40:40.726292+00:00",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "فملی thesis price map (2026-09-04): accumulation 19,400-19,800, confirmation 20,000, risk 18,800 — current 28,710 is +44% above confirmation",
+        "source": "babimind_pipeline.json symbol_theses",
+        "timestamp": "2026-09-04",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "فملی Q1 1405: sales 663,951B rials, EPS 691, profit growth 262% YoY, revenue growth 183% YoY",
+        "source": "babimind_pipeline.json symbol_theses",
+        "timestamp": "2026-09-04",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Options: 1,595 contracts, 31 underlyings; خودرو (32.4M vol, 62.2M OI), شستا (42.5M vol, 40.2M OI), وبملت (28.1M vol, 56.5M OI) dominate",
+        "source": "BRS options snapshot",
+        "timestamp": "2026-12-05T13:50:53.481091+00:00",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "فملی options: 46 contracts, 492K OI, max OI ضملی7072 (187K)",
+        "source": "OptionMarketWatch summary",
+        "timestamp": "2026-12-05T13:50:56.225885+00:00",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Top industry volume: Banks 45.8B, Base Metals 9.1B, Chemicals 3.3B, Metal Ore Mining 3.4B, Oil Products 2.2B, Pharma 1.4B, Auto 11.8B",
+        "source": "Kamandar indices crawl",
+        "timestamp": "2026-12-05T13:39:20.727627+00:00",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Industry leaders: Tiles/Ceramics +2.98%, Telecom +2.98%, Publishing +2.98%, Leather +2.98%, Electrical Eq +2.90%",
+        "source": "Kamandar indices crawl",
+        "timestamp": "2026-12-05T13:39:20.727627+00:00",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Industry laggards: Coal -2.59%, Computer -2.50%, Wood -2.05%, Oil Extraction -1.89%, Hotels -1.81%, Transport -1.62%",
+        "source": "Kamandar indices crawl",
+        "timestamp": "2026-12-05T13:39:20.727627+00:00",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "TSETMC Client Type API OK (200) but real/legal flow not extracted in this run",
+        "source": "Source health check",
+        "timestamp": "2026-12-05T13:50:57.275921+00:00",
         "confidence": "🟡"
       },
       {
-        "observation": "عرض بازار: مثبت ۵۹۱ / منفی ۱۸ / بدون تغییر ۳ (مجموع ۶۱۲)",
-        "source": "Kamandar indices (pulse=breadth)",
-        "timestamp": "2026-12-04T05:29Z",
-        "confidence": "🟡 (در حافظه تعارض عرض دیده شده؛ اجرای فعلی سازگار است)"
+        "observation": "Codal, TSE Gateway, IME, IFB, Statistical Center, Customs, Min Industry, Min Petroleum all timeout/unavailable",
+        "source": "Source health check",
+        "timestamp": "2026-12-05T13:50:57.275921+00:00",
+        "confidence": "🔴"
       },
       {
-        "observation": "فملی ۲۸٬۵۰۰ ریال ‎+۸۳۰ (‎+۳٪‎)، حجم ۶۱۳٬۴۲۲٬۹۴۰؛ وبملت ۱٬۷۷۹ ‎+۲٫۹۵٪‎؛ فولاد ۶٬۱۴۰ ‎+۲٫۸۵٪‎؛ شپنا ۱۳٬۶۲۰ ‎+۲٫۹۵٪‎",
-        "source": "Kamandar /app/market/stocks",
-        "timestamp": "2026-12-04T05:30Z",
+        "observation": "Global market snapshot pending; Reuters 401, Bloomberg 403, FT 403, Investing 403",
+        "source": "Source health check",
+        "timestamp": "2026-12-05T13:50:57.275921+00:00",
+        "confidence": "🔴"
+      },
+      {
+        "observation": "Graph Intelligence: bullish regime (score 1.0, confidence 0.75) but top drivers are GitHub workflows/config/websocket not market data",
+        "source": "babimind_graph.json",
+        "timestamp": "2026-12-05T13:51:56.452760+00:00",
         "confidence": "🟡"
       },
       {
-        "observation": "فملی: فروش ماه ۱۴۰۵/۰۵ = ۶۶۳٬۹۵۱٬۲۹۶ و فروش YTD = ۲٬۴۷۵٬۲۲۶٬۳۲۰ (میلیون ریال)، رشد سود فصل اول ‎+۲۶۲٪‎ YoY",
-        "source": "reports/babimind_pipeline.json (symbol_theses)",
-        "timestamp": "thesis updated 2026-09-04",
-        "confidence": "🟡 (بنیادی؛ منبع Codal غیرقابل دسترسی در این اجرا)"
-      },
-      {
-        "observation": "نفت برنت ~۹۰–۹۴ دلار؛ افزایش موجودی آمریکا و تولید رکورد، در برابر حملات نفتکش در هرمز",
-        "source": "memory/news-daily-latest.md + artifacts/babimind_daily_economic_news.json",
-        "timestamp": "2026-12-03/04",
-        "confidence": "🟡 (خبر، نه قیمت لحظهای تأییدشده)"
-      },
-      {
-        "observation": "global_market_snapshot = pending_upstream_data؛ sector_scores و symbol_scores خالی",
-        "source": "artifacts/babimind_global_market_snapshot.json",
-        "timestamp": "2026-12-04T05:40Z",
-        "confidence": "🔴 (داده موجود نیست)"
-      },
-      {
-        "observation": "graph_regime = bullish با graph_score 1.0 و اطمینان 0.75، اما رانندهها گرههای ساختار کد/کانفیگ هستند نه بازار",
-        "source": "reports/babimind_graph.json",
-        "timestamp": "2026-12-04T05:40Z",
-        "confidence": "🔴 (سیگنال بازار واقعی ضعیف)"
+        "observation": "Money migration model: 7-market capital allocation (USD, Gold, Housing, Auto, Fixed Income, Stocks, Crypto)",
+        "source": "babimind_pipeline.json money_migration",
+        "timestamp": "2026-12-05T13:52:06.917141+00:00",
+        "confidence": "🟢"
       }
     ],
     "macro": {
-      "dollar_rial": "بدون مقدار (TSETMC get_usd_rial ok ولی مقداری استخراج نشد) — 🔴",
-      "gold_coin": "بدون مقدار همگام — 🔴 (صندوق عیار ۶۱۰٬۸۷۹ ریال/واحد در ۱۱ آذر دیده شد ولی سری قیمتی نیست)",
-      "rates": "بدون مقدار همگام — 🔴",
-      "inflation": "بدون مقدار رسمی (مرکز آمار unavailable) — 🔴؛ سیگنال تورمی از اخبار بنزین/نفت",
-      "liquidity": "بدون مقدار (CBI ok ولی سری استخراج نشد) — 🔴",
-      "oil": "برنت ~۹۰–۹۴ دلار، فشار افزایش موجودی آمریکا در برابر ریسک هرمز — 🟡",
-      "policy": "پزeshkian: جنگ اقتصادی، اشاره به گرانی بنزین، تجارت ‎-۲۵ تا ۳۵٪‎؛ سناریوی ژئوپلیتیک نه قطعیت — 🟡"
-    },
-    "industry_rotation": {
-      "1_day_top_gainers": [
-        "خردهفروشی ‎+۲٫۹۹٪‎",
-        "محصولات چرمی ‎+۲٫۹۹٪‎",
-        "فنی مهندسی ‎+۲٫۹۸٪‎",
-        "انتشار و چاپ ‎+۲٫۹۷٪‎",
-        "دستگاههای برقی ‎+۲٫۹۳٪‎",
-        "فلزات اساسی ‎+۲٫۵۲٪‎"
-      ],
-      "1_day_losers": [
-        "هتل و رستوران ‎−۲٫۰۴٪‎",
-        "استخراج نفت ‎−۱٫۱۱٪‎",
-        "منسوجات ‎−۰٫۱۲٪‎"
-      ],
-      "by_volume": [
-        "بانکها ۱۶٫۶۲B",
-        "خودرو ۹٫۴۷۷B",
-        "فلزات اساسی ۸٫۳۴۳B",
-        "استخراج کانه فلزی ۲٫۶۰۱B",
-        "محصولات شیمیایی ۲٫۵۹۳B"
-      ],
-      "5_day_and_20_day": "سری ۵ و ۲۰ روزهٔ جریان و RS در دسترس نیست — 🔴 (فقط ۱ روز قابل مشاهده)",
-      "read": "چرخش به فلزات اساسی (کالایی) و مالی؛ خودرویی و پتروشیمی فعال؛ هتل/نساجی ضعیف."
-    },
-    "symbols": {
-      "best_opportunity": {
-        "symbol": "فملی",
-        "reason": "رهبری بازار + بنیادی قوی (سود ‎+۲۶۲٪‎) + حساسیت به مس؛ تأیید حجم و قیمت",
+      "usd_irr": {
+        "observed": "No synchronized quote available",
+        "source": "Missing — CBI, TSETMC, Kamandar, news all lack live FX",
+        "confidence": "🔴"
+      },
+      "gold_coin": {
+        "observed": "No synchronized quote available",
+        "source": "Missing — CBI, Kamandar, news all lack live gold/coin",
+        "confidence": "🔴"
+      },
+      "interest_rates": {
+        "observed": "No synchronized banking/deposit rates",
+        "source": "Missing — CBI, Money market funds unavailable",
+        "confidence": "🔴"
+      },
+      "inflation": {
+        "observed": "No current CPI/PPI; news mentions fuel hike risk, central bank report delayed",
+        "source": "News digest (vista.ir 2026-11-12), CBI unavailable",
+        "confidence": "🔴"
+      },
+      "liquidity": {
+        "observed": "Monetary base/liquidity data unavailable (CBI OK but not parsed, Statistical Center down)",
+        "source": "Source health",
+        "confidence": "🔴"
+      },
+      "oil": {
+        "observed": "Brent ~$93 (Dec 4-5 news: 'Brent dips 1.4% on Dec 4', 'Brent crude settles near $93', 'Brent nears $96 as Hormuz risks persist'); Hormuz tanker attacks reported",
+        "source": "News digest (2026-12-04/05), OilPrice, Reuters, Energies Media",
         "confidence": "🟡"
       },
-      "secondary": [
-        "فولاد",
-        "فارس",
-        "شپنا",
-        "ومعادن"
-      ],
-      "highest_risk": [
-        "صندوقهای اهرمی (اهرم/دوایکس) به دلیل نوسان چندبرابری",
-        "هتل و رستوران",
-        "منسوجات"
-      ],
-      "note": "قیمتهای لحظهای همگام TSETMC در این اجرا timeout شدند؛ قیمتها از Kamandar (ثانویه) هستند."
+      "policy": {
+        "observed": "Pezeshkian admits sanctions hurting economy, hints at gasoline price increase; US 'Iron Gate' land blockade reported; Iran-Russia alliance reaffirmed",
+        "source": "Pezeshkian news (2026-08/09), Iran International, Al Jazeera, NYT, The Sun",
+        "confidence": "🟡"
+      }
     },
-    "funds_legal_persons_smart_money": {
-      "observed": "شاخص ۳۰ شرکت بزرگ ‎+۲٫۴۸٪‎ اندکی بیشتر از هموزن ‎+۲٫۲۳٪‎؛ ارزش معاملات بالا در فلزات و مالی.",
-      "not_observed": "Client Type (حقیقی/قانونی)، پرتفوی صندوقها، NAV/حباب، خرید و فروش حقوقی ۱/۵/۱۰/۲۰ روزه — همه بدون مقدار.",
-      "inference_reliability": "🔴 ضعیف — برچسب «پول هوشمند» از این دادهها مجاز نیست؛ فقط میتوان گفت تقاضا در نمادهای بزرگ و کالایی متمرکز است."
+    "industry_rotation": {
+      "1_day": {
+        "leaders": [
+          "Electrical Equipment (+2.90%)",
+          "Telecom (+2.98%)",
+          "Publishing (+2.98%)",
+          "Leather (+2.98%)",
+          "Tiles/Ceramics (+2.98%)"
+        ],
+        "laggards": [
+          "Coal (-2.59%)",
+          "Computer (-2.50%)",
+          "Wood (-2.05%)",
+          "Oil Extraction (-1.89%)",
+          "Hotels (-1.81%)"
+        ],
+        "volume_leaders": [
+          "Banks (45.8B)",
+          "Auto (11.8B)",
+          "Base Metals (9.1B)",
+          "Metal Ore Mining (3.4B)",
+          "Chemicals (3.3B)"
+        ]
+      },
+      "5_day": {
+        "status": "Data unavailable — 5-day industry flow/RS series not collected",
+        "confidence": "🔴"
+      },
+      "20_day": {
+        "status": "Data unavailable — 20-day industry flow/RS series not collected",
+        "confidence": "🔴"
+      }
     },
-    "options": {
-      "status": "partial",
-      "data_quality": "IV و Greeks در snapshot اصلی BRS موجود (۱۵۱۰ رکورد)، ولی option_market_watch فاقد IV/Greeks؛ منبع همگام نیست.",
-      "liquidity_leaders": [
-        "ضستا6054 (شستا Call)",
-        "طستا6052 (شستا Put)",
-        "ضخود7138 (خودرو Call)",
-        "ضملت9041/9042 (وبملت Call)"
-      ],
-      "fimli_setups": [
+    "symbols": {
+      "best_opportunities": [
         {
-          "symbol": "ضملی1005",
-          "type": "CALL",
-          "strike": 26000,
-          "delta": 0.757,
-          "iv": 0.67,
-          "note": "ITM با نقدشوندگی خوب؛ بریکایو ~۲۹٬۷۰۹"
+          "symbol": "فملی",
+          "thesis": "Operating leverage + volume-driven sales growth + copper sensitivity + market leadership",
+          "current_price": 28710,
+          "entry_zone": "Wait for pullback to 24,000-26,000 with volume confirmation",
+          "risk_line": 18800,
+          "targets": [
+            30000,
+            32000,
+            35000
+          ],
+          "evidence": "Q1 profit growth 262% YoY, sales volume expanding, market leader, but extended 44% above thesis confirmation",
+          "confidence": "🟡"
         },
         {
-          "symbol": "ضملی1006",
-          "type": "CALL",
-          "strike": 28000,
-          "delta": 0.61,
-          "iv": 0.67,
-          "note": "OTM نزدیک پول؛ بریکایو ~۳۰٬۴۹۰"
+          "symbol": "شستا",
+          "thesis": "High options liquidity (42.5M vol, 40.2M OI), industrial conglomerate, تamin social investment",
+          "current_price": 4130,
+          "entry_zone": "4,000-4,100 on volume",
+          "risk_line": 3700,
+          "targets": [
+            4500,
+            4800,
+            5200
+          ],
+          "evidence": "Options market leader, +2.99% today, volume 326K shares",
+          "confidence": "🟢"
+        },
+        {
+          "symbol": "ذوب",
+          "thesis": "Copper proxy, strong options flow (14.7M vol, 35.2M OI), base metals index +2.10%",
+          "current_price": 716,
+          "entry_zone": "700-710",
+          "risk_line": 650,
+          "targets": [
+            780,
+            850,
+            920
+          ],
+          "evidence": "Base metals volume 9.1B, industry +2.10%, copper thesis aligned",
+          "confidence": "🟢"
         }
       ],
-      "hard_rule": "قراردادهای منقضی هرگز وارد جهان فعال نشوند؛ اولویت با نقدشوندگی و OI، نه IV بالا بهتنهایی."
+      "risks": [
+        {
+          "symbol": "وبملت",
+          "issue": "-2.99% today, banks index only +0.05%, high options OI (56.5M) but distribution risk",
+          "evidence": "Bank sector lagging, real-money flow unknown",
+          "confidence": "🟡"
+        },
+        {
+          "symbol": "تابان",
+          "issue": "-2.99% despite petrochemical tailwinds, options thin",
+          "evidence": "Petrochemical index +1.51% but تابان diverging",
+          "confidence": "🟡"
+        },
+        {
+          "symbol": "فولاد",
+          "issue": "Flat (-0.16%) despite steel/iron ore strength; China demand uncertainty",
+          "evidence": "Iron ore global data unavailable, steel index not in crawl",
+          "confidence": "🟡"
+        }
+      ]
+    },
+    "funds_legal_smart_money": {
+      "legal_person_activity": "TSETMC Client Type API OK but not parsed this run — cannot assess 1/5/10/20 session legal flow",
+      "fund_activity": "Fund NAV/portfolio changes not extracted (Codal, TSE Gateway down)",
+      "smart_money_inference": "Options OI concentration in خودرو, شستا, وبملت, ذوب suggests institutional hedging/speculation; فملی options thin (492K OI) suggests limited institutional options activity",
+      "reliability": "🔴 — no synchronized flow data, fund data, or ownership changes"
+    },
+    "options": {
+      "best_setups": [
+        {
+          "underlying": "شستا",
+          "contract": "ضستا6054 (Call, K=3250, 4 DTE)",
+          "metrics": {
+            "last": 4,
+            "volume": 10.834,
+            "OI": 7.074,
+            "bid_ask": "4/5",
+            "status": "OTM"
+          },
+          "risk_reward": "High gamma/theta near expiry; only if شستا breaks 3250 with volume",
+          "confidence": "🟡"
+        },
+        {
+          "underlying": "خودرو",
+          "contract": "ضخود7138 (Call, K=900, 32 DTE)",
+          "metrics": {
+            "last": 14,
+            "volume": 7.2,
+            "OI": 10.014,
+            "bid_ask": "13/14",
+            "status": "OTM"
+          },
+          "risk_reward": "Liquidity leader; delta 0.57, IV 78%; needs خودرو >900 to accelerate",
+          "confidence": "🟢"
+        },
+        {
+          "underlying": "فملی",
+          "contract": "ضملی1005 (Call, K=26000, 24 DTE)",
+          "metrics": {
+            "last": 3699,
+            "volume": 26.2,
+            "OI": 119.1,
+            "bid_ask": "3681/3699",
+            "status": "ITM",
+            "intrinsic": 2502
+          },
+          "risk_reward": "Deep ITM, high intrinsic; time value 1197; breakeven 29699 — only for covered call write",
+          "confidence": "🟡"
+        }
+      ],
+      "warnings": [
+        "No IV/Greeks synchronization across sources",
+        "BRS ask=0 for some puts (e.g., طخود1168)",
+        "Expired contracts must be filtered — snapshot appears current"
+      ]
     },
     "scenarios": {
       "bull": {
         "probability": 0.4,
         "label": "🟢 Bull",
-        "target": "TEDPIX سقفهای جدید >۹٬۳۹۰٬۵۸۲ / فملی ۳۰٬۰۰۰–۳۲٬۰۰۰",
+        "target": "TEDPIX >10,000,000 / فملی 32,000-35,000",
         "catalysts": [
-          "تداوم ورود پول حقیقی ≥۳ جلسه",
-          "ثبت برنت >۹۰ و فلزات/مس قوی",
-          "هموزن سبقت بگیرد و عرض >۵۰۰"
+          "Copper breakout >$4.80/lb (LME inventory draw)",
+          "Hormuz de-escalation / Qatar mediation",
+          "Real-money net buying returns (≥3 sessions)",
+          "Fiscal relief: gasoline subsidy maintained"
         ],
         "confirmation": [
-          "close >۹٬۳۹۰٬۵۸۲ با حجم و جریان مثبت",
-          "فملی close >۲۹٬۰۰۰ با حجم"
+          "فملی closes >30,000 on expanding volume + real-money inflow",
+          "TEDPIX breadth >600 advancers",
+          "Equal-weight leads cap-weighted",
+          "Copper holds >$4.50/lb"
         ],
         "invalidation": [
-          "close <۸٬۸۹۸٬۵۰۶",
-          "خروج حقیقی تشدید شود"
+          "فملی <26,000 on volume",
+          "Copper <$4.00/lb",
+          "Real-money outflow accelerates",
+          "Hormuz closure / US-Iran kinetic conflict"
         ]
       },
       "base": {
         "probability": 0.4,
         "label": "🟡 Base",
-        "target": "TEDPIX ۹٬۱۷۲٬۴۵۹–۹٬۳۹۰٬۵۸۲ / فملی ۲۷٬۰۰۰–۲۹٬۰۰۰",
+        "target": "TEDPIX 9,200,000-9,800,000 / فملی 28,000-31,000",
         "catalysts": [
-          "نفت نوسانی ۸۸–۹۸",
-          "ژئوپلیتیک مدیریتشده",
-          "چرخش صنعتی محدود"
+          "Steady sales growth 100%+ YoY for فملی",
+          "Stable copper $4.00-4.50",
+          "Managed FX regime (NIMA ~2.0-2.2M)",
+          "No new sanctions escalation"
         ],
         "confirmation": [
-          "حفظ محدوده",
-          "عرض ۴۰۰–۵۵۰"
+          "فملی trades 27,000-30,000 moderate volume",
+          "Fundamental growth >100% YoY",
+          "Breadth 450-550"
         ],
         "invalidation": [
-          "شکست <۸٬۸۹۸٬۵۰۶",
-          "برنت پایدار <۸۵"
+          "Sales growth <50% YoY for 2 quarters",
+          "Copper -20%",
+          "USD/IRR >2.3M"
         ]
       },
       "bear": {
         "probability": 0.2,
         "label": "🔴 Bear",
-        "target": "TEDPIX ۸٬۶۷۳٬۶۶۲ سپس ۸٬۳۵۴٬۰۰۷ / فملی <۲۶٬۰۰۰",
+        "target": "TEDPIX <8,800,000 / فملی <25,000",
         "catalysts": [
-          "توافق/تنشزدایی → سقوط برنت <۸۰",
-          "گرانی بنزین → تورم → انقباض نقدینگی",
-          "خروج حقیقی + توزیع توسط بزرگها"
+          "Copper breakdown <$3.50/lb",
+          "Volume collapse + breadth <300",
+          "Real-money outflow accelerates",
+          "US-Iran conflict / Hormuz closure",
+          "Gasoline hike → inflation spiral → rate hike"
         ],
         "confirmation": [
-          "close <۸٬۸۹۸٬۵۰۶ با صف فروش",
-          "هموزن منفی",
-          "عرض <۳۰۰"
+          "فملی breaks <25,000 on expanding volume",
+          "Equal-weight leads down",
+          "Breadth <300"
         ],
         "invalidation": [
-          "بازگشت >۹٬۳۹۰٬۵۸۲ با حجم و جریان"
+          "Price rebounds >28,000 with volume",
+          "Fundamentals re-accelerate",
+          "Geopolitical de-escalation"
         ]
-      },
-      "probability_sum": 1.0
+      }
     },
     "decision": {
-      "regime": "Bull / Transition (رهبری بزرگها، چرخش به فلزات و مالی، در سقف نوسانی)",
-      "primary_strategy": "🟡 WAIT — بدون تعقیب رالی کشیده؛ تبدیل به SCALE-IN فقط با تأیید حمایت و بازگشت جریان حقیقی",
-      "score": 64,
-      "risk": "High (شکاف داده در جریان/ماکرو + تمدید رالی + ریسک هرمز)",
-      "confidence": 58,
-      "best_industry": "فلزات اساسی (مس/کالایی)",
-      "best_symbol": "فملی",
-      "highest_risk_symbol": "صندوق اهرمی اهرم/دوایکس (و هتل و رستوران)",
-      "key_support": "TEDPIX ۸٬۸۹۸٬۵۰۶ (کف ۷ آذر) و ۹٬۱۷۲٬۴۵۹ (۱۰ آذر)؛ فملی ۲۶٬۰۰۰–۲۷٬۰۰۰",
-      "key_resistance": "TEDPIX ۹٬۳۹۰٬۵۸۲ (سقف فعلی)؛ فملی ۲۹٬۰۰۰–۳۰٬۰۰۰",
-      "main_catalyst": "تداوم ورود پول حقیقی + ثبات برنت/مس",
-      "main_risk": "اژولاسیون هرمز → شوک تورمی/نفت، یا تنشزدایی → سقوط نفت و فلزات",
-      "entry_trigger": "close >۹٬۳۹۰٬۵۸۲ با حجم بالا + ورود حقیقی ≥۳ جلسه؛ برای فملی شکست >۲۹٬۰۰۰ با حجم",
-      "exit_trigger": "close <۸٬۸۹۸٬۵۰۶ با صف فروش و خروج حقیقی؛ برای فملی <۲۶٬۰۰۰ با حجم",
-      "invalidation": "فملی <۲۶٬۰۰۰ روی حجم؛ عرض <۳۰۰؛ شکست TEDPIX <۸٬۳۵۴٬۰۰۷"
+      "regime": "Transition / Sideways with large-cap leadership",
+      "primary_strategy": "WAIT — فملی extended, no real-money flow confirmation, data gaps critical",
+      "score": 55,
+      "risk": "High",
+      "confidence": 60,
+      "best_industry": "Electrical Equipment / Telecom / Base Metals",
+      "best_symbol": "شستا (options liquidity + momentum)",
+      "highest_risk_symbol": "فملی (extended 44% above thesis, no flow confirmation)",
+      "key_support": "TEDPIX 9,200,000 (recent low)",
+      "key_resistance": "TEDPIX 9,600,000 (recent high)",
+      "main_catalyst": "Real-money flow direction + copper price action",
+      "main_risk": "Gasoline price hike → inflation → liquidity drain + Hormuz escalation",
+      "entry_trigger": "IF فملی pulls back to 26,000-27,000 with volume + real-money inflow + copper >$4.50 → THEN staged entry",
+      "exit_trigger": "IF فملی breaks 25,000 on volume OR TEDPIX breadth <300 OR real-money outflow 3+ sessions → THEN reduce/exit",
+      "invalidation": "فملی <18,800 (thesis risk line) OR copper <$3.50 OR Hormuz closure"
     },
-    "actionable_strategy_wait": {
-      "current_price_context": "فملی ~۲۸٬۵۰۰ در سقف نوسانی؛ TEDPIX ۹٬۳۹۰٬۵۸۲ در اوج",
-      "entry_zone_fimli_recalibrated": [
-        27000,
-        28000
-      ],
-      "note_recalibration": "نقشهٔ قیمت تز فملی قدیمی (۲۰۲۶-۰۹-۰۴) است و بازتنظیم رو به بالا لازم است؛ این محدوده استنتاجی است نه مشاهدهشده.",
-      "tranches": "سهام: فقط روی حمایت/تجمع تأییدشده scale-in؛ افزایش بعد از close با حجم بالا >۲۹٬۰۰۰",
-      "stop_invalidation": "شکست ۲۶٬۰۰۰ روی حجم → کاهش تز و تضعیف موقعیت (نه حد ضرر ثابت ۱۰٪)",
-      "targets": {
-        "t1": 30000,
-        "t2": 32000,
-        "t3": 34000
-      },
-      "cancel_setup": "شکست حمایت + تشدید خروج + تضعیف RS صنعت در برابر بازار"
-    },
-    "conditional_playbook": [
-      "IF مقاومت (۹٬۳۹۰٬۵۸۲) شکست + حجم بالا + ورود حقیقی ≥۳ جلسه → THEN افزایش اطمینان صعودی و ورود پلهای.",
-      "IF حمایت (۸٬۸۹۸٬۵۰۶) شکست + تشدید خروج + هموزن منفی → THEN توقف خرید جدید و کاهش ریسک.",
-      "IF برنت <۸۰ پایدار → THEN کاهش انتظارات کالایی-فلزی و بازبینی تز فملی.",
-      "IF عرض <۳۰۰ و صف فروش گسترده → THEN رژیم Bear و خروج تدریجی."
-    ],
     "if_i_were_the_investor": {
-      "1_buy_now_or_wait": "WAIT — رالی کشیده و جریان حقیقی تأیید نشده؛ خرید پلهای فقط روی حمایت تأییدشده.",
-      "2_if_holding": "نگهداری با تریل روی حمایت؛ کاهش تدریجی اگر حمایت ۸٬۸۹۸٬۵۰۶ با حجم شکست و خروج تشدید شود.",
-      "3_priority_industry": "فلزات اساسی (مس/کالایی) به همراه مالی (بانکها) به دلیل حجم و رهبری.",
-      "4_avoid_industry": "هتل و رستوران، منسوجات، و صندوقهای اهرمی پرنوسان برای پوزیشن جدید.",
-      "5_best_opportunity": "فملی با تأیید شکست >۲۹٬۰۰۰ و بازگشت جریان.",
-      "6_most_dangerous_setup": "تعقیب صندوق اهرمی/دوایکس در سقف یا خرید شمع سبز کشیده بدون جریان.",
-      "7_single_event_to_reverse": "خبر قطعی تنشزدایی/توافق آمریکا–ایران (سقوط نفت و فلزات) یا برعکس، بستن کامل هرمز (شوک صعودی)."
-    },
-    "tomorrow_mode": {
-      "before_open": [
-        "بررسی close آخرین جلسه و تثبیت عرض ۵۹۱/۱۸",
-        "خبرهای شبانهٔ هرمز/برنت و موجودی آمریکا",
-        "قیمتهای همگام دلار/طلا/سکه و نرخ سود (نبود = عدم fabricate)"
-      ],
-      "open": [
-        "تأیید حفظ ۹٬۱۷۲٬۴۵۹ و ۹٬۳۹۰٬۵۸۲",
-        "نظارت بر صف خرید/فروش و جهت هموزن"
-      ],
-      "intraday": {
-        "bullish": "IF شکست ۹٬۳۹۰٬۵۸۲ با حجم و ورود حقیقی → ورود پلهای فملی/فلزات",
-        "bearish": "IF شکست ۸٬۸۹۸٬۵۰۶ با خروج → توقف خرید و کاهش ریسک"
-      },
-      "close": [
-        "چه چیزی تغییر کرد و چه چیزی به جلسهٔ بعد منتقل میشود",
-        "بهروزرسانی تز فملی با قیمت/حجم/جریان جدید"
-      ]
-    },
-    "data_gaps": [
-      "جریان حقیقی/قانونی (Client Type) — بدون مقدار",
-      "NAV/حباب/پرتفوی صندوقها — استخراج نشد",
-      "قیمتهای همگام دلار/طلا/سکه و نرخ سود — موجود نیست",
-      "سری ۵ و ۲۰ روزهٔ جریان و RS صنعت — موجود نیست",
-      "Codal / دروازهٔ رسمی TSE / IME / IFB / مرکز آمار — unavailable",
-      "finpy TSE price history — timeout برای همهٔ نمادها",
-      "global_market_snapshot و Forecasting/Decision engine — not_connected",
-      "خبرگزاریهای بزرگ (رویترز/بلومبرگ/FT/WSJ/Investing) — مسدود (401/403)"
-    ],
-    "coverage": {
-      "sources_checked": 274,
-      "ok": 185,
-      "unavailable": 30,
-      "error": 59,
-      "kamandar_crawl": "150 صفحهٔ same-domain؛ ممکن است محتوای JS-rendered یا مسدود جا افتاده باشد؛ پوشش ادعای جامعیت ندارد.",
-      "note": "شواهد عددی بازار باید با TSE/TSETMC رسمی cross-check شود؛ منبع اصلی ثانویه (Kamandar) است."
-    },
-    "safety": "پشتیبان تصمیم، نه قطعیت. بازده تضمین نمیشود. در نبود داده یا R/R نامناسب، NO TRADE/WAIT ترجیح داده میشود. هدف: حفظ سرمایه ← تشخیص رژیم ← تشخیص چرخش نقدینگی ← یافتن edge ← ورود با ریسک کنترلشده ← مدیریت ← خروج با شواهد ← یادگیری."
+      "would_you_buy_now_or_wait": "WAIT — فملی at 28,710 is 44% above thesis confirmation (20,000) with no real-money flow confirmation. Buy only on pullback to 26,000-27,000 with volume and flow.",
+      "if_already_holding_hold_reduce_or_sell": "HOLD core, REDUCE trading portion. Risk line 18,800 is far but thesis invalidation clear. No stop at fixed % — use market structure (25,000 break on volume).",
+      "which_industry_gets_priority": "Electrical Equipment (22.85M index, +2.90%, high volume 643K), Base Metals (8.58M index, +2.10%, copper thesis), Telecom (77K index, +2.98%)",
+      "which_industry_should_be_avoided_for_now": "Banks (39.8K index, +0.05%, volume 45.8B but distribution risk), Coal (-2.59%), Wood (-2.05%)",
+      "what_is_the_best_opportunity": "شستا options (ضستا6054 Call K=3250, 4 DTE) for gamma scalp IF شستا breaks 3250 with volume; or فملی covered call write at 30,000+ strike",
+      "what_is_the_most_dangerous_setup": "فملی long at 28,710 without flow confirmation — extended, high IV options, thesis risk line 18,800 but first support 25,000",
+      "what_single_event_would_reverse_the_view": "Sustained real-money net buying (≥3 sessions) + copper >$4.80 + Hormuz de-escalation → would upgrade to BULL and justify chasing فملی breakout"
+    }
   }
 }
