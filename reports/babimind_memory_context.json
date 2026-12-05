@@ -1,19 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 65,
+  "historical_runs_available": 66,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-11-21T13:08:24.470455+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": "Transition / Sideways (large-cap weakness, small/mid-cap resilience)",
-      "scenarios": {},
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [],
-      "fingerprint": "96dec8e217fe4beab92f"
-    },
     {
       "timestamp": "2026-11-21T15:48:47.224218+00:00",
       "provider": "openrouter",
@@ -976,6 +965,84 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "3414b9385f84d43b556a"
+    },
+    {
+      "timestamp": "2026-12-05T16:51:01.835840+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.35,
+          "label": "🟢 Bull",
+          "target": "TEDPIX >10,000,000 / فملی 32,000-35,000",
+          "catalysts": [
+            "Copper breakout >$4.80/lb (LME inventory draw)",
+            "Hormuz de-escalation / Qatar mediation",
+            "Real-money net buying returns (≥3 sessions)",
+            "Fiscal relief: gasoline subsidy maintained"
+          ],
+          "confirmation": [
+            "فملی closes >30,000 on expanding volume + real-money inflow",
+            "TEDPIX breadth >600 advancers",
+            "Equal-weight leads cap-weighted",
+            "Copper holds >$4.50/lb"
+          ],
+          "invalidation": [
+            "فملی <26,000 on volume",
+            "Copper <$4.00/lb",
+            "Real-money outflow accelerates",
+            "Hormuz closure / US-Iran kinetic conflict"
+          ]
+        },
+        "base": {
+          "probability": 0.45,
+          "label": "🟡 Base",
+          "target": "TEDPIX 9,200,000-9,800,000 / فملی 28,000-31,000",
+          "catalysts": [
+            "Steady sales growth 100%+ YoY for فملی",
+            "Stable copper $4.00-4.50",
+            "Managed FX regime (NIMA ~2.0-2.2M)",
+            "No new sanctions escalation"
+          ],
+          "confirmation": [
+            "فملی trades 27,000-30,000 moderate volume",
+            "Fundamental growth >100% YoY",
+            "Breadth 450-550"
+          ],
+          "invalidation": [
+            "Sales growth <50% YoY for 2 quarters",
+            "Copper -20%",
+            "USD/IRR >2.3M"
+          ]
+        },
+        "bear": {
+          "probability": 0.2,
+          "label": "🔴 Bear",
+          "target": "TEDPIX <8,800,000 / فملی <25,000",
+          "catalysts": [
+            "Copper breakdown <$3.50/lb",
+            "Volume collapse + breadth <300",
+            "Real-money outflow accelerates",
+            "US-Iran conflict / Hormuz closure",
+            "Gasoline hike → inflation spiral → rate hike"
+          ],
+          "confirmation": [
+            "فملی breaks <25,000 on expanding volume",
+            "Equal-weight leads down",
+            "Breadth <300"
+          ],
+          "invalidation": [
+            "Price rebounds >28,000 with volume",
+            "Fundamentals re-accelerate",
+            "Geopolitical de-escalation"
+          ]
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "e9973b1b7db7b24e3134"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."

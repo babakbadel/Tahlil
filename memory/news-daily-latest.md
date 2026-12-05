@@ -1,10 +1,21 @@
-# Daily Economic News Digest — 2026-12-05 16:46 UTC
+# Daily Economic News Digest — 2026-12-05 18:09 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **19** · Total stored: **2500**
+> New items this run: **11** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Oil rises for a third day as Gulf shipping attacks increase supply worries - Yahoo Finance | Yahoo Finance | Thu, 03 Dec 2026 04:12 |
+| oil | Oil Prices Drop As US Employment Rates Decline, Crude Inventories Increase - Marine News Magazine | Marine News Magazine | Fri, 04 Dec 2026 18:22 |
+| oil | Crude Oil Futures Overview - CME Group | CME Group | Wed, 02 Dec 2026 21:44 |
+| oil | Oil Prices Dip On Excess Supply Outlook, Brent Posts 5% Weekly Loss - MarketForces Africa | MarketForces Africa | Sat, 05 Dec 2026 17:59 |
+| geopolitics | UN Security Council members urge Iran to respect freedom of navigation through Hormuz - Iran International | Iran International | Fri, 04 Dec 2026 02:44 |
+| pezeshkian | Putin tells Pezeshkian Russia ready to help Iran end war with US as Tehran eyes $20 billion trade with... - Moneycontrol | Moneycontrol.com | Fri, 09 Oct 2026 07:00 |
+| pezeshkian | As the US tightens its sanctions, Iran's economy faces the risk of running out of oil revenue. - Vietnam.vn | Vietnam.vn | Wed, 11 Nov 2026 08:00 |
+| pezeshkian | Masoud Pezeshkian speaks of heavy blow dealt to Iran's economy by two wars - 1News.az | 1News.az | Sun, 16 Aug 2026 07:00 |
+| bourse | Tehran's Stock Market Falls Again As Exports Suffer - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Mon, 17 Dec 2018 08:00 |
+| oil | نگرانی‌ها از تقاضای ضعیف بر بازار نفت سایه انداخت/عصرایران - خبرپو | خبرپو | Sat, 05 Dec 2026 05:29 |
+| macro_monetary | آخرین اخبار - تورم پاییزی - vista.ir | vista.ir | Thu, 03 Dec 2026 06:27 |
 | oil | Oil Falls 20% From Peak In The Middle Of The Hormuz War - https://houseofsaud.com/ | https://houseofsaud.com/ | Fri, 04 Dec 2026 08:13 |
 | oil | Current price of oil as of December 3, 2026 - Fortune | Fortune | Thu, 03 Dec 2026 12:00 |
 | geopolitics | Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News | CBS News | Fri, 04 Dec 2026 00:17 |
@@ -34,21 +45,10 @@
 | oil | Oil Prices Rebound on Middle East Shipping Threats After WTI and Brent Suffer Steep November Losses - EnergyNow | EnergyNow | Tue, 01 Dec 2026 11:26 |
 | oil | Iran Claims Three More Tankers Hit Mines in Hormuz - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 15:12 |
 | oil | Brent Crude Price Falls Below $93 as Rising US Inventories and Recovering Gulf Supplies Weigh on Oil - Kotak Neo | Kotak Neo | Fri, 04 Dec 2026 10:40 |
-| oil | Oil Price Today in UAE: Brent Nears $96 as Hormuz Supply Risks Persist - Markets.com | Markets.com | Wed, 02 Dec 2026 16:03 |
-| oil | Brent Crude Oil Price Confirms Our Target – Analysis – 02-12-2026 - Economies.com | Economies.com | Wed, 02 Dec 2026 03:08 |
-| oil | Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 05:45 |
-| oil | Oil Price Today (December 4): Brent crude dips to $93 despite rising Iran attacks. What are experts saying - The Economi | The Economic Times | Fri, 04 Dec 2026 02:12 |
-| oil | Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St. | 24/7 Wall St. | Fri, 04 Dec 2026 14:24 |
-| oil | Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 12:30 |
-| oil | Brent Crude Oil Price Forecast – 02-12-2026 - Economies.com | Economies.com | Wed, 02 Dec 2026 11:59 |
-| oil | Oil Prices Dip As Supply Fears Ease, Brent Hovers At $92 - MarketForces Africa | MarketForces Africa | Fri, 04 Dec 2026 08:16 |
-| oil | Oil Prices Fall as US Inventories Ease Supply Concerns - grafa.com | grafa.com | Fri, 04 Dec 2026 14:04 |
-| oil | Oil Prices Fall for Second Straight Day as Rising U.S. Stockpiles, Record Output Overwhelm Middle East Risk Premium - Bi | BigGo Finance | Sat, 05 Dec 2026 05:35 |
-| oil | Oil Prices Down - 04-12-26 - Armenpress | Armenpress | Sat, 05 Dec 2026 06:54 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-05 16:46 UTC | 19 new | 2500 total
+NEWS_DIGEST | 2026-12-05 18:09 UTC | 11 new | 2500 total
