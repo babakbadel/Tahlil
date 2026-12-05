@@ -1,32 +1,32 @@
 {
-  "as_of": "2026-12-04T05:42:27.060947+00:00",
+  "as_of": "2026-12-05T13:58:07.019129+00:00",
   "source": "Federal Reserve Bank of St. Louis FRED public CSV",
   "series": {
     "us_treasury_10y": {
       "status": "available",
-      "value": 5.07,
-      "observed_at": "2026-12-02",
-      "previous_value": 5.06,
+      "value": 5.08,
+      "observed_at": "2026-12-03",
+      "previous_value": 5.07,
       "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "us_treasury_2y": {
       "status": "available",
       "value": 4.86,
-      "observed_at": "2026-12-02",
-      "previous_value": 4.84,
+      "observed_at": "2026-12-03",
+      "previous_value": 4.86,
       "source": "https://fred.stlouisfed.org/series/DGS2"
     },
     "us_unemployment": {
       "status": "available",
-      "value": 4.1,
-      "observed_at": "2026-10-01",
-      "previous_value": 4.2,
+      "value": 4.0,
+      "observed_at": "2026-11-01",
+      "previous_value": 4.1,
       "source": "https://fred.stlouisfed.org/series/UNRATE"
     },
     "us_policy_upper": {
       "status": "available",
       "value": 4.0,
-      "observed_at": "2026-12-03",
+      "observed_at": "2026-12-05",
       "previous_value": 4.0,
       "source": "https://fred.stlouisfed.org/series/DFEDTARU"
     },
@@ -39,16 +39,16 @@
     },
     "us_payrolls": {
       "status": "available",
-      "value": 159293.0,
-      "observed_at": "2026-10-01",
-      "previous_value": 159128.0,
+      "value": 159209.0,
+      "observed_at": "2026-11-01",
+      "previous_value": 159215.0,
       "source": "https://fred.stlouisfed.org/series/PAYEMS"
     },
     "us_real_yield_10y": {
       "status": "available",
-      "value": 2.91,
-      "observed_at": "2026-12-02",
-      "previous_value": 2.88,
+      "value": 2.95,
+      "observed_at": "2026-12-03",
+      "previous_value": 2.91,
       "source": "https://fred.stlouisfed.org/series/DFII10"
     },
     "us_oil_wti": {
@@ -60,15 +60,21 @@
     }
   },
   "indicators": {
+    "us_unemployment_change": {
+      "signal": -0.09999999999999964,
+      "observed_at": "2026-11-01",
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "last_observation_change_clipped_to_unit_range"
+    },
     "us_real_yield": {
-      "signal": 0.03000000000000025,
-      "observed_at": "2026-12-02",
+      "signal": 0.040000000000000036,
+      "observed_at": "2026-12-03",
       "source": "https://fred.stlouisfed.org/series/DFII10",
       "method": "last_observation_change_clipped_to_unit_range"
     },
     "us_yield_curve_10y_2y": {
-      "signal": 0.10499999999999998,
-      "observed_at": "2026-12-02",
+      "signal": 0.10999999999999988,
+      "observed_at": "2026-12-03",
       "source": "https://fred.stlouisfed.org/series/DGS10; https://fred.stlouisfed.org/series/DGS2",
       "method": "spread_percentage_points_divided_by_two_clipped"
     }
