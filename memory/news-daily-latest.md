@@ -1,10 +1,16 @@
-# Daily Economic News Digest — 2026-12-06 16:48 UTC
+# Daily Economic News Digest — 2026-12-06 18:07 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **18** · Total stored: **2500**
+> New items this run: **6** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | S&P 500 energy index reaches record high as Brent crude surpasses $117 per barrel amid US-Iran supply fears - Energies M | Energies Media | Sun, 06 Dec 2026 17:32 |
+| oil | Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sat, 05 Dec 2026 22:00 |
+| oil | عربستان قیمت نفت صادراتی به آسیا را کاهش داد - vista.ir | vista.ir | Sun, 06 Dec 2026 17:08 |
+| oil | سقوط قیمت نفت ادامه یافت؛ برنت به ۹۱ دلار رسید/پتروپرس - خبرپو | خبرپو | Sat, 05 Dec 2026 12:05 |
+| macro_monetary | نرخ سود به مسیر اصلاح رسید؛ تغییر معادلات در بازار پول و سرمایه - پلیکان مدیا | پلیکان مدیا | Sun, 06 Dec 2026 07:30 |
+| macro_monetary | جراحی نظام بانکی برای مهار تورم؛ از بازتنظیم نرخ سود تا مهار خلق پول ناسالم - vista.ir | vista.ir | Sun, 06 Dec 2026 15:12 |
 | oil | Oil Prices Waver as Gulf Ship Traffic Falls to Lowest Level in Months - The New York Times | The New York Times | Fri, 24 Jul 2026 07:00 |
 | oil | Oil Falls to Lowest Level Since August - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 10 Nov 2026 08:00 |
 | geopolitics | CIA Says Iran Will Have No Oil Money For The First Time In 47 Years - https://houseofsaud.com/ | https://houseofsaud.com/ | Sun, 06 Dec 2026 11:57 |
@@ -39,16 +45,10 @@
 | geopolitics | CIA chief says Iran’s oil revenue will dry up by year-end - Iran International | Iran International | Sun, 06 Dec 2026 07:38 |
 | geopolitics | CIA director: By end of month, Iran will have no more oil revenue - NBC News | NBC News | Sun, 06 Dec 2026 02:21 |
 | geopolitics | Live Updates: Trump is exercising "strategic patience," Iran's oil revenue will run out by end of year, CIA says - CBS N | CBS News | Sun, 06 Dec 2026 12:36 |
-| pezeshkian | Pezeshkian says pressure on Iran at dangerous stage - Roya News | Roya News | Mon, 09 Nov 2026 08:00 |
-| pezeshkian | Iran’s economic problems worsened due to falling oil revenues, factory destruction: President - A News | A News | Sat, 15 Aug 2026 07:00 |
-| pezeshkian | Iran security chief threatens neighbors against economic measures, and other Mideast developments - Baltimore Sun | Baltimore Sun | Sat, 22 Aug 2026 07:00 |
-| pezeshkian | Can Tehran survive a ‘zero oil’ budget, if US blockade on Iran persists? - Al Jazeera | Al Jazeera | Wed, 11 Nov 2026 08:00 |
-| fx | Iranian Rial Hits 3M Per Dollar Amid Sanctions - Daily Beirut | Daily Beirut | Mon, 30 Nov 2026 06:46 |
-| bourse | Iran’s stock index TEDPIX loses 30,000 points, falls below 1 million mark - Al Arabiya English | Al Arabiya English | Sat, 16 May 2020 07:00 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-06 16:48 UTC | 18 new | 2500 total
+NEWS_DIGEST | 2026-12-06 18:07 UTC | 6 new | 2500 total

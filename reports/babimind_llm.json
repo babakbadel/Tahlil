@@ -3,218 +3,241 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "model": "BabiMind",
-    "pipeline_version": "1.7",
-    "generated_at": "2026-12-06T16:48:47.394508+00:00",
-    "stages": [
-      "health",
-      "content",
-      "freshness",
-      "confidence",
-      "fallback",
-      "signal_weight",
-      "graph_intelligence",
-      "symbol_thesis",
-      "money_migration"
-    ],
-    "missing_data_policy": "SKIP_CURRENT_RUN_AND_RETRY_NEXT_RUN",
-    "execution": {
-      "max_workers": 24,
-      "default_timeout_seconds": 3,
-      "total_deadline_seconds": 30,
-      "elapsed_seconds": 10.65
-    },
-    "summary": {
-      "total_sources": 65,
-      "active_sources": 38,
-      "unavailable_sources": 10,
-      "symbol_theses": 1
-    },
-    "graph_intelligence": {
-      "model": "BabiMind",
-      "component": "Graph Intelligence",
-      "generated_at": "2026-12-06T16:48:36.091636+00:00",
-      "graph_available": true,
-      "graph_snapshot_id": "20261206T164836Z",
-      "graph_score": 1,
-      "graph_confidence": 0.75,
-      "graph_regime": "bullish",
-      "graph_top_drivers": [
-        {
-          "source": "github_workflows_tse_market_options_market_options_steps",
-          "target": "github_workflows_tse_market_options_steps_name",
-          "contribution": 0.75
-        },
-        {
-          "source": "github_workflows_tse_market_options_steps_with",
-          "target": "github_workflows_tse_market_options_with_python_version",
-          "contribution": 0.75
-        },
-        {
-          "source": "config_babimind_intermarket_marks_sources",
-          "target": "config_babimind_intermarket_marks_sources_work",
-          "contribution": 0.75
-        },
-        {
-          "source": "realtime_api_websocket_market",
-          "target": "websocket",
-          "contribution": 0.75
-        },
-        {
-          "source": "app_data_finpy_tse_adapter_get_market_watch",
-          "target": "app_data_finpy_tse_adapter_records",
-          "contribution": 0.75
-        },
-        {
-          "source": "app_data_finpy_tse_adapter_get_usd_rial",
-          "target": "app_data_finpy_tse_adapter_records",
-          "contribution": 0.75
-        },
-        {
-          "source": "app_intermarket_model_evaluate",
-          "target": "app_intermarket_model_weighted_signal_score",
-          "contribution": 0.75
-        },
-        {
-          "source": "app_intermarket_model_marks_second_level_gate",
-          "target": "app_intermarket_model_clamp",
-          "contribution": 0.75
-        }
-      ],
-      "graph_risk_drivers": [
-        {
-          "source": "scripts_collect_kamandar_market_report",
-          "target": "scripts_collect_kamandar_market_report_parse_overview",
-          "contribution": 0.0017
-        },
-        {
-          "source": "scripts_collect_kamandar_market_report",
-          "target": "scripts_collect_kamandar_market_report_extract_metrics",
-          "contribution": 0.0025
-        },
-        {
-          "source": "scripts_collect_kamandar_market_sections",
-          "target": "scripts_collect_kamandar_market_sections_fetch",
-          "contribution": 0.0025
-        },
-        {
-          "source": "scripts_collect_kamandar_market_report",
-          "target": "scripts_collect_kamandar_market_report_normalize_url",
-          "contribution": 0.0036
-        },
-        {
-          "source": "scripts_collect_kamandar_market_sections",
-          "target": "scripts_collect_kamandar_market_sections_normalize_url",
-          "contribution": 0.0036
-        },
-        {
-          "source": "scripts_collect_kamandar_market_report",
-          "target": "scripts_collect_kamandar_market_report_parse_page",
-          "contribution": 0.0051
-        },
-        {
-          "source": "scripts_collect_kamandar_market_sections",
-          "target": "scripts_collect_kamandar_market_sections_clean",
-          "contribution": 0.0051
-        },
-        {
-          "source": "scripts_collect_kamandar_market_report",
-          "target": "scripts_collect_kamandar_market_report_fetch",
-          "contribution": 0.0073
-        }
-      ],
-      "edges_used": 409,
-      "correlation_penalty": 0.4275,
-      "missing_data_policy": "MISSING_IS_NOT_ZERO"
-    },
-    "symbol_theses": {
-      "version": 1,
-      "updated_at": "2026-09-04",
-      "symbols": {
-        "فملی": {
-          "symbol": "فملی",
-          "thesis": "operating-leverage-plus-flow-regime",
-          "core_hypothesis": "The non-obvious edge is not simply higher copper prices; it is the combination of strong sales growth, volume-led expansion, copper-price sensitivity, and leadership in a broad market risk-on regime. A pullback after a leader day can be accumulation rather than weakness, but only if price/volume and real-money flow confirm it.",
-          "observed_facts": {
-            "sales_1405_05_million_rial": 663951296,
-            "sales_ytd_1405_05_million_rial": 2475226320,
-            "q1_eps_rial": 691,
-            "q1_profit_growth_yoy_pct": 262,
-            "q1_operating_revenue_growth_yoy_pct": 183,
-            "q1_gross_profit_growth_yoy_pct": 247,
-            "price_1405_06_04_rial": 19950
-          },
-          "hidden_signal": {
-            "name": "volume_quality_not_price_headline",
-            "logic": "Prioritize sales-volume effect over headline copper-price narratives. If revenue accelerates while volume contribution dominates, the thesis is stronger and less dependent on a single commodity-price spike.",
-            "confirmation": [
-              "monthly sales keeps setting higher highs",
-              "production/sales volume remains firm",
-              "realized copper price stays supportive",
-              "market share/leadership persists",
-              "price advances with improving turnover rather than only gap-up behavior"
-            ],
-            "invalidation": [
-              "sales growth rolls over for two consecutive releases",
-              "volume falls while revenue is supported only by price",
-              "copper price breaks down materially and remains weak",
-              "stock leadership disappears while market breadth remains healthy"
-            ]
-          },
-          "scenario_weights": {
-            "bull": 0.45,
-            "base": 0.4,
-            "bear": 0.15
-          },
-          "price_map_rial": {
-            "accumulation_zone": [
-              19400,
-              19800
-            ],
-            "confirmation": 20000,
-            "first_target": 20500,
-            "second_target": 21500,
-            "third_target": 23000,
-            "risk_line": 18800
-          },
-          "strategy": {
-            "stock": "Scale in only on confirmed support/accumulation; avoid chasing an extended green candle. Increase exposure after a high-volume close above confirmation.",
-            "option": "Use options only when spot confirms direction; prioritize delta, IV, theta, open-interest concentration and spread liquidity. Avoid buying high-IV calls solely because copper is bullish.",
-            "risk": "If 18800 fails on expanding volume, downgrade the thesis and reduce directional exposure. If price rises while real-money flow deteriorates sharply, treat the move as distribution risk."
-          },
-          "babimind_modules": [
-            "codal",
-            "market_data",
-            "commodity_copper",
-            "iran_fx",
-            "money_flow",
-            "price_action",
-            "technical",
-            "options_surface",
-            "game_theory",
-            "decision_model",
-            "dynamic_systems",
-            "graph_intelligence"
-          ]
-        }
+    "executive_summary": "Mixed market regime with auto sector strength (+5.47%) offset by metal sector weakness (-0.75%). TSE up 0.79% but metal industries declining. FMLI shows strong fundamentals but needs confirmation. Key triggers: copper breakout >$4.80/lb and real-money flow. Probabilities: Bull 0.45, Base 0.40, Bear 0.15.",
+    "market_regime": "Mixed/Transition",
+    "evidence": [
+      {
+        "observation": "TSE index: 9,619,064 (+0.79%)",
+        "source": "kamandar indices",
+        "timestamp": "2026-12-06",
+        "confidence": "🟡 medium"
       },
-      "memory_context": {
-        "memory_version": 2,
-        "historical_runs_available": 67,
-        "context_runs": 20,
-        "recent_runs": [
-          {
-            "timestamp": "2026-12-05T18:11:40.328717+00:00",
-            "provider": "openrouter",
-            "model": "openrouter/free",
-            "regime": null,
-            "scenarios": "Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500; Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation; Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600; Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates",
-            "base": "probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200; Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50; Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY; Invalidation: Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M",
-            "bear": "probability 0.15, target FMLI 18,800 / TEDPIX <7,500; Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300; Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down; Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate; Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0)"
-          },
-          "market_implications': null, "
+      {
+        "observation": "TEDPIX: 86,421 (+1.54%)",
+        "source": "kamandar indices",
+        "timestamp": "2026-12-06",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Auto sector: 707,555 (+5.47%)",
+        "source": "kamandar indices",
+        "timestamp": "2026-12-06",
+        "confidence": "🟢 high"
+      },
+      {
+        "observation": "Basic metals: 8,518,724 (-0.75%)",
+        "source": "kamandar indices",
+        "timestamp": "2026-12-06",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Petrochemicals: 9,478,628 (+0.86%)",
+        "source": "kamandar indices",
+        "timestamp": "2026-12-06",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "FMLI sales YTD: 2,475,226,320 million rial (+183% YoY)",
+        "source": "babimind_pipeline.json",
+        "timestamp": "2026-09-04",
+        "confidence": "🟢 high"
+      },
+      {
+        "observation": "FMLI q1 EPS: 691 rial, profit growth YoY: 262%",
+        "source": "babimind_pipeline.json",
+        "timestamp": "2026-09-04",
+        "confidence": "🟢 high"
+      },
+      {
+        "observation": "Memory runs: Bull 0.45, Base 0.40, Bear 0.15",
+        "source": "babimind_memory_context.json",
+        "timestamp": "2026-12-06",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Key triggers: copper >$4.80/lb, real-money net buying ≥3 sessions",
+        "source": "babimind_memory_context.json",
+        "timestamp": "2026-12-06",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Source health: 190 ok, 26 unavailable, 58 error (274 total checked)",
+        "source": "babimind_source_health.json",
+        "timestamp": "2026-12-06",
+        "confidence": "🟡 medium"
+      }
+    ],
+    "macro": [
+      {
+        "factor": "FX regime",
+        "status": "Available",
+        "healthy_sources": [
+          "Central Bank of Iran",
+          "Donya-e-Eqtesad",
+          "IRNA"
+        ],
+        "confidence": "🟡 medium"
+      },
+      {
+        "factor": "Energy",
+        "status": "Available",
+        "healthy_sources": [
+          "Ministry of Petroleum",
+          "JODI",
+          "EIA"
+        ],
+        "confidence": "🟡 medium"
+      },
+      {
+        "factor": "Commodities",
+        "status": "Partial",
+        "healthy_sources": [
+          "EIA",
+          "LBMA"
+        ],
+        "confidence": "🟡 medium"
+      },
+      {
+        "factor": "Trade",
+        "status": "Available",
+        "healthy_sources": [
+          "WTO",
+          "China Customs",
+          "China NBS"
+        ],
+        "confidence": "🟡 medium"
+      },
+      {
+        "factor": "Political sentiment",
+        "status": "Available",
+        "healthy_sources": [
+          "IRNA",
+          "ISNA",
+          "Khabar Online",
+          "BBC",
+          "Al Jazeera",
+          "France 24"
+        ],
+        "confidence": "🟡 medium"
+      },
+      {
+        "factor": "Global risk",
+        "status": "Partial",
+        "healthy_sources": [
+          "CSIS",
+          "RUSI"
+        ],
+        "confidence": "🟡 medium"
+      }
+    ],
+    "industry_rotation": "Auto: +5.47% (strong); Petrochemicals: +0.86% (moderate); Basic metals: -0.75% (weak); Steel: 11,908 B (basic materials index)",
+    "symbols": {
+      "best_opportunity": "FMLI (Foulad Mobarakeh) - strong fundamentals (sales growth, volume-led expansion, copper-price sensitivity), leadership in risk-on regime, but pullback after leader day can be accumulation",
+      "best_industry": "Auto (+5.47% performance)",
+      "highest_risk_symbol": "Basic metals sector (-0.75% decline)",
+      "key_support": "18,800 rial (FMLI invalidation level)",
+      "key_resistance": "20,000 rial (FMLI confirmation level)",
+      "main_catalyst": "Copper breakout >$4.80/lb (LME inventory draw) + real-money net buying ≥3 sessions",
+      "main_risk": "Copper <$4.00/lb + real-money outflow accelerates + FMLI <18,800 on volume",
+      "entry_trigger": "FMLI closes >20,000 on expanding volume + real-money inflow confirmation",
+      "exit_trigger": "FMLI <18,800 on expanding volume + equal-weight leads down + breadth <300",
+      "invalidation": "Price rebounds >20,000 with volume + fundamentals re-accelerate + geopolitical de-escalation"
+    },
+    "funds_legal_persons_smart_money_evidence": "Real-money flow is a key factor but cannot be labeled as 'smart money' from flow alone. Combine flow, volume, value, buyer power, multi-day persistence, price action, relative strength, legal-person behavior and industry rotation. Legal-person activity over 1/5/10/20 sessions where data exists. Major funds analyzed by portfolio changes, purchases, sales, NAV, discount/premium and industry weights.",
+    "options": {
+      "best_risk_reward": "FMLI options: Tmaly1005 (call, strike 26,000, premium 3,899, breakeven 29,899), Tmaly1006 (call, strike 28,000, premium 2,565, breakeven 30,565). Top liquidity: Testa6054 (call, strike 3,250, premium 4.0, OI 7,074,849), Testa6052 (put, strike 2,800, premium 5.0, OI 6,937,455).",
+      "note": "Options data suitable for structure/liquidity analysis; final Greek/IV ranking requires synchronized Greek source."
+    },
+    "scenarios": {
+      "bull": {
+        "probability": 0.45,
+        "target": "FMLI 23,000-28,000 / TEDPIX >8,500",
+        "catalysts": [
+          "Copper breakout >$4.80/lb (LME inventory draw)",
+          "Real-money net buying returns ≥3 sessions",
+          "Hormuz de-escalation / Qatar mediation",
+          "Fiscal relief: gasoline subsidy maintained"
+        ],
+        "confirmation": [
+          "FMLI closes >20,000 on expanding volume + real-money inflow",
+          "TEDPIX breadth >600 advancers",
+          "Equal-weight leads cap-weighted",
+          "Copper holds >$4.50/lb"
+        ],
+        "invalidation": [
+          "FMLI <18,800 on volume",
+          "Copper <$4.00/lb",
+          "Real-money outflow accelerates",
+          "Hormuz closure / US-Iran kinetic conflict"
+        ]
+      },
+      "base": {
+        "probability": 0.4,
+        "target": "FMLI 23,000-25,000 / TEDPIX 7,800-8,200",
+        "catalysts": [
+          "Steady sales growth 100%+ YoY",
+          "Stable copper $4.00-4.50",
+          "Managed FX regime (NIMA ~2.0-2.2M)",
+          "No new sanctions escalation"
+        ],
+        "confirmation": [
+          "FMLI trades 23,000-25,000 with moderate volume",
+          "Fundamental growth >100% YoY",
+          "Breadth 450-550"
+        ],
+        "invalidation": [
+          "Sales growth <50% YoY for 2 quarters",
+          "Copper -20%",
+          "USD/IRR >2.3M"
+        ]
+      },
+      "bear": {
+        "probability": 0.15,
+        "target": "FMLI 18,800 / TEDPIX <7,500",
+        "catalysts": [
+          "Copper breakdown <$3.50/lb",
+          "Volume collapse + breadth <300",
+          "Real-money outflow accelerates",
+          "US-Iran conflict / Hormuz closure",
+          "Gasoline hike → inflation → rate hike"
+        ],
+        "confirmation": [
+          "FMLI breaks <18,800 on expanding volume",
+          "Equal-weight leads down",
+          "Breadth <300"
+        ],
+        "invalidation": [
+          "Price rebounds >20,000 with volume",
+          "Fundamentals re-accelerate",
+          "Geopolitical de-escalation"
         ]
       }
-    }
+    },
+    "decision": {
+      "regime": "Mixed/Transition",
+      "primary_strategy": "WAIT",
+      "score": 62,
+      "risk": "Medium",
+      "confidence": 72,
+      "best_industry": "Auto",
+      "best_symbol": "FMLI",
+      "highest_risk_symbol": "Basic metals sector",
+      "key_support": "18,800 rial",
+      "key_resistance": "20,000 rial",
+      "main_catalyst": "Copper breakout >$4.80/lb + real-money net buying ≥3 sessions",
+      "main_risk": "Copper <$4.00/lb + real-money outflow accelerates + FMLI <18,800 on volume",
+      "entry_trigger": "FMLI closes >20,000 on expanding volume + real-money inflow confirmation",
+      "exit_trigger": "FMLI <18,800 on expanding volume + equal-weight leads down + breadth <300",
+      "invalidated_by": "Price rebounds >20,000 with volume + fundamentals re-accelerate + geopolitical de-escalation"
+    },
+    "if_i_were_the_investor": [
+      "1. Would you buy now or wait? WAIT - mixed signals require confirmation before committing capital",
+      "2. If already holding, hold, reduce or sell? HOLD - maintain position but avoid adding on weakness",
+      "3. Which industry gets priority? Auto (+5.47% performance, strongest sector)",
+      "4. Which industry should be avoided for now? Basic metals (-0.75% decline, weakening sector)",
+      "5. What is the best opportunity? FMLI on confirmed support/accumulation after pullback",
+      "6. What is the most dangerous setup? Metal sectors (basic metals -0.75% decline, weakening sector)",
+      "7. What single event would reverse the view? Copper <$4.00/lb + real-money outflow accelerates + FMLI <18,800 on expanding volume"
+    ]
   }
 }
