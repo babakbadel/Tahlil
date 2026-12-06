@@ -3,25 +3,218 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "report_type": "babimind_final_report",
-    "as_of_utc": "2026-12-06T14:05:00Z",
-    "data_snapshot_date": "1405-09-07 / 2026-12-06",
-    "evidence_base": [
-      "kamandar_indices",
-      "kamandar_stocks",
-      "kamandar_market_report",
-      "brs_options_snapshot",
-      "option_market_watch",
-      "tse_option_snapshot",
-      "babimind_pipeline",
-      "babimind_graph",
-      "babimind_memory_context",
-      "babimind_source_health",
-      "babimind_factor_coverage",
-      "babimind_signal_weights",
-      "babimind_daily_economic_news",
-      "babimind_pezeshkian_news",
-      "babimind_global_market_snapshot"
-    ]
+    "model": "BabiMind",
+    "pipeline_version": "1.7",
+    "generated_at": "2026-12-06T16:48:47.394508+00:00",
+    "stages": [
+      "health",
+      "content",
+      "freshness",
+      "confidence",
+      "fallback",
+      "signal_weight",
+      "graph_intelligence",
+      "symbol_thesis",
+      "money_migration"
+    ],
+    "missing_data_policy": "SKIP_CURRENT_RUN_AND_RETRY_NEXT_RUN",
+    "execution": {
+      "max_workers": 24,
+      "default_timeout_seconds": 3,
+      "total_deadline_seconds": 30,
+      "elapsed_seconds": 10.65
+    },
+    "summary": {
+      "total_sources": 65,
+      "active_sources": 38,
+      "unavailable_sources": 10,
+      "symbol_theses": 1
+    },
+    "graph_intelligence": {
+      "model": "BabiMind",
+      "component": "Graph Intelligence",
+      "generated_at": "2026-12-06T16:48:36.091636+00:00",
+      "graph_available": true,
+      "graph_snapshot_id": "20261206T164836Z",
+      "graph_score": 1,
+      "graph_confidence": 0.75,
+      "graph_regime": "bullish",
+      "graph_top_drivers": [
+        {
+          "source": "github_workflows_tse_market_options_market_options_steps",
+          "target": "github_workflows_tse_market_options_steps_name",
+          "contribution": 0.75
+        },
+        {
+          "source": "github_workflows_tse_market_options_steps_with",
+          "target": "github_workflows_tse_market_options_with_python_version",
+          "contribution": 0.75
+        },
+        {
+          "source": "config_babimind_intermarket_marks_sources",
+          "target": "config_babimind_intermarket_marks_sources_work",
+          "contribution": 0.75
+        },
+        {
+          "source": "realtime_api_websocket_market",
+          "target": "websocket",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_data_finpy_tse_adapter_get_market_watch",
+          "target": "app_data_finpy_tse_adapter_records",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_data_finpy_tse_adapter_get_usd_rial",
+          "target": "app_data_finpy_tse_adapter_records",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_intermarket_model_evaluate",
+          "target": "app_intermarket_model_weighted_signal_score",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_intermarket_model_marks_second_level_gate",
+          "target": "app_intermarket_model_clamp",
+          "contribution": 0.75
+        }
+      ],
+      "graph_risk_drivers": [
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_parse_overview",
+          "contribution": 0.0017
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_extract_metrics",
+          "contribution": 0.0025
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_fetch",
+          "contribution": 0.0025
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_normalize_url",
+          "contribution": 0.0036
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_normalize_url",
+          "contribution": 0.0036
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_parse_page",
+          "contribution": 0.0051
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_clean",
+          "contribution": 0.0051
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_fetch",
+          "contribution": 0.0073
+        }
+      ],
+      "edges_used": 409,
+      "correlation_penalty": 0.4275,
+      "missing_data_policy": "MISSING_IS_NOT_ZERO"
+    },
+    "symbol_theses": {
+      "version": 1,
+      "updated_at": "2026-09-04",
+      "symbols": {
+        "فملی": {
+          "symbol": "فملی",
+          "thesis": "operating-leverage-plus-flow-regime",
+          "core_hypothesis": "The non-obvious edge is not simply higher copper prices; it is the combination of strong sales growth, volume-led expansion, copper-price sensitivity, and leadership in a broad market risk-on regime. A pullback after a leader day can be accumulation rather than weakness, but only if price/volume and real-money flow confirm it.",
+          "observed_facts": {
+            "sales_1405_05_million_rial": 663951296,
+            "sales_ytd_1405_05_million_rial": 2475226320,
+            "q1_eps_rial": 691,
+            "q1_profit_growth_yoy_pct": 262,
+            "q1_operating_revenue_growth_yoy_pct": 183,
+            "q1_gross_profit_growth_yoy_pct": 247,
+            "price_1405_06_04_rial": 19950
+          },
+          "hidden_signal": {
+            "name": "volume_quality_not_price_headline",
+            "logic": "Prioritize sales-volume effect over headline copper-price narratives. If revenue accelerates while volume contribution dominates, the thesis is stronger and less dependent on a single commodity-price spike.",
+            "confirmation": [
+              "monthly sales keeps setting higher highs",
+              "production/sales volume remains firm",
+              "realized copper price stays supportive",
+              "market share/leadership persists",
+              "price advances with improving turnover rather than only gap-up behavior"
+            ],
+            "invalidation": [
+              "sales growth rolls over for two consecutive releases",
+              "volume falls while revenue is supported only by price",
+              "copper price breaks down materially and remains weak",
+              "stock leadership disappears while market breadth remains healthy"
+            ]
+          },
+          "scenario_weights": {
+            "bull": 0.45,
+            "base": 0.4,
+            "bear": 0.15
+          },
+          "price_map_rial": {
+            "accumulation_zone": [
+              19400,
+              19800
+            ],
+            "confirmation": 20000,
+            "first_target": 20500,
+            "second_target": 21500,
+            "third_target": 23000,
+            "risk_line": 18800
+          },
+          "strategy": {
+            "stock": "Scale in only on confirmed support/accumulation; avoid chasing an extended green candle. Increase exposure after a high-volume close above confirmation.",
+            "option": "Use options only when spot confirms direction; prioritize delta, IV, theta, open-interest concentration and spread liquidity. Avoid buying high-IV calls solely because copper is bullish.",
+            "risk": "If 18800 fails on expanding volume, downgrade the thesis and reduce directional exposure. If price rises while real-money flow deteriorates sharply, treat the move as distribution risk."
+          },
+          "babimind_modules": [
+            "codal",
+            "market_data",
+            "commodity_copper",
+            "iran_fx",
+            "money_flow",
+            "price_action",
+            "technical",
+            "options_surface",
+            "game_theory",
+            "decision_model",
+            "dynamic_systems",
+            "graph_intelligence"
+          ]
+        }
+      },
+      "memory_context": {
+        "memory_version": 2,
+        "historical_runs_available": 67,
+        "context_runs": 20,
+        "recent_runs": [
+          {
+            "timestamp": "2026-12-05T18:11:40.328717+00:00",
+            "provider": "openrouter",
+            "model": "openrouter/free",
+            "regime": null,
+            "scenarios": "Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500; Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation; Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600; Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates",
+            "base": "probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200; Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50; Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY; Invalidation: Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M",
+            "bear": "probability 0.15, target FMLI 18,800 / TEDPIX <7,500; Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300; Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down; Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate; Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0)"
+          },
+          "market_implications': null, "
+        ]
+      }
+    }
   }
 }

@@ -1,10 +1,28 @@
-# Daily Economic News Digest — 2026-12-06 14:04 UTC
+# Daily Economic News Digest — 2026-12-06 16:48 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **42** · Total stored: **2500**
+> New items this run: **18** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Oil Prices Waver as Gulf Ship Traffic Falls to Lowest Level in Months - The New York Times | The New York Times | Fri, 24 Jul 2026 07:00 |
+| oil | Oil Falls to Lowest Level Since August - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 10 Nov 2026 08:00 |
+| geopolitics | CIA Says Iran Will Have No Oil Money For The First Time In 47 Years - https://houseofsaud.com/ | https://houseofsaud.com/ | Sun, 06 Dec 2026 11:57 |
+| geopolitics | Iran Shipping Update – December 4, 2026 - United Against Nuclear Iran / UANI | United Against Nuclear Iran | UANI | Fri, 04 Dec 2026 20:12 |
+| fx | Iranian rial hits record low against US dollar - Intellinews | Intellinews | Fri, 26 Sep 2025 07:00 |
+| bourse | Stock market passes a month with 4 weekly drops - Tehran Times | Tehran Times | Fri, 11 Sep 2020 07:00 |
+| bourse | Businesses Controlled By Khamenei To Be Listed On Iran's Stock Exchange - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Tue, 21 Jan 2020 08:00 |
+| bourse | TEDPIX gains 58,000 points on Sunday - Tehran Times | Tehran Times | Sun, 27 Aug 2023 07:00 |
+| bourse | Tehran Stock Exchange reopens after 80-day suspension - Roya News | Roya News | Tue, 19 May 2026 07:00 |
+| bourse | ‘ETFs, proper option for stock market’s new investors’ - Tehran Times | Tehran Times | Fri, 27 Aug 2021 07:00 |
+| bourse | Tehran Stock Exchange sets new record as index breaks 7.5 million mark - ISNA News Agency | ISNA News Agency | Tue, 15 Sep 2026 07:00 |
+| oil | بازگشت قیمت نفت به مسیر صعودی/ برنت ۹۳ دلاری شد/بازار - خبرپو | خبرپو | Fri, 04 Dec 2026 06:08 |
+| oil | اوپک در آستانه فروپاشی! / آیا اتحاد نفتی در معرض خطر است؟/اکوپرس - خبرپو | خبرپو | Sat, 05 Dec 2026 11:59 |
+| oil | نفت زیر فشار مازاد عرضه؛ نفت آمریکا به ۸۳ دلار و برنت به ۹۲ دلار رسید - برق نیوز | برق نیوز | Fri, 04 Dec 2026 08:01 |
+| oil | ادعای ترامپ: صادرات نفت ایران صفر شد / قبلا 2 میلیون بشکه صادر می کرد - عصر ایران | عصر ایران | Sat, 05 Dec 2026 07:36 |
+| macro_monetary | سهم جنگ و سیاست‌های بانک مرکزی در دلار ۳۰۰ هزار تومانی چه‌قدر است؟ - vista.ir | vista.ir | Fri, 04 Dec 2026 20:58 |
+| macro_monetary | جراحی نظام بانکی برای مهار تورم؛ از بازتنظیم نرخ سود تا مهار خلق پول ناسالم - باشگاه خبرنگاران جوان | باشگاه خبرنگاران جوان | Sun, 06 Dec 2026 15:12 |
+| macro_monetary | نرخ سود سپرده‌ها و تسهیلات بانکی اصلاح می‌شود - اطلاعات آنلاین | اطلاعات آنلاین | Sun, 06 Dec 2026 11:55 |
 | oil | Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - EnergyNow | EnergyNow | Wed, 02 Dec 2026 12:04 |
 | oil | Saudi Arabia cuts prices for all crude oil grades exported to Asia - Nation Thailand | Nation Thailand | Sun, 06 Dec 2026 00:13 |
 | oil | Crude oil outlook: Supply glut may keep prices low despite rising Middle East tensions - The Times of India | The Times of India | Sun, 06 Dec 2026 11:56 |
@@ -27,28 +45,10 @@
 | pezeshkian | Can Tehran survive a ‘zero oil’ budget, if US blockade on Iran persists? - Al Jazeera | Al Jazeera | Wed, 11 Nov 2026 08:00 |
 | fx | Iranian Rial Hits 3M Per Dollar Amid Sanctions - Daily Beirut | Daily Beirut | Mon, 30 Nov 2026 06:46 |
 | bourse | Iran’s stock index TEDPIX loses 30,000 points, falls below 1 million mark - Al Arabiya English | Al Arabiya English | Sat, 16 May 2020 07:00 |
-| bourse | Iranian stock market surges by 225%, but for how long? - The Christian Science Monitor | The Christian Science Monitor | Tue, 19 May 2020 07:00 |
-| oil | صادرات نفت ونزوئلا در نوامبر کاهش یافت - پلیکان مدیا | پلیکان مدیا | Sun, 06 Dec 2026 08:54 |
-| oil | نفت در مسیر نزولی ماند / نگرانی از افت تقاضا جایگزین ریسک‌ها/کیان آنلاین - خبرپو | خبرپو | Sun, 06 Dec 2026 08:30 |
-| oil | بحران صادرات نفت عربستان؛ تخفیف بی‌سابقه ۲۳ ساله/بازار - خبرپو | خبرپو | Sat, 05 Dec 2026 18:39 |
-| oil | سقوط قیمت نفت ادامه‌دار شد / برنت به ۹۱ دلار رسید/دانشجو - خبرپو | خبرپو | Sat, 05 Dec 2026 07:17 |
-| oil | چشم‌انداز قیمت نفت در سال ۲۰۲۷؛ آیا برنت به محدوده ۶۰ دلار سقوط خواهد کرد؟ - پتروشیمی ها | پتروشیمی ها | Fri, 04 Dec 2026 20:29 |
-| oil | قیمت نفت با افزایش تنش در تنگه هرمز چه تغییری می‌کند؟ بازار انرژی در انتظار سیگنال تازه - vista.ir | vista.ir | Sun, 06 Dec 2026 13:41 |
-| oil | در شرایطی که محاصره آمریکا صادرات نفت ایران را مختل کرده، تجارت با اعضای اکو اهمیت فزاینده‌ای برای تهران... - انتخاب | انتخاب | Fri, 04 Dec 2026 08:17 |
-| oil | قیمت نفت برنت امروز 1405/09/13 - سیگنال | سیگنال | Fri, 04 Dec 2026 08:00 |
-| oil | جنگ در خاورمیانه، نفت در مسیر کاهش؛ چرا قیمت‌ها جهش نکردند؟ - ابنا | ابنا | Sat, 05 Dec 2026 08:25 |
-| macro_monetary | اصلاح تدریجی نرخ‌ سود بانکی برای مدیریت نقدینگی و تورم - https://tosebrand.ir/ | https://tosebrand.ir/ | Sat, 05 Dec 2026 08:55 |
-| macro_monetary | تورم کالا‌ها به ۱۱۸ درصد رسید؛ چرا قیمت‌ها از خدمات پیشی گرفتند؟ - vista.ir | vista.ir | Sat, 05 Dec 2026 16:57 |
-| macro_monetary | خبر جدید همتی درباره سود‌ بانکی - vista.ir | vista.ir | Sat, 05 Dec 2026 21:33 |
-| macro_monetary | نرخ سود سپرده‌ها و تسهیلات بانکی اصلاح می‌شود - شهر خبر | شهر خبر | Sun, 06 Dec 2026 11:51 |
-| macro_monetary | اصلاح تدریجی نرخ‌ سود بانکی برای مدیریت نقدینگی و تورم - خبرگزاری مهر | خبرگزاری مهر | Sat, 05 Dec 2026 12:31 |
-| macro_monetary | نرخ سود به ایستگاه اصلاح رسید/ جابه‌جایی معادلات در بازار پول و سرمایه - ایسنا | ایسنا | Sun, 06 Dec 2026 07:29 |
-| macro_monetary | روزنامه ایران (1405/09/15): بازتنظیم قیمت پول در اقتصاد ایران - Magiran | Magiran | Sun, 06 Dec 2026 04:02 |
-| macro_monetary | ۷ گام بانک مرکزی برای مهار تورم؛ از اصلاح نرخ سود تا مهار خلق پول و برخورد با بانک‌های ناتراز - روزنامه جوان | روزنامه جوان | Sat, 05 Dec 2026 18:30 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-06 14:04 UTC | 42 new | 2500 total
+NEWS_DIGEST | 2026-12-06 16:48 UTC | 18 new | 2500 total
