@@ -1,10 +1,14 @@
-# Daily Economic News Digest — 2026-12-07 21:14 UTC
+# Daily Economic News Digest — 2026-12-07 23:01 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **42** · Total stored: **2500**
+> New items this run: **4** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| pezeshkian | Iran trade falls as Supreme Leader Khamenei urges less reliance on the U.S. dollar - CNBC | CNBC | Sat, 29 Aug 2026 07:00 |
+| fx | Iran’s rial drops to new low of 2.2 million to the dollar - Al Arabiya English | Al Arabiya English | Wed, 02 Sep 2026 07:00 |
+| oil | عقب‌نشینی نفت برنت به کانال ۸۰ دلار؛ نفت آمریکا به ۸۱ دلار ر/خبر فوری - خبرپو | خبرپو | Mon, 07 Dec 2026 21:33 |
+| macro_monetary | سد بانک مرکزی مقابل رشد نقدینگی - شهر خبر | شهر خبر | Mon, 07 Dec 2026 16:34 |
 | macro_monetary | Japan’s Gasoline Prices Surge to Record High on Iran War Impact - Bloomberg.com | Bloomberg.com | Tue, 17 Mar 2026 07:00 |
 | oil | Brent crude oil trims gains with traders monitoring Middle East exports and US stockpiles - Traders Union | Traders Union | Mon, 07 Dec 2026 19:27 |
 | oil | How the Iran War Is Permanently Reshaping Global Energy Markets - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 06 Dec 2026 16:00 |
@@ -41,14 +45,10 @@
 | macro_monetary | بانک مرکزی کدام نرخ سود را تغییر می‌دهد؟ رمزگشایی از نقشه جدید همتی - تسنیم - vista.ir | vista.ir | Sat, 05 Dec 2026 07:57 |
 | macro_monetary | تیتر یک / سد بانک مرکزی مقابل رشد نقدینگی - vista.ir | vista.ir | Mon, 07 Dec 2026 16:47 |
 | macro_monetary | بانک مرکزی چگونه راه خلق پول را تنگ کرد؟ - vista.ir | vista.ir | Mon, 07 Dec 2026 19:17 |
-| macro_monetary | راز پایداری تورم در قله - روزنامه آرمان امروز | روزنامه آرمان امروز | Mon, 07 Dec 2026 20:32 |
-| macro_monetary | رشد تعدیل‌شده پایه پولی در شش‌ماهه نخست به ۷۳.۳ درصد رسید/پتروپرس - خبرپو | خبرپو | Mon, 07 Dec 2026 16:30 |
-| macro_monetary | معمای نرخ سود در اقتصاد ایران؛ مهار تورم از کدام مسیر می‌گذرد؟ - خبرگزاری مهر | خبرگزاری مهر | Mon, 07 Dec 2026 10:08 |
-| macro_monetary | بازتنظیم قیمت پول در اقتصاد ایران - روزنامه ایران | روزنامه ایران | Mon, 07 Dec 2026 15:09 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-07 21:14 UTC | 42 new | 2500 total
+NEWS_DIGEST | 2026-12-07 23:01 UTC | 4 new | 2500 total

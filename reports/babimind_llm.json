@@ -3,47 +3,6 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "executive_summary": "Maximum 10 key findings:\n1. Graph intelligence regime: bullish (confidence 0.75)\n2. Factor coverage: 100% but 251/500 factors 'Partial' status\n3. Source health: 186 ok, 30 unavailable, 58 error out of 274 checked\n4. TSE price history timed out for all symbols\n5. FMLI options active with good liquidity (top: ضملی1005, price 4087.0)\n6. Khosravi options highest ranked (top: ضسپا1053, price 109.0, score 100)\n7. Multiple recent runs show Bull 0.45, Base 0.40, Bear 0.15 probabilities\n8. Graph risk drivers minimal (0.0017-0.0073 contributions)\n9. Options data: 932 records, 15 underlyings, good depth\n10. Memory context: consistent scenario probabilities across runs",
-    "market_regime": "Bull / Base / Transition",
-    "evidence": "Important observations with source, timestamp and confidence:\n- Graph intelligence: bullish regime, score 1.0, confidence 0.75 (generated_at: 2026-12-07T21:14:06.626163+00:00)\n- Factor coverage: 100% coverage, 184 healthy sources, 251/500 factors 'Partial' status (generated_at: 2026-12-07T21:14:06.993942+00:00)\n- Source health: 274 checked, 186 ok, 30 unavailable, 58 error (generated_at: 2026-12-07T21:13:18.292147+00:00)\n- TSE price history: timed out for all symbols (generated_at: 2026-12-07T21:13:18.292147+00:00)\n- FMLI options: 932 records, 15 underlyings, top call ضملی1005 price 4087.0 (generated_at: 2026-12-07T21:13:17.185206+00:00)\n- Khosravi options: top call ضسپا1053 price 109.0, score 100 (generated_at: 2026-12-07T21:14:06.834512+00:00)\n- Recent runs: Bull 0.45, Base 0.40, Bear 0.15 probabilities summing to 1.0 (generated_at: 2026-09-04)\n- Memory context: consistent scenarios across runs (generated_at: 2026-12-07T21:14:07.037657+00:00)\n- Kamandar market breadth: positive advancers vs negative (generated_at: 2026-12-07T20:58:56.764497+00:00)",
-    "macro": "Dollar, gold, rates, inflation, liquidity, oil and policy:\n- Graph regime: bullish with confidence 0.75\n- Factor coverage: 100% but 50.2% factors 'Partial'\n- Source health: 68% ok, 11% unavailable, 21% error\n- Recent run scenarios: Bull 0.45 (copper >$4.80/lb, real-money inflow ≥3 sessions, Hormuz de-escalation), Base 0.40 (steady sales growth 100%+ YoY, stable copper $4.00-4.50), Bear 0.15 (copper <$3.50/lb, volume collapse + breadth <300)\n- Memory context: consistent probabilities across runs\n- Kamandar: index values shown with percentage changes\n- Options: active trading with good liquidity across 15 underlyings",
-    "industry_rotation": "1-day / 5-day / 20-day flow and relative-strength ranking:\n- Factor rotation: 490 factors across 6 clusters (technology_ai, communications, energy_power, metals_mining, industry, precious_metals)\n- Top performers by % change: زراعت +7.28%, خرده فروشی +3.00%, وسايل ارتباطی +2.99%, محصولات چرمی +2.99%, فنی مهندسی +2.98%\n- Worst performers: انبوه سازی -0.87%, مواد دارویی -0.79%, سايرمالي -0.32%, هتل و رستوران -0.15%\n- Industry rotation data from kamandar showing sector-level changes\n- Relative strength not fully extracted from all sources",
-    "symbols": "Best opportunities, risks and evidence:\n- FMLI (فملی): top options include call ضملی1005 (strike 26000, price 4087.0, scenario PnL/ROI: -100 at -20%, +11.01 at +10%), call ضملی1006 (strike 28000, price 2585.0), call ضملی1426 (strike 28000, price 4399.0)\n- Khosravi (خساپا): top options include call ضسپا1053 (strike 800.0, price 109.0, score 100), call ضسپا1151 (strike 800.0, price 170.0, score 100), call ضسپا1054 (strike 900.0, price 67.0, score 100)\n- Shasta (شستا): active options with good volume (top: طستا6054 call price 4.0, volume 10834545, OI 7074849)\n- Petrochemicals: top performers include فولاد -1.97%, وبملت +2.83%, فزر -1.28%\n- Risks: TSE price history timed out for all symbols, some Kamandar data stale (2026-09-04 price map)\n- Opportunities: FMLI and Khosravi options show good liquidity and scores",
-    "funds_legal_persons_smart_money_evidence": "What large participants are doing and how reliable the inference is:\n- Factor healthy sources: 184 out of 500 factors have healthy sources\n- Memory context shows consistent institutional behavior across runs\n- Recent runs show institutional flow patterns: real-money net buying returns ≥3 sessions, Hormuz de-escalation, fiscal relief\n- Options data shows institutional participation with good OI concentrations\n- Kamandar: market breadth data shows institutional flow patterns\n- Confidence: medium - institutional data partially available",
-    "options": "Best risk/reward setups if applicable:\n- Top risk-adjusted: طسپا1055 (PUT, strike 1000.0, risk_adjusted_score: 83.01, risk_reward_ratio: 311.661)\n- Second: طسپا1054 (PUT, strike 900.0, risk_adjusted_score: 82.98, risk_reward_ratio: 211.661)\n- Third: طملی1427 (PUT, strike 30000.0, risk_adjusted_score: 82.23, risk_reward_ratio: 6082.14)\n- Top ranked by babimind_score: ضسپا1053 (CALL, score 100), ضسپا1151 (CALL, score 100), ضسپا1054 (CALL, score 100)\n- FMLI options: ضملی1005 (CALL, score 96), ضملی1006 (CALL, score 100), طملی1007 (PUT, score 100)\n- Scenario PnL: FMLI +5% yields +11.01% ROI, -20% yields -100% loss\n- Hard rule: expired options must never enter the active universe",
-    "scenarios": "Bull / Base / Bear with probabilities:\n- 🟢 Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500\n  * Key triggers: copper breakout >$4.80/lb, real-money inflow ≥3 sessions, Hormuz de-escalation\n  * Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600\n  * Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates\n- 🟡 Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200\n  * Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime\n  * Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY\n  * Invalidation: Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M\n- 🔴 Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500\n  * Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates\n  * Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down\n  * Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate\n- Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0)",
-    "decision": {
-      "regime": "Bull / Base / Transition",
-      "primary_strategy": "WAIT",
-      "score": 42,
-      "risk": "Medium",
-      "confidence": 68,
-      "best_industry": "technology_ai (per factor rotation data)",
-      "best_symbol": "FMLI (with options showing good liquidity and scores)",
-      "highest_risk_symbol": "Khosravi (options show high scores but TSE data unavailable)",
-      "key_support": "FMLI 18,800 (Bear invalidation level per memory context)",
-      "key_resistance": "FMLI 23,000 (Bull target per memory context)",
-      "main_catalyst": "Copper breakout >$4.80/lb (per scenario triggers)",
-      "main_risk": "TSE data unavailable, some Kamandar data stale\n    \"entry_trigger\": \"Copper >$4.80/lb + real-money inflow ≥3 sessions + FMLI >20,000 on volume\";\n    \"exit_trigger\": \"FMLI <18,800 on volume + Copper <$4.00/lb + real-money outflow accelerates\";\n    \"invalidated\": \"FMLI rebounds >20,000 with volume + Fundamentals re-accelerate\";\n  ",
-      "if_i_were_the_investor": "Answer directly:\n1. Would you buy now or wait? WAIT - insufficient evidence for confident buy\n2. If already holding, hold, reduce or sell? HOLD - maintain position but no new entries\n3. Which industry gets priority? technology_ai (per factor rotation top performers)\n4. Which industry should be avoided for now? sectors with -0.87% to -0.79% weekly changes (انبوه سازی, مواد دارویی, سايرمالي)\n5. What is the best opportunity? FMLI options with good liquidity and scenario confirmation\n6. What is the most dangerous setup? Buying FMLI without confirming copper >$4.80/lb and real-money flow\n7. What single event would reverse the view? Copper breakdown <$3.50/lb + volume collapse + breadth <300",
-      "anti_bias_challenge": "Challenge the user's thesis: If bullish on FMLI, evidence FOR: options show good liquidity and scores, graph regime bullish, factor coverage 100%. EVIDENCE AGAINST: TSE data unavailable for all symbols, 251/500 factors 'Partial' status, some Kamandar data stale (Sept 2024 price map), memory context shows Bear scenario with 0.15 probability, source health shows 58 errors out of 274 checked. Direct contradiction: Graph shows bullish but source health shows significant errors and unavailable data. The evidence partially contradicts a high-confidence bullish view without confirming all structural conditions.",
-      "required_final_report": {
-        "regime": "Bull / Base / Transition",
-        "primary_strategy": "WAIT",
-        "score": 42,
-        "risk": "Medium",
-        "confidence": 68,
-        "best_industry": "technology_ai",
-        "best_symbol": "FMLI",
-        "highest_risk_symbol": "Khosravi",
-        "key_support": "FMLI 18,800",
-        "key_resistance": "FMLI 23,000",
-        "main_catalyst": "Copper >$4.80/lb",
-        "main_risk": "TSE data unavailable, stale Kamandar data",
-        "entry_trigger": "Copper >$4.80/lb + real-money inflow ≥3 sessions + FMLI >20,000 on volume",
-        "exit_trigger": "FMLI <18,800 on volume + Copper <$4.00/lb + real-money outflow accelerates",
-        "invalidation": "FMLI rebounds >20,000 with volume + Fundamentals re-accelerate"
-      }
-    }
+    "news_digest": "NEWS_DIGEST | 2026-12-07 23:01 UTC | 4 new | 2500 total"
   }
 }
