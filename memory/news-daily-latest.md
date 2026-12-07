@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-06 18:07 UTC
+# Daily Economic News Digest — 2026-12-07 16:10 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **6** · Total stored: **2500**
+> New items this run: **53** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| oil | S&P 500 energy index reaches record high as Brent crude surpasses $117 per barrel amid US-Iran supply fears - Energies M | Energies Media | Sun, 06 Dec 2026 17:32 |
-| oil | Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sat, 05 Dec 2026 22:00 |
-| oil | عربستان قیمت نفت صادراتی به آسیا را کاهش داد - vista.ir | vista.ir | Sun, 06 Dec 2026 17:08 |
-| oil | سقوط قیمت نفت ادامه یافت؛ برنت به ۹۱ دلار رسید/پتروپرس - خبرپو | خبرپو | Sat, 05 Dec 2026 12:05 |
-| macro_monetary | نرخ سود به مسیر اصلاح رسید؛ تغییر معادلات در بازار پول و سرمایه - پلیکان مدیا | پلیکان مدیا | Sun, 06 Dec 2026 07:30 |
-| macro_monetary | جراحی نظام بانکی برای مهار تورم؛ از بازتنظیم نرخ سود تا مهار خلق پول ناسالم - vista.ir | vista.ir | Sun, 06 Dec 2026 15:12 |
-| oil | Oil Prices Waver as Gulf Ship Traffic Falls to Lowest Level in Months - The New York Times | The New York Times | Fri, 24 Jul 2026 07:00 |
-| oil | Oil Falls to Lowest Level Since August - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 10 Nov 2026 08:00 |
-| geopolitics | CIA Says Iran Will Have No Oil Money For The First Time In 47 Years - https://houseofsaud.com/ | https://houseofsaud.com/ | Sun, 06 Dec 2026 11:57 |
-| geopolitics | Iran Shipping Update – December 4, 2026 - United Against Nuclear Iran / UANI | United Against Nuclear Iran | UANI | Fri, 04 Dec 2026 20:12 |
-| fx | Iranian rial hits record low against US dollar - Intellinews | Intellinews | Fri, 26 Sep 2025 07:00 |
-| bourse | Stock market passes a month with 4 weekly drops - Tehran Times | Tehran Times | Fri, 11 Sep 2020 07:00 |
-| bourse | Businesses Controlled By Khamenei To Be Listed On Iran's Stock Exchange - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Tue, 21 Jan 2020 08:00 |
-| bourse | TEDPIX gains 58,000 points on Sunday - Tehran Times | Tehran Times | Sun, 27 Aug 2023 07:00 |
-| bourse | Tehran Stock Exchange reopens after 80-day suspension - Roya News | Roya News | Tue, 19 May 2026 07:00 |
-| bourse | ‘ETFs, proper option for stock market’s new investors’ - Tehran Times | Tehran Times | Fri, 27 Aug 2021 07:00 |
-| bourse | Tehran Stock Exchange sets new record as index breaks 7.5 million mark - ISNA News Agency | ISNA News Agency | Tue, 15 Sep 2026 07:00 |
-| oil | بازگشت قیمت نفت به مسیر صعودی/ برنت ۹۳ دلاری شد/بازار - خبرپو | خبرپو | Fri, 04 Dec 2026 06:08 |
-| oil | اوپک در آستانه فروپاشی! / آیا اتحاد نفتی در معرض خطر است؟/اکوپرس - خبرپو | خبرپو | Sat, 05 Dec 2026 11:59 |
-| oil | نفت زیر فشار مازاد عرضه؛ نفت آمریکا به ۸۳ دلار و برنت به ۹۲ دلار رسید - برق نیوز | برق نیوز | Fri, 04 Dec 2026 08:01 |
-| oil | ادعای ترامپ: صادرات نفت ایران صفر شد / قبلا 2 میلیون بشکه صادر می کرد - عصر ایران | عصر ایران | Sat, 05 Dec 2026 07:36 |
-| macro_monetary | سهم جنگ و سیاست‌های بانک مرکزی در دلار ۳۰۰ هزار تومانی چه‌قدر است؟ - vista.ir | vista.ir | Fri, 04 Dec 2026 20:58 |
-| macro_monetary | جراحی نظام بانکی برای مهار تورم؛ از بازتنظیم نرخ سود تا مهار خلق پول ناسالم - باشگاه خبرنگاران جوان | باشگاه خبرنگاران جوان | Sun, 06 Dec 2026 15:12 |
-| macro_monetary | نرخ سود سپرده‌ها و تسهیلات بانکی اصلاح می‌شود - اطلاعات آنلاین | اطلاعات آنلاین | Sun, 06 Dec 2026 11:55 |
-| oil | Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - EnergyNow | EnergyNow | Wed, 02 Dec 2026 12:04 |
-| oil | Saudi Arabia cuts prices for all crude oil grades exported to Asia - Nation Thailand | Nation Thailand | Sun, 06 Dec 2026 00:13 |
-| oil | Crude oil outlook: Supply glut may keep prices low despite rising Middle East tensions - The Times of India | The Times of India | Sun, 06 Dec 2026 11:56 |
-| oil | Oil extends decline as rising US supply offsets Middle East disruptions - Yahoo Finance | Yahoo Finance | Fri, 04 Dec 2026 04:43 |
-| oil | Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Yahoo Finance | Yahoo Finance | Thu, 03 Dec 2026 20:39 |
-| oil | Crude Oil Prices Today: Brent Nears $96 as Hormuz Tensions Trigger Fresh Rally. Can Oil Cross $100? - Coinpedia | Coinpedia | Wed, 02 Dec 2026 11:54 |
-| oil | MIT Lithium Method Tops 95% Extraction Across 17 Rock Types - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 04 Dec 2026 23:00 |
-| oil | Russia Nears a Second Gas Route to China as Europe Closes Its Market - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 06 Dec 2026 00:00 |
-| geopolitics | Debate rages in Iran over whether to push tankers through US blockade - thenationalnews.com | thenationalnews.com | Tue, 24 Nov 2026 08:00 |
-| geopolitics | ‘Ghost ships’ litter Strait of Hormuz as crews flee vessels under US blockade - The Independent | The Independent | Thu, 03 Dec 2026 17:26 |
-| geopolitics | Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg | Bloomberg | Fri, 04 Dec 2026 16:45 |
-| geopolitics | Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz - DW.com | DW.com | Sun, 06 Dec 2026 09:39 |
-| geopolitics | Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? - Al Jazeera | Al Jazeera | Sun, 06 Dec 2026 12:23 |
-| geopolitics | CIA chief says Iran’s oil revenue will dry up by year-end - Iran International | Iran International | Sun, 06 Dec 2026 07:38 |
-| geopolitics | CIA director: By end of month, Iran will have no more oil revenue - NBC News | NBC News | Sun, 06 Dec 2026 02:21 |
-| geopolitics | Live Updates: Trump is exercising "strategic patience," Iran's oil revenue will run out by end of year, CIA says - CBS N | CBS News | Sun, 06 Dec 2026 12:36 |
+| macro_monetary | Oil price surge is hurting African economies: scholars in Ethiopia, Kenya, Nigeria, Senegal and South Africa take stock  | The Conversation | Thu, 19 Mar 2026 07:00 |
+| macro_monetary | Pain at the pump: What spiking gas prices mean for consumers, the US economy - Stanford Institute for Economic Policy Re | Stanford Institute for Economic Policy Research (SIEPR) | Wed, 25 Mar 2026 07:00 |
+| oil | WTI and Brent Crude Oil Prices Jump as Saudi-Yemen Tensions Escalate Ahead of Fed Rate Decision - FXLeaders | FXLeaders | Mon, 07 Dec 2026 06:33 |
+| oil | Oil prices per barrel surge today. What it means for gas prices - El Paso Times | El Paso Times | Mon, 14 Sep 2026 07:00 |
+| oil | Aramco Cuts January Oil Price For Asia To Lowest In Over 20 Years - https://houseofsaud.com/ | https://houseofsaud.com/ | Sun, 06 Dec 2026 14:27 |
+| oil | Brent crude oil spot prices surge past futures price in April - U.S. Energy Information Administration (EIA) (.gov) | U.S. Energy Information Administration (EIA) (.gov) | Fri, 24 Apr 2026 07:00 |
+| oil | Brent Back Above $100 as Houthis Hit Saudi Infrastructure - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 07 Oct 2026 07:00 |
+| oil | Brent Oil Price Breaks $100 Per Barrel - Rigzone | Rigzone | Wed, 09 Sep 2026 07:00 |
+| oil | Oil prices extend losses for third session as supply concerns ease - Business Standard | Business Standard | Mon, 07 Dec 2026 03:00 |
+| oil | Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz | Rediff MoneyWiz | Mon, 07 Dec 2026 07:36 |
+| oil | Brent crude oil price outlook: Consolidation likely with upward bias near support - Traders Union | Traders Union | Mon, 07 Dec 2026 09:31 |
+| oil | Brent crude set for nearly 5% weekly loss as supply concerns ease - Anadolu Ajansı | Anadolu Ajansı | Fri, 04 Dec 2026 13:47 |
+| oil | Oil Prices Today: Brent at $92.9, WTI at $84.3 - HDFC Sky | HDFC Sky | Mon, 07 Dec 2026 04:09 |
+| oil | Brent, WTI crude rise slightly as traders weigh supply recovery against Middle East risks - The Times of India | The Times of India | Mon, 07 Dec 2026 02:22 |
+| oil | Natural Gas and Oil Forecast: Brent Clears $92.50 as Saudi Trims Asia Prices by Just $1 - FXEmpire | FXEmpire | Mon, 07 Dec 2026 05:33 |
+| oil | OIL PRICE HIKE!📈 After weeks of consecutive rollbacks, oil companies will implement a price hike on petroleum products o | Facebook | Mon, 07 Dec 2026 11:44 |
+| oil | Brent Crude Oil Price Rises as Fresh Tanker Attacks Renew Concerns Over Middle East Oil Supplies - Kotak Neo | Kotak Neo | Mon, 07 Dec 2026 11:35 |
+| oil | Crude Oil Prices Global, 7 Dec 2026: Bearish Curve Signals Surplus - CMB News | CMB News | Mon, 07 Dec 2026 07:59 |
+| oil | Oil News: Can Shipping Threats Lift Crude as 2027 Surplus Fears Grow? - FXEmpire | FXEmpire | Mon, 07 Dec 2026 15:57 |
+| oil | Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 07 Dec 2026 05:40 |
+| oil | Crude oil price today: Brent futures gain on fresh reports of attacks on vessels - BusinessLine | BusinessLine | Mon, 07 Dec 2026 04:20 |
+| oil | Oil Prices Fall as Weak US Jobs Data Pressure Demand - grafa.com | grafa.com | Mon, 07 Dec 2026 14:46 |
+| oil | Brent Climbs Above $93 as Lower Middle East Shipment Forecasts Support Oil Prices - Yahoo Finance UK | Yahoo Finance UK | Mon, 07 Dec 2026 10:39 |
+| oil | Current price of oil as of December 7, 2026 - Fortune | Fortune | Mon, 07 Dec 2026 13:30 |
+| oil | Oil Prices Rebound Nearly 2% as Fresh Tanker Attacks Renew Middle East Supply Concerns - EnergyNow.com | EnergyNow.com | Mon, 07 Dec 2026 11:25 |
+| oil | Oil Price Forecast: WTI and Brent Stay Range-Bound as Risks Mount - FXEmpire | FXEmpire | Mon, 07 Dec 2026 13:25 |
+| oil | Oil rises as tanker attacks add to supply concerns - Reuters | Reuters | Mon, 07 Dec 2026 13:07 |
+| oil | Europe Faces Its Toughest Winter Energy Test Since 2022 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 06 Dec 2026 20:00 |
+| oil | London's AI Boom Is Short on Jobs, Oxford Economics Warns - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 06 Dec 2026 18:00 |
+| geopolitics | IRGC warns countries joining US blockade to be treated as 'single network' - Middle East Eye | Middle East Eye | Fri, 04 Dec 2026 16:18 |
+| geopolitics | U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran - U.S. Central Command (.mil) | U.S. Central Command (.mil) | Sun, 06 Dec 2026 00:00 |
+| geopolitics | Oil Prices Climb As U.S. Targets Total Shutdown Of Iranian Exports - MarketForces Africa | MarketForces Africa | Mon, 07 Dec 2026 07:35 |
+| geopolitics | Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns - WSJ | WSJ | Mon, 07 Dec 2026 12:56 |
+| geopolitics | Trump is exercising "strategic patience" as Iran's oil revenue will run out by end of year, CIA says - CBS News | CBS News | Sun, 06 Dec 2026 20:17 |
+| geopolitics | Iran-Linked Gas Tankers Struck as US Steps Up Blockade Pressure - Bloomberg | Bloomberg | Mon, 07 Dec 2026 12:57 |
+| geopolitics | U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall - CNBC | CNBC | Mon, 07 Dec 2026 02:47 |
+| pezeshkian | Pezeshkian: Despite US pressure, we expect Iraq to continue economic cooperation with Iran - Kurdistan TV | Kurdistan TV | Fri, 04 Dec 2026 13:34 |
+| pezeshkian | Iran president says war has worsened economic crisis / Middle East News - Yeni Şafak English | Yeni Şafak English | Sat, 15 Aug 2026 07:00 |
+| bourse | Iranians pile into stocks as nuclear detente triggers 133% rally - Worcester Telegram | Worcester Telegram | Thu, 26 Dec 2013 08:00 |
+| bourse | What Is Behind Success Of Tehran Stock Exchange? - Al-Monitor | Al-Monitor | Tue, 03 Sep 2013 07:00 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-06 18:07 UTC | 6 new | 2500 total
+NEWS_DIGEST | 2026-12-07 16:10 UTC | 53 new | 2500 total
