@@ -1,293 +1,293 @@
 # BabiMind Source Health
 
-Checked: `2026-12-07T23:00:50.884502+00:00`
+Checked: `2026-12-08T16:00:57.582892+00:00`
 
-**Total:** 274 | **OK:** 184 | **Unavailable:** 29 | **Error:** 61
+**Total:** 274 | **OK:** 187 | **Unavailable:** 28 | **Error:** 59
 
 ## By class
 
 | Class | Total | OK | Unavailable | Error |
 |---|---:|---:|---:|---:|
-| data | 65 | 38 | 12 | 15 |
-| expanded | 112 | 74 | 12 | 26 |
-| news | 97 | 72 | 5 | 20 |
+| data | 65 | 39 | 11 | 15 |
+| expanded | 112 | 74 | 13 | 25 |
+| news | 97 | 74 | 4 | 19 |
 
 | Source | Class | Region | Tier | Status | HTTP | Latency ms |
 |---|---|---|---|---|---:|---:|
-| IMF Data API | data | - | - | ok | 204 | 327.5 |
-| IMF SDMX Central | data | - | - | error | 400 | 550.8 |
-| World Bank API | data | - | - | ok | 200 | 108.3 |
-| BIS Statistics | data | - | - | ok | 200 | 1152.5 |
-| OECD Data | data | - | - | error | 403 | 105.1 |
-| FRED | data | - | - | ok | 200 | 214.7 |
-| ECB Data API | data | - | - | error | 503 | 670.4 |
-| EIA | data | - | - | ok | 200 | 216.5 |
-| IEA Data | data | - | - | error | 403 | 155.9 |
-| OPEC | data | - | - | error | 403 | 201.5 |
-| JODI | data | - | - | ok | 200 | 644.0 |
-| USGS Minerals | data | - | - | ok | 200 | 3173.6 |
-| World Gold Council | data | - | - | ok | 200 | 90.2 |
-| LBMA | data | - | - | ok | 200 | 1491.7 |
-| CFTC | data | - | - | ok | 200 | 104.9 |
-| UN Comtrade | data | - | - | error | 404 | 701.8 |
-| UNCTADstat | data | - | - | ok | 200 | 1361.4 |
-| FAOSTAT | data | - | - | ok | 200 | 280.1 |
-| ILOStat | data | - | - | error | 403 | 82.0 |
-| WHO Data | data | - | - | ok | 200 | 406.6 |
-| Reuters | data | - | - | error | 401 | 218.0 |
-| TSE Official Gateway | data | - | - | unavailable | - | 11619.8 |
-| TSETMC CDN Market Watch | data | - | - | ok | 200 | 1106.2 |
-| TSETMC Instrument Search | data | - | - | ok | 200 | 1166.1 |
-| TSETMC Index | data | - | - | ok | 200 | 896.8 |
-| TSETMC Funds | data | - | - | ok | 200 | 795.1 |
-| TSETMC Client Type | data | - | - | ok | 200 | 747.6 |
-| TSETMC Market Overview | data | - | - | ok | 200 | 726.7 |
-| TSETMC Codal Publisher | data | - | - | unavailable | - | 20833.6 |
-| TSETMC Messages | data | - | - | unavailable | - | 10847.9 |
-| TSETMC Shareholders | data | - | - | ok | 200 | 20921.7 |
-| TSETMC Trade Top | data | - | - | error | 500 | 21001.8 |
-| TSETMC Price History | data | - | - | error | 502 | 18412.4 |
-| Codal | data | - | - | unavailable | - | 10676.2 |
-| Central Bank of Iran | data | - | - | ok | 200 | 1273.3 |
-| Statistical Center of Iran | data | - | - | unavailable | - | 969.7 |
-| Iran Mercantile Exchange | data | - | - | unavailable | - | 10484.1 |
-| Iran Energy Exchange | data | - | - | unavailable | - | 1890.4 |
-| Iran Customs | data | - | - | unavailable | - | 10032.1 |
-| Ministry of Industry Mine Trade | data | - | - | unavailable | - | 10478.9 |
-| Ministry of Petroleum | data | - | - | ok | 200 | 1186.0 |
-| SHANA | data | - | - | ok | 200 | 1353.4 |
-| Iran Power Grid Management | data | - | - | unavailable | - | 10481.9 |
-| Iran Open Data | data | - | - | ok | 200 | 1176.7 |
-| World Bank Iran | data | - | - | ok | 200 | 207.0 |
-| IMF Iran | data | - | - | ok | 200 | 240.6 |
-| UNData | data | - | - | ok | 200 | 177.0 |
-| UNDP Data | data | - | - | error | 403 | 169.1 |
-| FAO Iran | data | - | - | ok | 200 | 327.2 |
-| Energy Institute | data | - | - | error | 403 | 216.4 |
-| Shanghai Futures Exchange | data | - | - | ok | 200 | 1850.9 |
-| LME | data | - | - | error | 403 | 138.7 |
-| CME Group | data | - | - | unavailable | - | 10103.1 |
-| ICE Markets | data | - | - | ok | 200 | 149.2 |
-| Nasdaq | data | - | - | unavailable | - | 10080.6 |
-| S&P Global | data | - | - | error | 403 | 152.0 |
-| Trading Economics | data | - | - | ok | 200 | 179.0 |
-| CEIC Iran | data | - | - | ok | 200 | 297.2 |
-| Global Rates | data | - | - | ok | 200 | 1491.0 |
-| Investing Iran Markets | data | - | - | error | 403 | 54.6 |
-| Kpler | data | - | - | ok | 200 | 169.9 |
-| Vortexa | data | - | - | ok | 200 | 307.0 |
-| MarineTraffic | data | - | - | ok | 200 | 97.0 |
-| Windy | data | - | - | ok | 200 | 153.2 |
-| Kamandar Market Report | data | - | - | ok | 200 | 1063.8 |
-| Tehran Stock Exchange | expanded | - | - | unavailable | - | 10486.4 |
-| Iran Fara Bourse | expanded | - | - | unavailable | - | 10013.6 |
-| Ministry of Economic Affairs and Finance | expanded | - | - | ok | 200 | 1349.6 |
-| National Iranian Oil Company | expanded | - | - | ok | 200 | 1297.7 |
-| National Iranian Gas Company | expanded | - | - | unavailable | - | 10014.3 |
-| Ministry of Energy Iran | expanded | - | - | unavailable | - | 11554.0 |
-| Iran Tax Administration | expanded | - | - | unavailable | - | 20477.0 |
-| Iran Ports and Maritime Organization | expanded | - | - | ok | 200 | 8817.4 |
-| Iran Chamber of Commerce | expanded | - | - | unavailable | - | 229.7 |
-| Iran Chamber Research Center | expanded | - | - | unavailable | - | 220.2 |
-| Sena | expanded | - | - | unavailable | - | 10702.5 |
-| WTO | expanded | - | - | ok | 200 | 238.7 |
-| World Economic Forum | expanded | - | - | error | 403 | 509.7 |
-| Federal Reserve | expanded | - | - | ok | 200 | 142.4 |
-| US Treasury | expanded | - | - | ok | 200 | 17.3 |
-| BEA | expanded | - | - | ok | 200 | 278.4 |
-| BLS | expanded | - | - | error | 403 | 172.7 |
-| US Census Bureau | expanded | - | - | ok | 200 | 207.9 |
-| Eurostat | expanded | - | - | ok | 200 | 699.4 |
-| Bank of England | expanded | - | - | ok | 200 | 747.6 |
-| ONS UK | expanded | - | - | ok | 200 | 619.6 |
-| Bank of Japan | expanded | - | - | ok | 200 | 346.7 |
-| Japan Statistics Bureau | expanded | - | - | ok | 200 | 456.1 |
-| PBOC | expanded | - | - | error | 403 | 2169.6 |
-| China National Bureau of Statistics | expanded | - | - | ok | 200 | 5198.1 |
-| China Customs | expanded | - | - | ok | 200 | 1044.2 |
-| India RBI | expanded | - | - | error | 418 | 806.6 |
-| India MOSPI | expanded | - | - | ok | 200 | 1330.8 |
-| Statistics Canada | expanded | - | - | ok | 200 | 391.1 |
-| Australian Bureau of Statistics | expanded | - | - | ok | 200 | 203.8 |
-| Swiss National Bank | expanded | - | - | ok | 200 | 812.9 |
-| Deutsche Bundesbank | expanded | - | - | ok | 200 | 1123.3 |
-| Banque de France | expanded | - | - | ok | 200 | 336.2 |
-| SAMA | expanded | - | - | ok | 200 | 1470.8 |
-| UAE Central Bank | expanded | - | - | ok | 200 | 2263.2 |
-| Turkish Statistical Institute | expanded | - | - | unavailable | - | 11781.1 |
-| Central Bank of Turkey | expanded | - | - | ok | 200 | 3769.6 |
-| Central Bank of Russia | expanded | - | - | ok | 200 | 1058.8 |
-| Rosstat | expanded | - | - | unavailable | - | 1373.3 |
-| Argus Media | expanded | - | - | ok | 202 | 67.0 |
-| S&P Global Commodity Insights | expanded | - | - | error | 403 | 69.6 |
-| Platts | expanded | - | - | error | 403 | 59.3 |
-| COMEX | expanded | - | - | unavailable | - | 10060.7 |
-| NYMEX | expanded | - | - | unavailable | - | 10052.0 |
-| Genscape | expanded | - | - | error | 403 | 126.9 |
-| OPIS | expanded | - | - | ok | 200 | 202.0 |
-| EEX | expanded | - | - | ok | 200 | 2064.3 |
-| ACER | expanded | - | - | ok | 200 | 2418.8 |
-| World Platinum Investment Council | expanded | - | - | ok | 200 | 567.6 |
-| Moody's | expanded | - | - | ok | 200 | 120.4 |
-| Fitch Ratings | expanded | - | - | ok | 200 | 285.8 |
-| Morningstar | expanded | - | - | error | 403 | 65.0 |
-| MSCI | expanded | - | - | ok | 200 | 269.1 |
-| NYSE | expanded | - | - | ok | 200 | 215.8 |
-| Cboe | expanded | - | - | ok | 200 | 586.7 |
-| DTCC | expanded | - | - | ok | 200 | 354.0 |
-| SEC EDGAR | expanded | - | - | error | 403 | 224.4 |
-| FINRA | expanded | - | - | ok | 200 | 190.2 |
-| LSEG | expanded | - | - | ok | 200 | 178.5 |
-| FactSet | expanded | - | - | ok | 200 | 274.6 |
-| IISS | expanded | - | - | error | 403 | 111.8 |
-| Brookings Institution | expanded | - | - | ok | 200 | 104.7 |
-| RAND | expanded | - | - | error | 403 | 194.4 |
-| Wilson Center | expanded | - | - | ok | 200 | 227.7 |
-| ECFR | expanded | - | - | ok | 200 | 297.2 |
-| Bruegel | expanded | - | - | error | 403 | 207.6 |
-| Peterson Institute | expanded | - | - | ok | 200 | 155.1 |
-| Stimson Center | expanded | - | - | ok | 200 | 227.2 |
-| Middle East Institute | expanded | - | - | ok | 200 | 981.4 |
-| Washington Institute | expanded | - | - | error | 403 | 227.6 |
-| Institute for the Study of War | expanded | - | - | error | 403 | 187.0 |
-| ACLED | expanded | - | - | ok | 200 | 319.0 |
-| UN Security Council | expanded | - | - | ok | 202 | 2178.3 |
-| US State Department | expanded | - | - | error | 403 | 242.5 |
-| US Treasury OFAC | expanded | - | - | ok | 200 | 9088.0 |
-| European Commission | expanded | - | - | ok | 200 | 561.5 |
-| UK FCDO | expanded | - | - | ok | 200 | 1362.3 |
-| NATO | expanded | - | - | ok | 200 | 613.8 |
-| IAEA | expanded | - | - | error | 403 | 99.5 |
-| OPCW | expanded | - | - | ok | 200 | 151.9 |
-| Reuters Markets | expanded | - | - | error | 401 | 64.4 |
-| Bloomberg Markets | expanded | - | - | error | 403 | 180.1 |
-| Associated Press | expanded | - | - | error | 403 | 57.3 |
-| AFP | expanded | - | - | error | 403 | 152.3 |
-| BBC | expanded | - | - | ok | 200 | 392.9 |
-| Al Jazeera | expanded | - | - | ok | 200 | 77.5 |
-| France 24 | expanded | - | - | ok | 200 | 149.7 |
-| Euronews | expanded | - | - | ok | 200 | 92.3 |
-| DW | expanded | - | - | ok | 200 | 239.8 |
-| South China Morning Post | expanded | - | - | ok | 200 | 129.1 |
-| Nikkei Asia | expanded | - | - | ok | 200 | 2116.1 |
-| Arab News | expanded | - | - | error | 403 | 114.2 |
-| The National | expanded | - | - | ok | 200 | 154.4 |
-| Al Arabiya | expanded | - | - | error | 403 | 120.2 |
-| Al Monitor | expanded | - | - | ok | 200 | 115.9 |
-| OilPrice | expanded | - | - | ok | 200 | 307.5 |
-| Rigzone | expanded | - | - | ok | 200 | 413.9 |
-| Offshore Energy | expanded | - | - | error | 429 | 123.9 |
-| Mining.com | expanded | - | - | error | 403 | 83.0 |
-| Kitco | expanded | - | - | ok | 200 | 143.2 |
-| CoinDesk | expanded | - | - | error | 429 | 122.9 |
-| Foreign Affairs | expanded | - | - | ok | 200 | 113.6 |
-| Foreign Policy | expanded | - | - | ok | 200 | 115.6 |
-| War on the Rocks | expanded | - | - | ok | 200 | 254.1 |
-| Council on Foreign Relations | expanded | - | - | ok | 200 | 110.5 |
-| Carnegie Endowment | expanded | - | - | ok | 200 | 190.0 |
-| Chatham House | expanded | - | - | ok | 200 | 116.2 |
-| Atlantic Council | expanded | - | - | ok | 200 | 239.0 |
-| International Crisis Group | expanded | - | - | error | 403 | 70.9 |
-| CSIS | expanded | - | - | ok | 200 | 226.5 |
-| RUSI | expanded | - | - | ok | 200 | 103.2 |
-| Kamandar | expanded | - | - | ok | 200 | 1039.4 |
-| IRNA | news | iran | A | ok | 200 | 943.6 |
-| ISNA | news | iran | A | ok | 200 | 1141.4 |
-| Mehr News | news | iran | A | ok | 200 | 1133.2 |
-| Tasnim | news | iran | A | unavailable | - | 38.9 |
-| Fars | news | iran | A | unavailable | - | 1028.3 |
-| YJC | news | iran | B | error | 403 | 1435.7 |
-| PANA | news | iran | B | ok | 200 | 1619.0 |
-| IMNA | news | iran | B | ok | 200 | 2859.3 |
-| Shabestan | news | iran | B | unavailable | - | 10674.7 |
-| SNN | news | iran | B | ok | 200 | 1487.9 |
-| Donya-e-Eqtesad | news | iran | A | ok | 200 | 1185.4 |
-| Eghtesad Online | news | iran | B | ok | 200 | 1161.0 |
-| EcoIran | news | iran | A | ok | 200 | 942.4 |
-| Tejarat News | news | iran | B | ok | 200 | 1192.7 |
-| Eghtesad News | news | iran | B | ok | 200 | 2371.6 |
-| Bourse News | news | iran | B | ok | 200 | 1258.9 |
-| Bourse24 | news | iran | B | ok | 200 | 1619.3 |
-| Sedaye Bourse | news | iran | B | ok | 200 | 2933.0 |
-| Iran Economist | news | iran | B | ok | 200 | 1203.1 |
-| Khabar Online | news | iran | B | ok | 200 | 2578.6 |
-| Tabnak | news | iran | B | ok | 200 | 2949.6 |
-| Entekhab | news | iran | B | ok | 200 | 2509.4 |
-| Fararu | news | iran | B | ok | 200 | 1138.2 |
-| Asr Iran | news | iran | B | ok | 200 | 1045.4 |
-| Alef | news | iran | C | unavailable | - | 10657.2 |
-| Mashregh News | news | iran | C | ok | 200 | 2150.7 |
-| Raja News | news | iran | C | ok | 200 | 1303.8 |
-| Aftab News | news | iran | C | ok | 200 | 1402.9 |
-| Hamshahri Online | news | iran | B | ok | 200 | 1968.4 |
-| CNN | news | international | B | ok | 200 | 63.0 |
-| France 24 | news | international | B | ok | 200 | 107.7 |
-| DW | news | international | B | ok | 200 | 29.3 |
-| Sky News | news | international | B | error | 403 | 125.0 |
-| Bloomberg | news | international | A | error | 403 | 118.3 |
-| Financial Times | news | international | A | error | 403 | 118.2 |
-| Wall Street Journal | news | international | A | error | 401 | 198.8 |
-| CNBC | news | international | B | ok | 200 | 176.7 |
-| MarketWatch | news | international | B | error | 401 | 155.1 |
-| Barron's | news | international | B | error | 401 | 138.5 |
-| The Economist | news | international | A | error | 403 | 115.2 |
-| Forbes | news | international | B | error | 403 | 63.2 |
-| Business Insider | news | international | B | ok | 200 | 41.0 |
-| Fortune | news | international | B | ok | 200 | 270.7 |
-| New York Times | news | international | A | error | 403 | 163.5 |
-| Washington Post | news | international | A | unavailable | - | 10124.4 |
-| NBC News | news | international | B | ok | 200 | 379.1 |
-| ABC News | news | international | B | ok | 200 | 335.8 |
-| CBS News | news | international | B | ok | 200 | 81.6 |
-| NPR | news | international | B | ok | 200 | 206.4 |
-| PBS NewsHour | news | international | B | ok | 200 | 856.6 |
-| Politico | news | international | B | error | 403 | 54.3 |
-| Axios | news | international | B | error | 403 | 84.0 |
-| The Hill | news | international | B | error | 403 | 122.2 |
-| The Guardian | news | international | A | ok | 200 | 382.1 |
-| The Telegraph | news | international | B | ok | 200 | 828.9 |
-| The Times UK | news | international | B | ok | 200 | 911.3 |
-| Der Spiegel | news | international | B | ok | 200 | 599.6 |
-| Die Zeit | news | international | B | error | 403 | 38.6 |
-| Le Monde | news | international | A | ok | 200 | 273.4 |
-| Les Echos | news | international | B | error | 403 | 152.0 |
-| La Tribune | news | international | B | ok | 200 | 110.5 |
-| El Pais | news | international | B | error | 403 | 145.3 |
-| TASS | news | international | B | ok | 200 | 1216.7 |
-| RIA Novosti | news | international | B | ok | 200 | 2844.4 |
-| Interfax | news | international | B | ok | 200 | 2556.4 |
-| RT | news | international | C | ok | 200 | 2177.8 |
-| The Moscow Times | news | international | B | ok | 200 | 98.7 |
-| Middle East Eye | news | international | C | ok | 200 | 229.0 |
-| Middle East Monitor | news | international | C | error | 403 | 105.6 |
-| Asharq Al-Awsat | news | international | B | ok | 200 | 90.3 |
-| Defense News | news | international | B | ok | 200 | 80.5 |
-| Breaking Defense | news | international | B | ok | 200 | 175.7 |
-| Jerusalem Post | news | international | B | ok | 200 | 128.2 |
-| China Daily | news | international | B | ok | 200 | 729.5 |
-| Global Times | news | international | C | ok | 200 | 2044.1 |
-| Xinhua | news | international | A | ok | 200 | 754.0 |
-| Japan Times | news | international | B | ok | 200 | 230.8 |
-| NHK World | news | international | A | ok | 200 | 487.5 |
-| Times of India | news | international | B | ok | 200 | 532.9 |
-| Hindustan Times | news | international | B | ok | 200 | 116.7 |
-| Indian Express | news | international | B | error | 403 | 114.0 |
-| Economic Times India | news | international | A | ok | 200 | 387.1 |
-| Channel NewsAsia | news | international | A | ok | 200 | 123.9 |
-| Straits Times | news | international | B | ok | 200 | 565.6 |
-| Korea Herald | news | international | B | ok | 200 | 750.3 |
-| Yonhap | news | international | A | ok | 200 | 941.0 |
-| Africanews | news | international | B | ok | 200 | 50.7 |
-| News24 | news | international | B | ok | 200 | 114.1 |
-| Daily Maverick | news | international | B | ok | 200 | 196.8 |
-| The EastAfrican | news | international | B | error | 403 | 564.3 |
-| Brazil Journal | news | international | B | ok | 200 | 1448.8 |
-| Folha de S.Paulo | news | international | B | ok | 200 | 1256.2 |
-| Clarin | news | international | B | ok | 200 | 114.3 |
-| La Nacion Argentina | news | international | B | ok | 200 | 577.8 |
-| El Comercio Peru | news | international | B | ok | 200 | 288.9 |
-| El Universal Mexico | news | international | B | ok | 200 | 192.6 |
-| The Block | news | international | B | error | 403 | 80.2 |
+| IMF Data API | data | - | - | ok | 204 | 217.6 |
+| IMF SDMX Central | data | - | - | error | 400 | 609.8 |
+| World Bank API | data | - | - | ok | 200 | 172.0 |
+| BIS Statistics | data | - | - | ok | 200 | 926.2 |
+| OECD Data | data | - | - | error | 403 | 150.0 |
+| FRED | data | - | - | ok | 200 | 128.0 |
+| ECB Data API | data | - | - | ok | 200 | 682.6 |
+| EIA | data | - | - | ok | 200 | 161.0 |
+| IEA Data | data | - | - | error | 403 | 191.7 |
+| OPEC | data | - | - | error | 403 | 52.7 |
+| JODI | data | - | - | ok | 200 | 564.2 |
+| USGS Minerals | data | - | - | ok | 200 | 2469.7 |
+| World Gold Council | data | - | - | ok | 200 | 62.7 |
+| LBMA | data | - | - | ok | 200 | 744.5 |
+| CFTC | data | - | - | ok | 200 | 53.4 |
+| UN Comtrade | data | - | - | error | 404 | 463.5 |
+| UNCTADstat | data | - | - | ok | 200 | 1093.6 |
+| FAOSTAT | data | - | - | ok | 200 | 365.3 |
+| ILOStat | data | - | - | error | 403 | 59.6 |
+| WHO Data | data | - | - | ok | 200 | 1128.4 |
+| Reuters | data | - | - | error | 401 | 300.6 |
+| TSE Official Gateway | data | - | - | unavailable | - | 12245.3 |
+| TSETMC CDN Market Watch | data | - | - | error | 502 | 13977.7 |
+| TSETMC Instrument Search | data | - | - | ok | 200 | 10847.4 |
+| TSETMC Index | data | - | - | ok | 200 | 11474.0 |
+| TSETMC Funds | data | - | - | ok | 200 | 10877.4 |
+| TSETMC Client Type | data | - | - | ok | 200 | 10604.3 |
+| TSETMC Market Overview | data | - | - | error | 502 | 16382.5 |
+| TSETMC Codal Publisher | data | - | - | error | 500 | 11098.2 |
+| TSETMC Messages | data | - | - | unavailable | - | 20493.7 |
+| TSETMC Shareholders | data | - | - | ok | 200 | 1332.8 |
+| TSETMC Trade Top | data | - | - | error | 500 | 12989.7 |
+| TSETMC Price History | data | - | - | ok | 200 | 647.9 |
+| Codal | data | - | - | unavailable | - | 25013.1 |
+| Central Bank of Iran | data | - | - | ok | 200 | 4557.3 |
+| Statistical Center of Iran | data | - | - | unavailable | - | 792.1 |
+| Iran Mercantile Exchange | data | - | - | unavailable | - | 10545.1 |
+| Iran Energy Exchange | data | - | - | unavailable | - | 1696.8 |
+| Iran Customs | data | - | - | unavailable | - | 10009.3 |
+| Ministry of Industry Mine Trade | data | - | - | unavailable | - | 11092.8 |
+| Ministry of Petroleum | data | - | - | ok | 200 | 1020.2 |
+| SHANA | data | - | - | ok | 200 | 1311.8 |
+| Iran Power Grid Management | data | - | - | unavailable | - | 10380.1 |
+| Iran Open Data | data | - | - | ok | 200 | 956.5 |
+| World Bank Iran | data | - | - | ok | 200 | 188.6 |
+| IMF Iran | data | - | - | ok | 200 | 157.8 |
+| UNData | data | - | - | ok | 200 | 142.0 |
+| UNDP Data | data | - | - | error | 403 | 137.4 |
+| FAO Iran | data | - | - | ok | 200 | 439.6 |
+| Energy Institute | data | - | - | error | 403 | 272.7 |
+| Shanghai Futures Exchange | data | - | - | ok | 200 | 1409.9 |
+| LME | data | - | - | error | 403 | 58.7 |
+| CME Group | data | - | - | unavailable | - | 10200.2 |
+| ICE Markets | data | - | - | ok | 200 | 107.8 |
+| Nasdaq | data | - | - | unavailable | - | 10058.7 |
+| S&P Global | data | - | - | error | 403 | 341.7 |
+| Trading Economics | data | - | - | ok | 200 | 49.4 |
+| CEIC Iran | data | - | - | ok | 200 | 308.1 |
+| Global Rates | data | - | - | ok | 200 | 956.7 |
+| Investing Iran Markets | data | - | - | ok | 200 | 60.6 |
+| Kpler | data | - | - | ok | 200 | 134.8 |
+| Vortexa | data | - | - | ok | 200 | 228.4 |
+| MarineTraffic | data | - | - | ok | 200 | 64.4 |
+| Windy | data | - | - | ok | 200 | 94.5 |
+| Kamandar Market Report | data | - | - | ok | 200 | 1475.5 |
+| Tehran Stock Exchange | expanded | - | - | unavailable | - | 11977.3 |
+| Iran Fara Bourse | expanded | - | - | unavailable | - | 20426.8 |
+| Ministry of Economic Affairs and Finance | expanded | - | - | ok | 200 | 3206.4 |
+| National Iranian Oil Company | expanded | - | - | ok | 200 | 1242.6 |
+| National Iranian Gas Company | expanded | - | - | unavailable | - | 10013.3 |
+| Ministry of Energy Iran | expanded | - | - | unavailable | - | 11414.0 |
+| Iran Tax Administration | expanded | - | - | unavailable | - | 20417.7 |
+| Iran Ports and Maritime Organization | expanded | - | - | ok | 200 | 10418.9 |
+| Iran Chamber of Commerce | expanded | - | - | unavailable | - | 196.0 |
+| Iran Chamber Research Center | expanded | - | - | unavailable | - | 218.0 |
+| Sena | expanded | - | - | unavailable | - | 24183.0 |
+| WTO | expanded | - | - | ok | 200 | 170.2 |
+| World Economic Forum | expanded | - | - | error | 403 | 341.3 |
+| Federal Reserve | expanded | - | - | ok | 200 | 58.4 |
+| US Treasury | expanded | - | - | ok | 200 | 17.9 |
+| BEA | expanded | - | - | ok | 200 | 217.7 |
+| BLS | expanded | - | - | error | 403 | 215.0 |
+| US Census Bureau | expanded | - | - | ok | 200 | 83.6 |
+| Eurostat | expanded | - | - | ok | 200 | 517.4 |
+| Bank of England | expanded | - | - | ok | 200 | 468.1 |
+| ONS UK | expanded | - | - | ok | 200 | 383.7 |
+| Bank of Japan | expanded | - | - | ok | 200 | 370.3 |
+| Japan Statistics Bureau | expanded | - | - | ok | 200 | 550.2 |
+| PBOC | expanded | - | - | error | 403 | 3091.1 |
+| China National Bureau of Statistics | expanded | - | - | ok | 200 | 7785.4 |
+| China Customs | expanded | - | - | ok | 200 | 1952.7 |
+| India RBI | expanded | - | - | ok | 200 | 1415.3 |
+| India MOSPI | expanded | - | - | ok | 200 | 1271.9 |
+| Statistics Canada | expanded | - | - | ok | 200 | 112.4 |
+| Australian Bureau of Statistics | expanded | - | - | ok | 200 | 285.9 |
+| Swiss National Bank | expanded | - | - | ok | 200 | 725.3 |
+| Deutsche Bundesbank | expanded | - | - | ok | 200 | 930.4 |
+| Banque de France | expanded | - | - | ok | 200 | 645.7 |
+| SAMA | expanded | - | - | ok | 200 | 2081.9 |
+| UAE Central Bank | expanded | - | - | ok | 200 | 1417.9 |
+| Turkish Statistical Institute | expanded | - | - | unavailable | - | 12022.1 |
+| Central Bank of Turkey | expanded | - | - | ok | 200 | 3612.5 |
+| Central Bank of Russia | expanded | - | - | ok | 200 | 897.9 |
+| Rosstat | expanded | - | - | unavailable | - | 1147.2 |
+| Argus Media | expanded | - | - | ok | 202 | 59.1 |
+| S&P Global Commodity Insights | expanded | - | - | error | 403 | 228.0 |
+| Platts | expanded | - | - | error | 403 | 79.4 |
+| COMEX | expanded | - | - | unavailable | - | 10046.4 |
+| NYMEX | expanded | - | - | unavailable | - | 10077.2 |
+| Genscape | expanded | - | - | error | 403 | 131.9 |
+| OPIS | expanded | - | - | ok | 200 | 175.1 |
+| EEX | expanded | - | - | ok | 200 | 1716.9 |
+| ACER | expanded | - | - | ok | 200 | 1254.3 |
+| World Platinum Investment Council | expanded | - | - | ok | 200 | 493.9 |
+| Moody's | expanded | - | - | ok | 200 | 95.8 |
+| Fitch Ratings | expanded | - | - | ok | 200 | 192.7 |
+| Morningstar | expanded | - | - | error | 403 | 103.2 |
+| MSCI | expanded | - | - | ok | 200 | 103.3 |
+| NYSE | expanded | - | - | ok | 200 | 227.3 |
+| Cboe | expanded | - | - | ok | 200 | 1642.1 |
+| DTCC | expanded | - | - | ok | 200 | 228.9 |
+| SEC EDGAR | expanded | - | - | error | 403 | 135.6 |
+| FINRA | expanded | - | - | ok | 200 | 72.4 |
+| LSEG | expanded | - | - | ok | 200 | 189.9 |
+| FactSet | expanded | - | - | ok | 200 | 242.7 |
+| IISS | expanded | - | - | error | 403 | 177.7 |
+| Brookings Institution | expanded | - | - | ok | 200 | 150.0 |
+| RAND | expanded | - | - | error | 403 | 94.5 |
+| Wilson Center | expanded | - | - | ok | 200 | 131.9 |
+| ECFR | expanded | - | - | ok | 200 | 285.6 |
+| Bruegel | expanded | - | - | error | 403 | 132.5 |
+| Peterson Institute | expanded | - | - | ok | 200 | 154.7 |
+| Stimson Center | expanded | - | - | ok | 200 | 785.6 |
+| Middle East Institute | expanded | - | - | ok | 200 | 356.9 |
+| Washington Institute | expanded | - | - | error | 403 | 107.2 |
+| Institute for the Study of War | expanded | - | - | error | 403 | 46.0 |
+| ACLED | expanded | - | - | ok | 200 | 275.0 |
+| UN Security Council | expanded | - | - | ok | 202 | 303.9 |
+| US State Department | expanded | - | - | error | 403 | 195.8 |
+| US Treasury OFAC | expanded | - | - | unavailable | - | 10085.6 |
+| European Commission | expanded | - | - | ok | 200 | 424.7 |
+| UK FCDO | expanded | - | - | ok | 200 | 593.8 |
+| NATO | expanded | - | - | ok | 200 | 118.9 |
+| IAEA | expanded | - | - | error | 403 | 101.6 |
+| OPCW | expanded | - | - | ok | 200 | 143.6 |
+| Reuters Markets | expanded | - | - | error | 401 | 40.9 |
+| Bloomberg Markets | expanded | - | - | error | 403 | 52.3 |
+| Associated Press | expanded | - | - | error | 403 | 51.5 |
+| AFP | expanded | - | - | error | 403 | 124.2 |
+| BBC | expanded | - | - | ok | 200 | 192.5 |
+| Al Jazeera | expanded | - | - | ok | 200 | 196.7 |
+| France 24 | expanded | - | - | ok | 200 | 111.1 |
+| Euronews | expanded | - | - | ok | 200 | 60.5 |
+| DW | expanded | - | - | ok | 200 | 416.8 |
+| South China Morning Post | expanded | - | - | ok | 200 | 79.1 |
+| Nikkei Asia | expanded | - | - | ok | 200 | 2113.4 |
+| Arab News | expanded | - | - | error | 403 | 60.7 |
+| The National | expanded | - | - | ok | 200 | 275.7 |
+| Al Arabiya | expanded | - | - | error | 403 | 129.9 |
+| Al Monitor | expanded | - | - | ok | 200 | 24.1 |
+| OilPrice | expanded | - | - | ok | 200 | 148.0 |
+| Rigzone | expanded | - | - | ok | 200 | 504.1 |
+| Offshore Energy | expanded | - | - | error | 429 | 98.2 |
+| Mining.com | expanded | - | - | error | 403 | 85.1 |
+| Kitco | expanded | - | - | ok | 200 | 155.7 |
+| CoinDesk | expanded | - | - | error | 429 | 117.4 |
+| Foreign Affairs | expanded | - | - | ok | 200 | 165.2 |
+| Foreign Policy | expanded | - | - | ok | 200 | 165.7 |
+| War on the Rocks | expanded | - | - | ok | 200 | 223.8 |
+| Council on Foreign Relations | expanded | - | - | ok | 200 | 70.2 |
+| Carnegie Endowment | expanded | - | - | ok | 200 | 163.4 |
+| Chatham House | expanded | - | - | ok | 200 | 117.5 |
+| Atlantic Council | expanded | - | - | ok | 200 | 108.9 |
+| International Crisis Group | expanded | - | - | error | 403 | 146.2 |
+| CSIS | expanded | - | - | ok | 200 | 103.2 |
+| RUSI | expanded | - | - | ok | 200 | 488.9 |
+| Kamandar | expanded | - | - | ok | 200 | 1485.1 |
+| IRNA | news | iran | A | ok | 200 | 656.0 |
+| ISNA | news | iran | A | ok | 200 | 910.7 |
+| Mehr News | news | iran | A | ok | 200 | 902.7 |
+| Tasnim | news | iran | A | unavailable | - | 41.4 |
+| Fars | news | iran | A | unavailable | - | 973.3 |
+| YJC | news | iran | B | ok | 200 | 1177.4 |
+| PANA | news | iran | B | ok | 200 | 1385.7 |
+| IMNA | news | iran | B | ok | 200 | 2101.1 |
+| Shabestan | news | iran | B | unavailable | - | 10579.0 |
+| SNN | news | iran | B | ok | 200 | 1251.2 |
+| Donya-e-Eqtesad | news | iran | A | ok | 200 | 1201.6 |
+| Eghtesad Online | news | iran | B | ok | 200 | 894.0 |
+| EcoIran | news | iran | A | ok | 200 | 893.2 |
+| Tejarat News | news | iran | B | ok | 200 | 1361.1 |
+| Eghtesad News | news | iran | B | ok | 200 | 1627.1 |
+| Bourse News | news | iran | B | ok | 200 | 1358.9 |
+| Bourse24 | news | iran | B | ok | 200 | 1436.0 |
+| Sedaye Bourse | news | iran | B | ok | 200 | 1748.3 |
+| Iran Economist | news | iran | B | ok | 200 | 1004.5 |
+| Khabar Online | news | iran | B | ok | 200 | 2112.9 |
+| Tabnak | news | iran | B | ok | 200 | 2227.6 |
+| Entekhab | news | iran | B | ok | 200 | 2126.0 |
+| Fararu | news | iran | B | ok | 200 | 803.1 |
+| Asr Iran | news | iran | B | ok | 200 | 777.6 |
+| Alef | news | iran | C | ok | 200 | 1004.8 |
+| Mashregh News | news | iran | C | ok | 200 | 1987.5 |
+| Raja News | news | iran | C | ok | 200 | 1053.9 |
+| Aftab News | news | iran | C | ok | 200 | 896.8 |
+| Hamshahri Online | news | iran | B | ok | 200 | 1864.0 |
+| CNN | news | international | B | ok | 200 | 27.9 |
+| France 24 | news | international | B | ok | 200 | 145.0 |
+| DW | news | international | B | ok | 200 | 69.4 |
+| Sky News | news | international | B | error | 403 | 203.7 |
+| Bloomberg | news | international | A | error | 403 | 70.4 |
+| Financial Times | news | international | A | error | 403 | 86.2 |
+| Wall Street Journal | news | international | A | error | 401 | 160.4 |
+| CNBC | news | international | B | ok | 200 | 163.3 |
+| MarketWatch | news | international | B | error | 401 | 52.6 |
+| Barron's | news | international | B | error | 401 | 135.1 |
+| The Economist | news | international | A | error | 403 | 69.3 |
+| Forbes | news | international | B | error | 403 | 25.2 |
+| Business Insider | news | international | B | ok | 200 | 23.3 |
+| Fortune | news | international | B | ok | 200 | 82.5 |
+| New York Times | news | international | A | error | 403 | 123.0 |
+| Washington Post | news | international | A | unavailable | - | 10256.3 |
+| NBC News | news | international | B | ok | 200 | 417.7 |
+| ABC News | news | international | B | ok | 200 | 347.8 |
+| CBS News | news | international | B | ok | 200 | 13.8 |
+| NPR | news | international | B | ok | 200 | 183.1 |
+| PBS NewsHour | news | international | B | ok | 200 | 364.5 |
+| Politico | news | international | B | error | 403 | 111.1 |
+| Axios | news | international | B | error | 403 | 56.5 |
+| The Hill | news | international | B | error | 403 | 130.1 |
+| The Guardian | news | international | A | ok | 200 | 169.0 |
+| The Telegraph | news | international | B | ok | 200 | 489.6 |
+| The Times UK | news | international | B | ok | 200 | 1833.3 |
+| Der Spiegel | news | international | B | ok | 200 | 565.7 |
+| Die Zeit | news | international | B | error | 403 | 192.0 |
+| Le Monde | news | international | A | ok | 200 | 130.3 |
+| Les Echos | news | international | B | error | 403 | 357.3 |
+| La Tribune | news | international | B | ok | 200 | 54.6 |
+| El Pais | news | international | B | error | 403 | 184.3 |
+| TASS | news | international | B | ok | 200 | 955.2 |
+| RIA Novosti | news | international | B | ok | 200 | 2191.8 |
+| Interfax | news | international | B | ok | 200 | 1712.4 |
+| RT | news | international | C | ok | 200 | 2925.3 |
+| The Moscow Times | news | international | B | ok | 200 | 162.3 |
+| Middle East Eye | news | international | C | ok | 200 | 54.1 |
+| Middle East Monitor | news | international | C | error | 403 | 114.9 |
+| Asharq Al-Awsat | news | international | B | ok | 200 | 55.6 |
+| Defense News | news | international | B | ok | 200 | 68.0 |
+| Breaking Defense | news | international | B | ok | 200 | 152.3 |
+| Jerusalem Post | news | international | B | ok | 200 | 137.1 |
+| China Daily | news | international | B | ok | 200 | 765.2 |
+| Global Times | news | international | C | ok | 200 | 3214.1 |
+| Xinhua | news | international | A | ok | 200 | 3098.3 |
+| Japan Times | news | international | B | ok | 200 | 306.3 |
+| NHK World | news | international | A | ok | 200 | 637.5 |
+| Times of India | news | international | B | ok | 200 | 423.5 |
+| Hindustan Times | news | international | B | ok | 200 | 414.3 |
+| Indian Express | news | international | B | error | 403 | 55.3 |
+| Economic Times India | news | international | A | ok | 200 | 799.1 |
+| Channel NewsAsia | news | international | A | ok | 200 | 157.6 |
+| Straits Times | news | international | B | ok | 200 | 293.0 |
+| Korea Herald | news | international | B | ok | 200 | 906.8 |
+| Yonhap | news | international | A | ok | 200 | 1090.6 |
+| Africanews | news | international | B | ok | 200 | 47.8 |
+| News24 | news | international | B | ok | 200 | 69.5 |
+| Daily Maverick | news | international | B | ok | 200 | 166.7 |
+| The EastAfrican | news | international | B | error | 403 | 468.9 |
+| Brazil Journal | news | international | B | ok | 200 | 467.3 |
+| Folha de S.Paulo | news | international | B | ok | 200 | 791.2 |
+| Clarin | news | international | B | ok | 200 | 70.3 |
+| La Nacion Argentina | news | international | B | ok | 200 | 412.0 |
+| El Comercio Peru | news | international | B | ok | 200 | 219.9 |
+| El Universal Mexico | news | international | B | ok | 200 | 228.7 |
+| The Block | news | international | B | error | 403 | 60.0 |
 
 Health status is operational metadata, not evidence that a source is correct or suitable as Ground Truth.
 News sources are evidence for events, narratives, sentiment and geopolitical risk; they are not automatically economic ground truth.

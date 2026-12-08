@@ -1,10 +1,26 @@
-# Daily Economic News Digest — 2026-12-07 23:01 UTC
+# Daily Economic News Digest — 2026-12-08 16:01 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **4** · Total stored: **2500**
+> New items this run: **16** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| pezeshkian | Iranians ridicule Pezeshkian’s austerity remarks as living costs soar - Middle East Online | Middle East Online | Fri, 20 Nov 2026 08:00 |
+| fx | From sukuk to warrants, Iran works to deepen capital markets / Gulf Times - Gulf Times | Gulf Times | Tue, 02 Oct 2018 07:00 |
+| fx | Iran refuses to recognise national currency’s fall in free markets - Euronews | Euronews | Tue, 27 Feb 2024 08:00 |
+| fx | Iranian rial hits record low against US dollar - IntelliNews | IntelliNews | Fri, 26 Sep 2025 07:00 |
+| fx | Iran’s currency collapse sparks second day of protests - Euronews | Euronews | Mon, 29 Dec 2025 08:00 |
+| fx | Iranian Rial Hits Record Low Against U.S. Dollar - IranWire | IranWire | Thu, 10 Sep 2026 07:00 |
+| bourse | Controlled reopening ends Iran’s lengthy stock market shutdown - Al Jazeera | Al Jazeera | Wed, 20 May 2026 07:00 |
+| bourse | Tehran stock index hits record high above 5.4m points - Iran Daily | Iran Daily | Thu, 06 Aug 2026 07:00 |
+| oil | افت نفت برنت به زیر ۹۰ دلار در ادامه روند نزولی بازار/بازار - خبرپو | خبرپو | Tue, 08 Dec 2026 07:02 |
+| oil | نفت برنت به محدوده ۹۲ دلار بازگشت؛ حمله به نفتکش‌ها بازار جهانی انرژی را نگران کرد - خبرپو | خبرپو | Mon, 07 Dec 2026 13:27 |
+| oil | نفت سبک ایران به ۸۸ دلار و نفت سنگین به ۸۷ دلار رسید/دانشجو - خبرپو | خبرپو | Tue, 08 Dec 2026 08:48 |
+| oil | واردات نفت چین ۱۴ درصد کاهش یافت/ بازگشت خرید نفت در سایه بح/دانشجو - خبرپو | خبرپو | Tue, 08 Dec 2026 10:51 |
+| oil | قیمت نفت برای چهارمین روز متوالی کاهش یافت / برنت به ۸۹ دلار رسید - vista.ir | vista.ir | Tue, 08 Dec 2026 12:57 |
+| oil | قیمت نفت برنت صعودی شد - اقتصادنیوز سایت مرجع اقتصاد ایران | اقتصادنیوز سایت مرجع اقتصاد ایران | Mon, 07 Dec 2026 07:19 |
+| oil | قیمت نفت برنت به 92 دلار رسید/میل سخن - خبرپو | خبرپو | Tue, 08 Dec 2026 02:03 |
+| oil | قیمت نفت برنت به 89 دلار و 49 سنت رسید/تسنیم - خبرپو | خبرپو | Tue, 08 Dec 2026 10:04 |
 | pezeshkian | Iran trade falls as Supreme Leader Khamenei urges less reliance on the U.S. dollar - CNBC | CNBC | Sat, 29 Aug 2026 07:00 |
 | fx | Iran’s rial drops to new low of 2.2 million to the dollar - Al Arabiya English | Al Arabiya English | Wed, 02 Sep 2026 07:00 |
 | oil | عقب‌نشینی نفت برنت به کانال ۸۰ دلار؛ نفت آمریکا به ۸۱ دلار ر/خبر فوری - خبرپو | خبرپو | Mon, 07 Dec 2026 21:33 |
@@ -29,26 +45,10 @@
 | fx | Six factors driving Iran’s sudden currency devaluation - Al-Monitor | Al-Monitor | Tue, 20 Feb 2018 08:00 |
 | fx | Dollar Breaks 220,000 as Money-Printing Admission and Infighting Deepen Iran’s Crisis - National Council of Resistance o | National Council of Resistance of Iran - NCRI | Wed, 02 Sep 2026 07:00 |
 | oil | قیمت نفت برنت و وست‌تگزاس بیش از ۱.۵ درصد افزایش یافت/پتروپرس - خبرپو | خبرپو | Mon, 07 Dec 2026 06:48 |
-| oil | بازار نفت فریب آرامش را خورده است؛ یک حمله کافی است - vista.ir | vista.ir | Mon, 07 Dec 2026 20:56 |
-| oil | بازگشت نفت به مسیر صعودی؛ برنت دوباره از 93 دلار عبور کرد - Shayanews | Shayanews | Mon, 07 Dec 2026 11:10 |
-| oil | افزایش یک دلاری قیمت نفت؛ برنت بشکه‌ای ۹۳ دلار شد - جهان صنعت نیوز | جهان صنعت نیوز | Mon, 07 Dec 2026 06:46 |
-| oil | قیمت نفت برنت صعودی شد - شهر خبر | شهر خبر | Mon, 07 Dec 2026 07:19 |
-| oil | هر بشکه نفت برنت به ۹۲ دلار رسید/برنا - خبرپو | خبرپو | Mon, 07 Dec 2026 09:31 |
-| oil | قیمت نفت برنت به ۹۳ دلار افزایش یافت - تجارت نیوز | تجارت نیوز | Mon, 07 Dec 2026 08:25 |
-| oil | قیمت نفت برنت با رشد ۱.۵ درصدی به ۹۳ دلار رسید/خبر جدید - خبرپو | خبرپو | Mon, 07 Dec 2026 05:45 |
-| oil | نفت برنت در معاملات روز دوشنبه به ۹۳ دلار رسید/ایران فوری - خبرپو | خبرپو | Mon, 07 Dec 2026 08:10 |
-| oil | بشکه‌های نفت در ویترین بورس؛ خریداران چه چیزی به دست می‌آورند؟ - vista.ir | vista.ir | Mon, 07 Dec 2026 06:52 |
-| oil | نفت برنت صعودی شد/دانشجو - خبرپو | خبرپو | Mon, 07 Dec 2026 07:20 |
-| oil | بازگشت نفت برنت به ۹۲ دلار؛ تنش‌ها بازار انرژی را تحت‌الشعاع قرار داد - خبرپو | خبرپو | Mon, 07 Dec 2026 13:42 |
-| oil | افزایش قیمت نفت برنت به ۹۳ دلار در پی اختلال عرضه جهانی - پترو قلم | پترو قلم | Mon, 07 Dec 2026 13:01 |
-| oil | قیمت نفت برنت امروز 1405/09/16 - سیگنال | سیگنال | Mon, 07 Dec 2026 19:34 |
-| macro_monetary | بانک مرکزی کدام نرخ سود را تغییر می‌دهد؟ رمزگشایی از نقشه جدید همتی - تسنیم - vista.ir | vista.ir | Sat, 05 Dec 2026 07:57 |
-| macro_monetary | تیتر یک / سد بانک مرکزی مقابل رشد نقدینگی - vista.ir | vista.ir | Mon, 07 Dec 2026 16:47 |
-| macro_monetary | بانک مرکزی چگونه راه خلق پول را تنگ کرد؟ - vista.ir | vista.ir | Mon, 07 Dec 2026 19:17 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-07 23:01 UTC | 4 new | 2500 total
+NEWS_DIGEST | 2026-12-08 16:01 UTC | 16 new | 2500 total
