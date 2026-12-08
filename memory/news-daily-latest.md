@@ -1,10 +1,26 @@
-# Daily Economic News Digest — 2026-12-08 19:57 UTC
+# Daily Economic News Digest — 2026-12-08 21:32 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **73** · Total stored: **2500**
+> New items this run: **16** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| macro_monetary | US-Israel-Iran War Latest Live News: Iran Hikes Gasoline Price Again As Consumption Hits Record 145 Million Litres A Day | The Sunday Guardian | Tue, 08 Sep 2026 07:00 |
+| macro_monetary | Average Gasoline Price Hits $4 in U.S., a ‘Headache’ for Drivers and Trump - The New York Times | The New York Times | Tue, 31 Mar 2026 07:00 |
+| oil | Oil prices rise as Hormuz shipping risk outweighs surplus concern - The Standard (HK) | The Standard (HK) | Tue, 08 Dec 2026 14:29 |
+| oil | Brent crude oil price nears $100 as attacks on tankers threaten to worsen supply shock - The Economic Times | The Economic Times | Thu, 03 Dec 2026 08:00 |
+| oil | EIA expects Brent crude prices to drop in 2027 - Breakingthenews.net | Breakingthenews.net | Tue, 08 Dec 2026 20:31 |
+| oil | Oil Price Today (December 8): Brent crude dips below $90, down for 4th day as supply outweighs attacks; an - The Economi | The Economic Times | Tue, 08 Dec 2026 02:14 |
+| oil | EIA expects global crude oil to drop to average $85 - Oklahoma Energy Today | Oklahoma Energy Today | Tue, 08 Dec 2026 20:36 |
+| oil | Could Cheaper Brent Crude Ease Inflation? What It Means for Gold - GoldSilver | GoldSilver | Tue, 08 Dec 2026 18:26 |
+| geopolitics | How China gets around the blockade of the Strait of Hormuz to get Iranian oil - NPR | NPR | Sun, 02 Aug 2026 07:00 |
+| geopolitics | US Blockade Cuts Iran Oil Revenue as Fuel Exports Continue - Limapagi | Limapagi | Fri, 04 Dec 2026 02:38 |
+| geopolitics | U.S. strikes tanker linked to Iranian gas exports - Transport Topics | Transport Topics | Mon, 07 Dec 2026 16:55 |
+| geopolitics | CIA Director Provides Update on Iran - The Presidential Prayer Team | The Presidential Prayer Team | Tue, 08 Dec 2026 09:00 |
+| geopolitics | Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade - Fox Bus | Fox Business | Tue, 08 Dec 2026 17:42 |
+| geopolitics | US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - KSL | KSL | Tue, 08 Dec 2026 19:01 |
+| bourse | Official Denies Government Meddling Tehran Stock Market - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Wed, 28 Oct 2020 07:00 |
+| bourse | Iran Offers Shares of Loss-Making Banks At Stock Market To Raise Money - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Wed, 29 Apr 2020 07:00 |
 | oil | HPCL, BPCL Shares Rise as Crude Oil Prices Fall 9% in a Month, Easing Fuel Cost Pressures for OMCs - Kotak Neo | Kotak Neo | Tue, 08 Dec 2026 10:09 |
 | oil | Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed - Kotak Neo | Kotak Neo | Tue, 08 Dec 2026 09:58 |
 | oil | Crude oil price slips as ample supply outweighs Hormuz risk - Business Standard | Business Standard | Tue, 08 Dec 2026 07:35 |
@@ -29,26 +45,10 @@
 | oil | Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM) - Seeking Alpha | Seeking Alpha | Tue, 08 Dec 2026 18:45 |
 | oil | Oil Price Forecast: WTI and Brent Fall as Oversupply Fears Grow - FXEmpire | FXEmpire | Tue, 08 Dec 2026 07:19 |
 | oil | Oil News: WTI and Brent Rebound From Two-Week Lows as Supply Risks Persist - FXEmpire | FXEmpire | Tue, 08 Dec 2026 14:15 |
-| oil | Oil Prices Stabilize After Three Days of Losses as Global Supply Concerns Outweigh Middle East Shipping Risks - EnergyNo | EnergyNow.com | Tue, 08 Dec 2026 11:28 |
-| oil | Brent and WTI Reach Two-Week Lows as Improving Oil Supply Offsets Middle East Shipping Concerns - Yahoo Finance UK | Yahoo Finance UK | Tue, 08 Dec 2026 10:16 |
-| oil | EIA is lowering its 2027 gasoline price forecast as crude oil prices fall - Quartz | Quartz | Tue, 08 Dec 2026 18:25 |
-| oil | Brent crude falls below $90 amid dimming demand outlook, Fed rate concerns - Crypto Briefing | Crypto Briefing | Tue, 08 Dec 2026 16:35 |
-| oil | Current price of oil as of Dec. 8, 2026 - Fortune | Fortune | Tue, 08 Dec 2026 13:45 |
-| oil | Oil Price Forecast: WTI and Brent Stay Range-Bound Ahead of EIA Data - FXEmpire | FXEmpire | Tue, 08 Dec 2026 14:40 |
-| oil | Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook - WSJ | WSJ | Tue, 08 Dec 2026 14:12 |
-| oil | EIA: Brent to average $85/bbl in 2027 as global oil inventories build - Oil & Gas Journal | Oil & Gas Journal | Tue, 08 Dec 2026 19:29 |
-| oil | December 9, 2026: Brent crude oil price on Dec 9, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood | Robinhood | Tue, 08 Dec 2026 12:50 |
-| oil | Oil prices hold near two-week low as economic worries weigh - Reuters | Reuters | Tue, 08 Dec 2026 15:58 |
-| oil | Oil prices fall to lowest since August as Trump says Iran war is ‘effectively over’ - The Guardian | The Guardian | Tue, 10 Nov 2026 08:00 |
-| oil | Laser Uranium Enrichment Gets Its First Commercial License - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 07 Dec 2026 22:00 |
-| oil | Qatar LNG Squeeze to Extend into 2029 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 08 Dec 2026 00:00 |
-| oil | Libya's Oil Revival Threatened by Spillover From the Ukraine War - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 08 Dec 2026 01:00 |
-| oil | Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 08 Dec 2026 06:00 |
-| oil | Brent Breaks Below $90 as the 2027 Demand Outlook Darkens - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 08 Dec 2026 16:30 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-08 19:57 UTC | 73 new | 2500 total
+NEWS_DIGEST | 2026-12-08 21:32 UTC | 16 new | 2500 total
