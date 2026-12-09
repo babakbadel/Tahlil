@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-09T18:29:43.630732+00:00",
+  "as_of": "2026-12-09T22:59:24.035514+00:00",
   "source": "Federal Reserve Bank of St. Louis FRED public CSV",
   "series": {
     "us_treasury_10y": {
       "status": "available",
       "value": 5.01,
-      "observed_at": "2026-12-07",
+      "observed_at": "2026-12-08",
       "previous_value": 5.01,
       "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "us_treasury_2y": {
       "status": "available",
-      "value": 4.79,
-      "observed_at": "2026-12-07",
+      "value": 4.83,
+      "observed_at": "2026-12-08",
       "previous_value": 4.79,
       "source": "https://fred.stlouisfed.org/series/DGS2"
     },
@@ -46,9 +46,9 @@
     },
     "us_real_yield_10y": {
       "status": "available",
-      "value": 2.89,
-      "observed_at": "2026-12-07",
-      "previous_value": 2.9,
+      "value": 2.88,
+      "observed_at": "2026-12-08",
+      "previous_value": 2.89,
       "source": "https://fred.stlouisfed.org/series/DFII10"
     },
     "us_oil_wti": {
@@ -67,14 +67,14 @@
       "method": "last_observation_change_clipped_to_unit_range"
     },
     "us_real_yield": {
-      "signal": -0.009999999999999787,
-      "observed_at": "2026-12-07",
+      "signal": -0.010000000000000231,
+      "observed_at": "2026-12-08",
       "source": "https://fred.stlouisfed.org/series/DFII10",
       "method": "last_observation_change_clipped_to_unit_range"
     },
     "us_yield_curve_10y_2y": {
-      "signal": 0.10999999999999988,
-      "observed_at": "2026-12-07",
+      "signal": 0.08999999999999986,
+      "observed_at": "2026-12-08",
       "source": "https://fred.stlouisfed.org/series/DGS10; https://fred.stlouisfed.org/series/DGS2",
       "method": "spread_percentage_points_divided_by_two_clipped"
     }
