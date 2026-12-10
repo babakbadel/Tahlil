@@ -1,10 +1,17 @@
-# Daily Economic News Digest — 2026-12-09 22:56 UTC
+# Daily Economic News Digest — 2026-12-10 00:16 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **24** · Total stored: **2500**
+> New items this run: **7** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Petrobras Unveils Its Biggest Investment Plan in More Than a Decade - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 09 Dec 2026 17:00 |
+| oil | U.S. Turns to Oil Traders to Keep Middle East Crude Flowing - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 09 Dec 2026 23:00 |
+| oil | Oil settles $1 lower on hefty US crude stock build - Reuters | Reuters | Wed, 09 Dec 2026 20:29 |
+| geopolitics | Trump is squeezing Iran’s economy and oil sales. It may still have the upper hand in Hormuz - CNN | CNN | Thu, 20 Aug 2026 07:00 |
+| geopolitics | Iran can challenge US blockade, but can it break it? - Iran International | Iran International | Wed, 09 Dec 2026 14:49 |
+| geopolitics | Iran’s Islamic Republic Has Collected Oil Money Since 1979. Treasury Secretary Bessent Says It Ends By The End Of Decemb | Yahoo Finance | Wed, 09 Dec 2026 10:51 |
+| fx | Iranians Hit By 'Perfect Currency Storm' - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Sun, 22 Apr 2018 07:00 |
 | oil | EIA Sees US Crude Oil Output At A Record 13.9M Barrels Per Day In 2026 - Forbes Middle East | Forbes Middle East | Tue, 08 Dec 2026 18:51 |
 | oil | EIA lowers forecasts for 2027 gasoline prices - Transport Topics | Transport Topics | Tue, 08 Dec 2026 19:23 |
 | oil | Growing global supplies and falling crude oil prices increase pressure on edible oil prices - УкрАгроКонсалт | УкрАгроКонсалт | Wed, 09 Dec 2026 14:00 |
@@ -38,17 +45,10 @@
 | oil | Houthis Threaten to Bomb Riyadh Landmark as Middle East Supply Alarms Push Brent Crude Back Above $90 - BigGo Finance | BigGo Finance | Wed, 09 Dec 2026 01:35 |
 | oil | Oil price forecast: Morgan Stanley cuts Q1 estimate, sees prices falling through 2027 - Invezz | Invezz | Wed, 09 Dec 2026 09:56 |
 | oil | Aramco Sells January Oil $5 Below Saudi Fiscal Breakeven - https://houseofsaud.com/ | https://houseofsaud.com/ | Tue, 08 Dec 2026 22:11 |
-| oil | Brent edges higher as Houthi attacks on Saudi Arabia intensify - https://www.engine.online/ | https://www.engine.online/ | Wed, 09 Dec 2026 09:46 |
-| oil | Morgan Stanley cuts Brent crude forecast citing 2027 surplus - Crypto Briefing | Crypto Briefing | Wed, 09 Dec 2026 03:03 |
-| oil | EIA Cuts Oil Price Forecast: Brent Seen Sliding to $77 in Q4 Next Year, U.S. Gasoline Average to Fall to $3.52 - BigGo F | BigGo Finance | Tue, 08 Dec 2026 23:55 |
-| oil | Oil prices rise due to tensions in Hormuz - Inspenet | Inspenet | Tue, 08 Dec 2026 14:46 |
-| oil | Crude Oil Futures Rise Marginally Amid Positive Global Trends - Rediff MoneyWiz | Rediff MoneyWiz | Wed, 09 Dec 2026 06:08 |
-| oil | Tightness in Oil Supply Easing Quietly? Gasoline Crack Spreads Cool Significantly as U.S. Government Lowers 2027 Average | Moomoo | Wed, 09 Dec 2026 01:29 |
-| oil | Brent rises 1% on Dec 8 after drone hits Saudi gas facility - Nation Thailand | Nation Thailand | Wed, 09 Dec 2026 00:34 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-09 22:56 UTC | 24 new | 2500 total
+NEWS_DIGEST | 2026-12-10 00:16 UTC | 7 new | 2500 total
