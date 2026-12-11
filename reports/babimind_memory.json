@@ -4255,7 +4255,80 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "5215605e0556ebafb8e7"
+    },
+    {
+      "timestamp": "2026-12-11T02:50:43.489538+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.4,
+          "target": "TEDPIX >10.5M / فملی 32,000-35,000",
+          "catalysts": [
+            "Copper breakout >$4.80/lb",
+            "Real-money inflow returns ≥3 sessions",
+            "Hormuz de-escalation",
+            "Gasoline subsidy maintained"
+          ],
+          "confirmation": [
+            "فملی >30,000 on volume + real-money inflow",
+            "TEDPIX breadth >600",
+            "Equal-weight leads cap-weighted"
+          ],
+          "invalidation": [
+            "فملی <26,000 on volume",
+            "Copper <$4.00",
+            "Real-money outflow accelerates"
+          ]
+        },
+        "base": {
+          "probability": 0.4,
+          "target": "TEDPIX 9.5-10.2M / فملی 28,000-31,000",
+          "catalysts": [
+            "Steady sales growth 100%+ YoY",
+            "Stable copper $4.00-4.50",
+            "Managed FX regime",
+            "No new sanctions"
+          ],
+          "confirmation": [
+            "فملی 27,000-30,000 moderate volume",
+            "Fundamental growth >100% YoY",
+            "Breadth 450-550"
+          ],
+          "invalidation": [
+            "Sales growth <50% YoY 2 quarters",
+            "Copper -20%",
+            "USD/IRR >2.3M"
+          ]
+        },
+        "bear": {
+          "probability": 0.2,
+          "target": "TEDPIX <9.0M / فملی <25,000",
+          "catalysts": [
+            "Copper breakdown <$3.50",
+            "Volume collapse + breadth <300",
+            "Real-money outflow accelerates",
+            "US-Iran kinetic conflict / Hormuz closure",
+            "Gasoline hike → inflation spiral → rate hike"
+          ],
+          "confirmation": [
+            "فملی <25,000 on expanding volume",
+            "Equal-weight leads down",
+            "Breadth <300"
+          ],
+          "invalidation": [
+            "Price rebounds >28,000 with volume",
+            "Fundamentals re-accelerate",
+            "Geopolitical de-escalation"
+          ]
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "7ea0a0a7ffb297f49a17"
     }
   ],
-  "updated_at": "2026-12-11T00:45:07.539727+00:00"
+  "updated_at": "2026-12-11T02:50:43.497450+00:00"
 }

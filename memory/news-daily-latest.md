@@ -1,10 +1,24 @@
-# Daily Economic News Digest — 2026-12-11 00:44 UTC
+# Daily Economic News Digest — 2026-12-11 02:48 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **29** · Total stored: **2500**
+> New items this run: **14** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| macro_monetary | Egypt Inflation Quickens for First Time Since July on War Impact - Bloomberg.com | Bloomberg.com | Thu, 10 Dec 2026 12:21 |
+| macro_monetary | Rising gas prices frustrate voters. Trump says it's an 'inexpensive price to pay' for the Iran war - PBS | PBS | Mon, 21 Sep 2026 07:00 |
+| oil | Oil Prices Today: Brent Crude Near $90 Despite Persian Gulf Attacks. Why Are Rising US Inventories Keeping Oil In Check? | NDTV Profit | Thu, 10 Dec 2026 00:36 |
+| oil | Russia's Baltic Crude Oil Exports Rise 7.3% as Refining Slumps - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 10 Dec 2026 15:30 |
+| oil | Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? - NDTV Profit | NDTV Profit | Fri, 11 Dec 2026 00:50 |
+| geopolitics | Iran Declares Nationwide Shutdown Over Fuel Shortages, Flu Outbreak - Foreign Policy | Foreign Policy | Thu, 10 Dec 2026 04:27 |
+| geopolitics | Iran faces its toughest budget in decades without oil income - Iran International | Iran International | Thu, 10 Dec 2026 23:16 |
+| geopolitics | New US sanctions on Iran’s oil trade: What are they, whom do they target? - Al Jazeera | Al Jazeera | Wed, 09 Dec 2026 11:01 |
+| geopolitics | Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want - Bloomberg.com | Bloomberg.com | Thu, 10 Dec 2026 05:00 |
+| fx | Shafaq News..The Iranian Rial to a new record low - شفق نيوز | شفق نيوز | Sun, 20 Sep 2020 07:00 |
+| bourse | ‘Stock market gains on lower interest rates, deregulation’ - Tehran Times | Tehran Times | Fri, 20 Dec 2024 08:00 |
+| bourse | Tehran stock market could remain strong despite Iran's economic downturn - Al-Monitor | Al-Monitor | Tue, 31 Mar 2020 07:00 |
+| oil | افزایش قیمت نفت در بازار جهانی؛ برنت به ۹۰ دلار رسید/بازار - خبرپو | خبرپو | Wed, 09 Dec 2026 09:04 |
+| macro_monetary | سناریوی سخت اقتصاد ایران تا ۱۴۰۶ - vista.ir | vista.ir | Tue, 08 Dec 2026 05:37 |
 | macro_monetary | Japan’s Gasoline Prices Surge to Record High on Iran War Impact - Bloomberg | Bloomberg | Tue, 17 Mar 2026 07:00 |
 | macro_monetary | Iran’s Parliament Reveals Fears of New Uprising as Gasoline Price Dispute Intensifies - Iran News Update | Iran News Update | Tue, 17 Nov 2026 08:00 |
 | oil | Brent crude hits $90 range on tanker attack fears, while WTI falls - 재경일보 | 재경일보 | Thu, 10 Dec 2026 22:45 |
@@ -31,24 +45,10 @@
 | bourse | Defying slump, Iran stocks soar on sanctions relief / Gulf Times - Gulf Times | Gulf Times | Mon, 15 Feb 2016 08:00 |
 | bourse | TSE moves to bridge foreign investment gap - Tehran Times | Tehran Times | Mon, 23 Oct 2017 07:00 |
 | bourse | As the rial sinks, Iranians seek shelter in almost anything else - Iran International | Iran International | Fri, 02 Oct 2026 07:00 |
-| macro_monetary | آینده نرخ سود بانکی در سال ۱۴۰۶ به کدام سمت می‌رود؟ سپرده‌گذاری در بانک‌ها همچنان انتخابی سودآور برای حفظ ارزش پول است؟  | vista.ir | Mon, 07 Dec 2026 18:09 |
-| macro_monetary | فدرال‌رزرو در مسیر انقباض بیشتر؟ - vista.ir | vista.ir | Wed, 09 Dec 2026 20:40 |
-| macro_monetary | پایه پولی امسال چقدر رشد کرد؟ - اکوایران / تصویر اقتصاد ایران | اکوایران | تصویر اقتصاد ایران | Wed, 09 Dec 2026 10:44 |
-| macro_monetary | Inflation 2026: Gas prices drove March numbers up to levels not seen in years - LiveNOW from FOX | LiveNOW from FOX | Tue, 14 Apr 2026 07:00 |
-| macro_monetary | Egypt Inflation Quickens for First Time Since July on War Impact - Bloomberg | Bloomberg | Thu, 10 Dec 2026 12:21 |
-| macro_monetary | Inflation cools more than expected in June as gas costs fall and underlying prices ease - PBS | PBS | Tue, 14 Jul 2026 07:00 |
-| oil | Oil Prices Today: Brent Crude Near $90 Despite Persian Gulf Attacks. Why Are Rising US Inventories Keeping Oil In Check? | شبكة تواصل الإخبارية | Thu, 10 Dec 2026 01:23 |
-| oil | EIA Further Reduces 2026 Oil Crunch Forecast - Rigzone | Rigzone | Wed, 09 Dec 2026 10:53 |
-| oil | Oil prices fall as US crude inventories rise, stronger dollar weighs - Business Standard | Business Standard | Thu, 10 Dec 2026 03:52 |
-| oil | Crude Oil Forecast 2027: Why Does Goldman Sachs See Brent at $78? - INDmoney | INDmoney | Wed, 02 Dec 2026 08:00 |
-| oil | U.S. Crude and Refined Product Inventories Surge; Brent Crude Falls Below $90 to Two-Week Low - BigGo Finance | BigGo Finance | Thu, 10 Dec 2026 01:45 |
-| oil | MEXC November Trading Report: Commodity Futures Surge as Prices Fall; Memecoins and Hyperliquid L2 Tokens Rise - Trading | TradingView | Thu, 10 Dec 2026 10:30 |
-| oil | Oil prices today: Crude slips as US stockpiles rise, stronger dollar weighs - The Times of India | The Times of India | Thu, 10 Dec 2026 03:50 |
-| oil | Oil Prices Down - 09-12-26 - Armenpress | Armenpress | Thu, 10 Dec 2026 04:44 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-11 00:44 UTC | 29 new | 2500 total
+NEWS_DIGEST | 2026-12-11 02:48 UTC | 14 new | 2500 total
