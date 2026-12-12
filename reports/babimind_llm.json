@@ -3,237 +3,725 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "executive_summary": [
-      "TEDPIX at 9,930,262 (+1.41%) with strong breadth (524 advancers vs 85 decliners) — cap-weighted and equal-weight both rising",
-      "فملی (FMLI) at 28,840 (+0.91%) — thesis price map (19,400-23,000) is stale vs current 28,840; needs recalibration",
-      "Option market shows massive OI in خودرو (62M), وبملت (56M), شستا (40M) — فملی OI only 492K",
-      "US naval blockade cutting Iran seaborne oil exports to near zero — Brent ~$90 but mixed inventory signals",
-      "Rial at record lows; gasoline price hike risk persists per Pezeshkian admissions",
-      "Real-money flow data unavailable — cannot confirm smart-money participation in today's advance",
-      "Sector rotation: فنی مهندسی, وسایل ارتباطی, چرمی leading; هتل/رستوران, رادیویی, منسوجات lagging",
-      "فملی thesis validation requires: copper >$4.50/lb, real-money inflow ≥3 sessions, volume confirmation above 20,000"
+    "model": "BabiMind",
+    "pipeline_version": "1.7",
+    "generated_at": "2026-12-12T20:11:09.084044+00:00",
+    "stages": [
+      "health",
+      "content",
+      "freshness",
+      "confidence",
+      "fallback",
+      "signal_weight",
+      "graph_intelligence",
+      "symbol_thesis",
+      "money_migration"
     ],
-    "market_regime": "Bull",
-    "evidence": [
-      {
-        "observation": "TEDPIX 9,930,262 (+1.41%), equal-weight 2,990,442 (+1.46%), Fara Bourse 90,280 (+1.73%)",
-        "source": "kamandar_indices (2026-12-11T02:35:43Z)",
-        "confidence": "🟢"
-      },
-      {
-        "observation": "Market breadth: 524 advancers, 85 decliners, 4 unchanged — strong positive breadth",
-        "source": "kamandar_indices raw_text",
-        "confidence": "🟢"
-      },
-      {
-        "observation": "فملی last 28,840 (+0.91%), volume 444B — thesis accumulation zone 19,400-19,800 breached significantly",
-        "source": "kamandar_stocks (2026-12-11T02:37:05Z)",
-        "confidence": "🟢"
-      },
-      {
-        "observation": "Option OI leaders: خودرو 62M, وبملت 56M, شستا 40M, ذوب 35M, خساپا 19M — فملی only 492K",
-        "source": "option_market_watch_summary (2026-12-11T02:47:35Z)",
-        "confidence": "🟢"
-      },
-      {
-        "observation": "BRS options snapshot: 331 contracts with Greeks, فملی 46 contracts, max OI ضملی7072 (187K)",
-        "source": "options_babimind_ranked (2026-12-11T02:48:29Z)",
-        "confidence": "🟡"
-      },
-      {
-        "observation": "US blockade cutting Iran oil exports to near zero — CENTCOM: $35B+ revenue loss",
-        "source": "news-daily-latest (ANI News, 10 Dec 2026)",
-        "confidence": "🟡"
-      },
-      {
-        "observation": "Brent crude mixed: $89.60-$90 range, tanker attacks vs rising US inventories",
-        "source": "news-daily-latest (Reuters, HDFC Sky, NDTV 10 Dec 2026)",
-        "confidence": "🟡"
-      },
-      {
-        "observation": "Rial at record lows; gasoline price hike risk — Pezeshkian admits economic pressure",
-        "source": "news-daily-latest (Iran International, Bloomberg 10 Dec 2026)",
-        "confidence": "🟡"
-      },
-      {
-        "observation": "Real/legal flow (Client Type) unavailable — TSETMC Client Type API ok but data not extracted",
-        "source": "babimind_source_health (TSETMC Client Type ok)",
-        "confidence": "🔴"
-      },
-      {
-        "observation": "فملی thesis price map (Sep 2026) shows 19,400-23,000 vs current 28,840 — stale, needs recalibration",
-        "source": "babimind_pipeline symbol_theses",
-        "confidence": "🔴"
-      }
-    ],
-    "macro": {
-      "usd_irr": "Record lows (unofficial ~2.3M+), official NIMA ~2.0-2.2M — gap widening",
-      "gold_coin": "Unavailable — no synchronized quote",
-      "rates": "Bank deposit rates ~20-23%, bond yields unavailable",
-      "inflation": "Official ~40%+, gasoline hike risk per Pezeshkian",
-      "liquidity": "M2 growth ~30%+ YoY — CBI data partial",
-      "oil": "Brent $89.60-$90, US blockade cutting exports to near zero, tanker attacks vs inventory builds",
-      "policy": "US naval blockade enforced; new sanctions on oil transport; gasoline subsidy debate ongoing"
+    "missing_data_policy": "SKIP_CURRENT_RUN_AND_RETRY_NEXT_RUN",
+    "execution": {
+      "max_workers": 24,
+      "default_timeout_seconds": 3,
+      "total_deadline_seconds": 30,
+      "elapsed_seconds": 10.67
     },
-    "industry_rotation": {
-      "1d": [
-        "فنی مهندسی (+2.99%)",
-        "وسایل ارتباطی (+2.98%)",
-        "محصولات چرمی (+2.97%)",
-        "ذغال سنگ (+2.95%)",
-        "تأمین آب/برق/گاز (+2.94%)"
-      ],
-      "5d": "Data unavailable — Kamandar crawl lacks 5-day series",
-      "20d": "Data unavailable — Kamandar crawl lacks 20-day series",
-      "relative_strength": "فنی مهندسی, وسایل ارتباطی, چرمی leading; هتل/رستوران (-2.92%), رادیویی (-0.87%), منسوجات (-0.82%) lagging"
+    "summary": {
+      "total_sources": 65,
+      "active_sources": 38,
+      "unavailable_sources": 10,
+      "symbol_theses": 1
     },
-    "symbols": {
-      "best_opportunities": [
+    "graph_intelligence": {
+      "model": "BabiMind",
+      "component": "Graph Intelligence",
+      "generated_at": "2026-12-12T20:10:57.899178+00:00",
+      "graph_available": true,
+      "graph_snapshot_id": "20261212T201057Z",
+      "graph_score": 1.0,
+      "graph_confidence": 0.75,
+      "graph_regime": "bullish",
+      "graph_top_drivers": [
         {
+          "source": "github_workflows_tse_market_options_market_options_steps",
+          "target": "github_workflows_tse_market_options_steps_name",
+          "contribution": 0.75
+        },
+        {
+          "source": "github_workflows_tse_market_options_steps_with",
+          "target": "github_workflows_tse_market_options_with_python_version",
+          "contribution": 0.75
+        },
+        {
+          "source": "config_babimind_intermarket_marks_sources",
+          "target": "config_babimind_intermarket_marks_sources_work",
+          "contribution": 0.75
+        },
+        {
+          "source": "realtime_api_websocket_market",
+          "target": "websocket",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_data_finpy_tse_adapter_get_market_watch",
+          "target": "app_data_finpy_tse_adapter_records",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_data_finpy_tse_adapter_get_usd_rial",
+          "target": "app_data_finpy_tse_adapter_records",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_intermarket_model_evaluate",
+          "target": "app_intermarket_model_weighted_signal_score",
+          "contribution": 0.75
+        },
+        {
+          "source": "app_intermarket_model_marks_second_level_gate",
+          "target": "app_intermarket_model_clamp",
+          "contribution": 0.75
+        }
+      ],
+      "graph_risk_drivers": [
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_parse_overview",
+          "contribution": 0.0017
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_extract_metrics",
+          "contribution": 0.0025
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_fetch",
+          "contribution": 0.0025
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_normalize_url",
+          "contribution": 0.0036
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_normalize_url",
+          "contribution": 0.0036
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_parse_page",
+          "contribution": 0.0051
+        },
+        {
+          "source": "scripts_collect_kamandar_market_sections",
+          "target": "scripts_collect_kamandar_market_sections_clean",
+          "contribution": 0.0051
+        },
+        {
+          "source": "scripts_collect_kamandar_market_report",
+          "target": "scripts_collect_kamandar_market_report_fetch",
+          "contribution": 0.0073
+        }
+      ],
+      "edges_used": 409,
+      "correlation_penalty": 0.4275,
+      "missing_data_policy": "MISSING_IS_NOT_ZERO"
+    },
+    "symbol_theses": {
+      "version": 1,
+      "updated_at": "2026-09-04",
+      "symbols": {
+        "فملی": {
           "symbol": "فملی",
-          "price": 28840,
-          "thesis": "Operating leverage + copper beta + flow regime — but price 45% above thesis map; needs volume/flow confirmation",
-          "evidence": "Sales 1405 YTD 2.475QT Rials, Q1 EPS 691, profit growth 262% YoY, copper sensitivity",
-          "risk": "Thesis invalidation at 18,800 (now 35% below current); no real-money flow confirmation"
+          "thesis": "operating-leverage-plus-flow-regime",
+          "core_hypothesis": "The non-obvious edge is not simply higher copper prices; it is the combination of strong sales growth, volume-led expansion, copper-price sensitivity, and leadership in a broad market risk-on regime. A pullback after a leader day can be accumulation rather than weakness, but only if price/volume and real-money flow confirm it.",
+          "observed_facts": {
+            "sales_1405_05_million_rial": 663951296,
+            "sales_ytd_1405_05_million_rial": 2475226320,
+            "q1_eps_rial": 691,
+            "q1_profit_growth_yoy_pct": 262,
+            "q1_operating_revenue_growth_yoy_pct": 183,
+            "q1_gross_profit_growth_yoy_pct": 247,
+            "price_1405_06_04_rial": 19950
+          },
+          "hidden_signal": {
+            "name": "volume_quality_not_price_headline",
+            "logic": "Prioritize sales-volume effect over headline copper-price narratives. If revenue accelerates while volume contribution dominates, the thesis is stronger and less dependent on a single commodity-price spike.",
+            "confirmation": [
+              "monthly sales keeps setting higher highs",
+              "production/sales volume remains firm",
+              "realized copper price stays supportive",
+              "market share/leadership persists",
+              "price advances with improving turnover rather than only gap-up behavior"
+            ],
+            "invalidation": [
+              "sales growth rolls over for two consecutive releases",
+              "volume falls while revenue is supported only by price",
+              "copper price breaks down materially and remains weak",
+              "stock leadership disappears while market breadth remains healthy"
+            ]
+          },
+          "event_chain": [
+            "global copper supply disruption or tightness",
+            "higher copper benchmark",
+            "higher realized sales price / margins",
+            "higher FMLI earnings expectations",
+            "fund-flow rotation toward large liquid commodity leaders",
+            "technical breakout or continuation",
+            "option convexity increases demand for calls"
+          ],
+          "scenario_weights": {
+            "bull": 0.45,
+            "base": 0.4,
+            "bear": 0.15
+          },
+          "price_map_rial": {
+            "accumulation_zone": [
+              19400,
+              19800
+            ],
+            "confirmation": 20000,
+            "first_target": 20500,
+            "second_target": 21500,
+            "third_target": 23000,
+            "risk_line": 18800
+          },
+          "strategy": {
+            "stock": "Scale in only on confirmed support/accumulation; avoid chasing an extended green candle. Increase exposure after a high-volume close above confirmation.",
+            "option": "Use options only when spot confirms direction; prioritize delta, IV, theta, open-interest concentration and spread liquidity. Avoid buying high-IV calls solely because copper is bullish.",
+            "risk": "If 18800 fails on expanding volume, downgrade the thesis and reduce directional exposure. If price rises while real-money flow deteriorates sharply, treat the move as distribution risk."
+          },
+          "babimind_modules": [
+            "codal",
+            "market_data",
+            "commodity_copper",
+            "iran_fx",
+            "money_flow",
+            "price_action",
+            "technical",
+            "options_surface",
+            "game_theory",
+            "decision_model",
+            "dynamic_systems",
+            "graph_intelligence"
+          ]
         }
-      ],
-      "risks": [
-        {
-          "symbol": "خودرو",
-          "price": 937,
-          "concern": "Massive option OI (62M) — potential gamma squeeze risk; auto sector volume 25.5T"
-        },
-        {
-          "symbol": "وبملت",
-          "price": 1823,
-          "concern": "High option OI (56M) + bank sector volume 35.5T — distribution risk if flow reverses"
-        }
-      ],
-      "evidence": "Kamandar stocks/indices + option_market_watch + babimind_symbol_theses"
-    },
-    "funds_legal_smart_money": {
-      "legal_person_activity": "Unavailable — TSETMC Client Type API ok but 5/10/20-session series not extracted",
-      "fund_activity": "Unavailable — TSETMC Funds API ok but portfolio changes/NAV/discount not parsed",
-      "smart_money_inference": "Low confidence — cannot distinguish smart money from retail without flow persistence + price action + relative strength + industry rotation combo",
-      "reliability": "🔴 Low — missing critical flow evidence"
-    },
-    "options": {
-      "best_setups": [
-        {
-          "underlying": "فملی",
-          "contract": "ضملی7072 (CALL K20000)",
-          "oi": 187430,
-          "iv": 0.85,
-          "delta": 0.66,
-          "risk_reward": "High IV (85%) — only if spot confirms direction per thesis"
-        },
-        {
-          "underlying": "خساپا",
-          "contract": "ضسپا1053 (CALL K800)",
-          "oi": 2.48,
-          "iv": 0.67,
-          "delta": 0.69,
-          "risk_reward": "High OI (2.48M) + reasonable IV — but underlying 803 (+0.5%)"
-        },
-        {
-          "underlying": "شستا",
-          "contract": "ضستا6054 (CALL K3250)",
-          "oi": 7.07,
-          "iv": "N/A",
-          "delta": "N/A",
-          "risk_reward": "Highest OI (7.07M) + volume 10.8M — but 4 DTE, high gamma risk"
-        }
-      ],
-      "warning": "No synchronized IV/Greeks for full universe — BRS snapshot partial (331/1819 contracts)"
-    },
-    "scenarios": {
-      "bull": {
-        "probability": 0.4,
-        "target": "TEDPIX >10.5M / فملی 32,000-35,000",
-        "catalysts": [
-          "Copper breakout >$4.80/lb",
-          "Real-money inflow returns ≥3 sessions",
-          "Hormuz de-escalation",
-          "Gasoline subsidy maintained"
-        ],
-        "confirmation": [
-          "فملی >30,000 on volume + real-money inflow",
-          "TEDPIX breadth >600",
-          "Equal-weight leads cap-weighted"
-        ],
-        "invalidation": [
-          "فملی <26,000 on volume",
-          "Copper <$4.00",
-          "Real-money outflow accelerates"
-        ]
       },
-      "base": {
-        "probability": 0.4,
-        "target": "TEDPIX 9.5-10.2M / فملی 28,000-31,000",
-        "catalysts": [
-          "Steady sales growth 100%+ YoY",
-          "Stable copper $4.00-4.50",
-          "Managed FX regime",
-          "No new sanctions"
-        ],
-        "confirmation": [
-          "فملی 27,000-30,000 moderate volume",
-          "Fundamental growth >100% YoY",
-          "Breadth 450-550"
-        ],
-        "invalidation": [
-          "Sales growth <50% YoY 2 quarters",
-          "Copper -20%",
-          "USD/IRR >2.3M"
-        ]
+      "available": true
+    },
+    "money_migration": {
+      "available": true,
+      "path": "config/babimind_money_migration.yml",
+      "model": "seven_market_capital_migration",
+      "total_capital": 100,
+      "markets": [
+        "usd",
+        "gold",
+        "housing",
+        "auto",
+        "fixed_income",
+        "stocks",
+        "crypto"
+      ],
+      "source_text_sha256": "37220c03ca49031f19552017c17c67f5f503909390793a7746fa62bb69838655"
+    },
+    "kamandar_indices": {
+      "source": "kamandar",
+      "section": "indices",
+      "url": "https://kamandar.ir/app/market/indices",
+      "collected_at": "2026-12-12T19:58:55.926247+00:00",
+      "status": "ok",
+      "crawl": {
+        "recursive": true,
+        "same_domain_only": true,
+        "max_depth": 2,
+        "max_pages": 60,
+        "timeout_seconds": 20,
+        "errors": [],
+        "pages_fetched": 60,
+        "errors_count": 0,
+        "max_depth_reached": 1,
+        "urls_discovered": 60
       },
-      "bear": {
-        "probability": 0.2,
-        "target": "TEDPIX <9.0M / فملی <25,000",
-        "catalysts": [
-          "Copper breakdown <$3.50",
-          "Volume collapse + breadth <300",
-          "Real-money outflow accelerates",
-          "US-Iran kinetic conflict / Hormuz closure",
-          "Gasoline hike → inflation spiral → rate hike"
-        ],
-        "confirmation": [
-          "فملی <25,000 on expanding volume",
-          "Equal-weight leads down",
-          "Breadth <300"
-        ],
-        "invalidation": [
-          "Price rebounds >28,000 with volume",
-          "Fundamentals re-accelerate",
-          "Geopolitical de-escalation"
-        ]
-      }
+      "http_status": 200,
+      "content_type": "text/html",
+      "text_length": 11692,
+      "links_count": 115,
+      "links": [
+        {
+          "text": "ثبت‌نام رایگان",
+          "href": "/app/register",
+          "url": "https://kamandar.ir/app/register"
+        },
+        {
+          "text": "نمای کلی",
+          "href": "/app/market",
+          "url": "https://kamandar.ir/app/market"
+        },
+        {
+          "text": "نبض بازار",
+          "href": "/app/market/indices",
+          "url": "https://kamandar.ir/app/market/indices"
+        },
+        {
+          "text": "سهام",
+          "href": "/app/market/stocks"
+        },
+        {
+          "text": "صندوق",
+          "href": "/app/market/funds"
+        },
+        {
+          "text": "اتاق تاکتیک",
+          "href": "/app/market/tactics"
+        },
+        {
+          "text": "آپشن",
+          "href": "/app/market/options"
+        },
+        {
+          "text": "سبدها",
+          "href": "/app/market/baskets"
+        },
+        {
+          "text": "شاخص کل بورس",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84"
+        },
+        {
+          "text": "شاخص کل فرابورس ۹۱٬۶۸۹ ⁦+۱٫۵۶٪⁩ ⁦+۱٬۴۰۹⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B1%D8%B3"
+        },
+        {
+          "text": "شاخص کل (هم وزن) ۳٬۰۳۷٬۱۳۱ ⁦+۱٫۵۶٪⁩ ⁦+۴۶٬۶۹۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84%20(%D9%87%D9%85%20%D9%88%D8%B2%D9%86)"
+        },
+        {
+          "text": "شاخص قيمت(وزني-ارزشي) ۱٬۶۳۶٬۹۲۷ ⁦−۰٫۰۹٪⁩ ⁦−۱٬۵۰۹⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8A%D9%85%D8%AA(%D9%88%D8%B2%D9%86%D9%8A-%D8%A7%D8%B1%D8%B2%D8%B4%D9%8A)"
+        },
+        {
+          "text": "شاخص قيمت (هم وزن) ۱٬۴۱۶٬۶۸۷ ⁦+۱٫۵۶٪⁩ ⁦+۲۱٬۷۷۹⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8A%D9%85%D8%AA%20(%D9%87%D9%85%20%D9%88%D8%B2%D9%86)"
+        },
+        {
+          "text": "شاخص 30 شركت بزرگ ۶۵۱٬۶۰۰ ⁦−۱٫۲۵٪⁩ ⁦−۸٬۲۴۷⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%2030%20%D8%B4%D8%B1%D9%83%D8%AA%20%D8%A8%D8%B2%D8%B1%DA%AF"
+        },
+        {
+          "text": "شاخص50شركت فعالتر ۳۸۹٬۸۷۳ ⁦−۰٫۶۱٪⁩ ⁦−۲٬۳۸۶⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B550%D8%B4%D8%B1%D9%83%D8%AA%20%D9%81%D8%B9%D8%A7%D9%84%D8%AA%D8%B1"
+        },
+        {
+          "text": "شاخص آزاد شناور ۱۲٬۰۶۸٬۹۲۵ ⁦−۰٫۳۸٪⁩ ⁦−۴۵٬۸۱۸⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A2%D8%B2%D8%A7%D8%AF%20%D8%B4%D9%86%D8%A7%D9%88%D8%B1"
+        },
+        {
+          "text": "شاخص بازار اول ۷٬۹۰۶٬۶۱۹ ⁦−۰٫۵۹٪⁩ ⁦−۴۷٬۲۹۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%20%D8%A7%D9%88%D9%84"
+        },
+        {
+          "text": "شاخص بازار دوم ۱۸٬۴۱۳٬۷۸۱ ⁦+۱٫۰۲٪⁩ ⁦+۱۸۵٬۷۲۶⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%20%D8%AF%D9%88%D9%85"
+        },
+        {
+          "text": "شاخص صنعت ۹٬۷۶۰٬۲۳۶ ⁦−۰٫۲۳٪⁩ ⁦−۲۲٬۵۸۹⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%B5%D9%86%D8%B9%D8%AA"
+        },
+        {
+          "text": "شاخص اركان و نهادهاي مالي ۱٬۱۱۵ ⁦+۲٫۸۰٪⁩ ⁦+۳۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%A7%D8%B1%D9%83%D8%A7%D9%86%20%D9%88%20%D9%86%D9%87%D8%A7%D8%AF%D9%87%D8%A7%D9%8A%20%D9%85%D8%A7%D9%84%D9%8A"
+        },
+        {
+          "text": "شاخص جمع آوري،تصفيه و توزيع آب ۱۳۸ ⁦+۳٫۰۰٪⁩ ⁦+۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%AC%D9%85%D8%B9%20%D8%A2%D9%88%D8%B1%D9%8A%D8%8C%D8%AA%D8%B5%D9%81%D9%85%D9%87%20%D9%88%20%D8%AA%D9%88%D8%B2%D9%8A%D8%B9%20%D8%A2%D8%A8"
+        },
+        {
+          "text": "شاخص چوب ۲٬۰۱۵ ⁦+۱٫۶۵٪⁩ ⁦+۳۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%86%D9%88%D8%A8"
+        },
+        {
+          "text": "شاخص دستگاه هاي برقي ۳۹۷ ⁦−۰٫۷۴٪⁩ ⁦−۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%20%D9%87%D8%A7%D9%8A%20%D8%A8%D8%B1%D9%82%D9%8A"
+        },
+        {
+          "text": "شاخص فني مهندسي ۱٬۷۸۴ ⁦+۱٫۳۶٪⁩ ⁦+۲۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%81%D9%86%D9%8A%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A"
+        },
+        {
+          "text": "شاخص قيمت 50 شركت ۳۵٬۵۰۵٬۰۵۵ ⁦+۰٫۷۰٪⁩ ⁦+۲۴۸٬۲۷۸⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8A%D9%85%D8%AA%2050%20%D8%B4%D8%B1%D9%83%D8%AA"
+        },
+        {
+          "text": "شاخص قيمت فرابورس ۱۷٬۷۴۶ ⁦+۱٫۵۶٪⁩ ⁦+۲۷۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8I%D9%85%D8%AA%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B1%D8%B3"
+        },
+        {
+          "text": "شاخص قيمت هم وزن فرابورس ۱۴۸٬۲۴۵ ⁦+۱٫۷۰٪⁩ ⁦+۲٬۴۷۱⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%82%D9%8I%D9%85%D8%AA%20%D9%87%D9%85%20%D9%88%D8%B2%D9%86%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B3"
+        },
+        {
+          "text": "شاخص كل هم وزن فرابورس ۵۷۵٬۲۴۵ ⁦+۱٫۷۰٪⁩ ⁦+۹٬۵۸۸⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%83%D9%84%20%D9%87%D9%85%20%D9%88%D8%B2%D9%86%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%B3"
+        },
+        {
+          "text": "شاخص لاستيك ۱٬۰۲۹ ⁦+۱٫۹۲٪⁩ ⁦+۱۹⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83"
+        },
+        {
+          "text": "شاخص ماشين آلات فرابورس ۵۰۸ ⁦+۲٫۷۵٪⁩ ⁦+۱۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%85%D8%A7%B4%D9%8A%D9%86%20%D8%A2%D9%84%D8%A7%D8%AA%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%Bری"
+        },
+        {
+          "text": "شاخص محصولات فلزي ۱۶۲ ⁦+۲٫۸۲٪⁩ ⁦+۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%D9%81%D9%84%D8%B2%D9%8A"
+        },
+        {
+          "text": "مشاهده همه",
+          "href": "/app/market/industries"
+        },
+        {
+          "text": "فلزات اساسي حجم معاملات ۱۰٫۵۵۵ B",
+          "href": "/app/market/industry/27"
+        },
+        {
+          "text": "بانكها و موسسات اعتباري حجم معاملات ۳۵٫۱۱۱ B",
+          "href": "/app/market/industry/57"
+        },
+        {
+          "text": "محصولات شيميايي حجم معاملات ۲٫۶۱۶ B",
+          "href": "/app/market/industry/44"
+        },
+        {
+          "text": "خودرو و ساخت قطعات حجم معاملات ۲۹٫۴۹۸ B",
+          "href": "/app/market/industry/34"
+        },
+        {
+          "text": "استخراج کانه هاي فلزي حجم معاملات ۳٫۳۲۴ B",
+          "href": "/app/market/industry/13"
+        },
+        {
+          "text": "فراورده هاي نفتي، كك و سوخت هسته اي حجم معاملات ۱٫۴۹۲ B",
+          "href": "/app/market/industry/23"
+        },
+        {
+          "text": "مواد و محصولات دارويي حجم معاملات ۱٫۰۹۶ B",
+          "href": "/app/market/industry/43"
+        },
+        {
+          "text": "سرمايه گذاريها حجم معاملات ۲٫۴۳۹ B",
+          "href": "/app/market/industry/56"
+        },
+        {
+          "text": "استخراج نفت جزكشف11 ۱۵٬۵۸۶ ⁦+۳٫۰۴٪⁩ ⁦+۴۵۹⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC%20%D9%86%D9%81%D8%AA%20%D8%AC%D8%B2%D9%83%D8%B4%D9%8111"
+        },
+        {
+          "text": "ساير معادن ۸۷۸٬۸۳۸ ⁦+۳٫۰۰٪⁩ ⁦+۲۵٬۵۵۶⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/14-%D8%B3%D8%A7%D9%8A%D8%B1%20%D9%85%D8%B9%D8%A7%D8%AF%D9%86"
+        },
+        {
+          "text": "محصولات چرمي ۷۴٬۳۹۹ ⁦+۲٫۹۸٪⁩ ⁦+۲٬۱۵۵⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/19-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%DA%86%D8%B1%D9%85%D9%8A"
+        },
+        {
+          "text": "تامين آب، برق، گاز ۱۳٬۲۷۲ ⁦+۲٫۹۸٪⁩ ⁦+۳۸۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/40-%D8%AA%D8%A7%D9%85%D9%8A%D9%86%20%D8%A2%D8%A8%D8%8C%20%D8%A8%D8%B1%D9%82%D8%8C%20%DA%AF%D8%A7%D8%B2"
+        },
+        {
+          "text": "فني مهندسي ۳۸٬۸۰۹ ⁦+۲٫۹۶٪⁩ ⁦+۱٬۱۱۵⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/74-%D9%81%D9%86%D9%8A%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A"
+        },
+        {
+          "text": "لاستيك ۲٬۱۲۳٬۸۸۶ ⁦+۲٫۹۴٪⁩ ⁦+۶۰٬۶۵۷⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/25-%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83"
+        },
+        {
+          "text": "ذغال سنگ ۳۳۶٬۷۷۳ ⁦+۲٫۹۴٪⁩ ⁦+۹٬۶۰۹⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/10-%D8%B0%D8%BA%D8%A7%D9%84%20%D8%B3%D9%86%DA%AF"
+        },
+        {
+          "text": "وسايل ارتباطي ۸۹٬۳۴۷ ⁦+۲٫۹۳٪⁩ ⁦+۲٬۵۴۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/32-%D9%88%D8%B3%D8%A7%D9%8A%D9%84%20%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7%D9%8A"
+        },
+        {
+          "text": "خرده فروشي به جز وسايل نقليه ۲۸٬۲۴۳ ⁦+۲٫۹۱٪⁩ ⁦+۷۹۸⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/47%D8%AE%D8%B1%D8%AF%D9%87%20%D9%81%D8%B1%D9%88%D8%B4%D9%8I%20%D8%A8%D9%87%20%D8%AC%D8%B2%20%D9%88%D8%B3%D8%A7%D9%8A%D9%84%20%D9%86%D9%82%D9%84%D9%8I%D9%87"
+        },
+        {
+          "text": "اطلاعات و ارتباطات ۱٬۱۸۵ ⁦+۲٫۸۱٪⁩ ⁦+۳۲⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/73-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA%20%D9%88%20%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7%D8%A7%D8%AA"
+        },
+        {
+          "text": "قند و شكر ۸۳۶٬۲۴۷ ⁦+۲٫۶۲٪⁩ ⁦+۲۱٬۳۵۵⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/38-%D9%82%D9%86%D8%AF%20%D9%88%20%D8%B4%D9%83%D8%B1"
+        },
+        {
+          "text": "غذايي بجز قند ۴۶۶٬۰۴۸ ⁦+۲٫۵۸٪⁩ ⁦+۱۱٬۷۱۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/42-%D8%BA%D8%B0%D8%A7%D9%8A%D9%8A%20%D8%A8%D8%AC%D8%B2%20%D9%82%D9%86%D8%AF"
+        },
+        {
+          "text": "خودرو ۷۵۰٬۳۰۲ ⁦+۲٫۳۳٪⁩ ⁦+۱۷٬۰۹۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/34-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+        },
+        {
+          "text": "راديويي ۲۴٬۲۹۵ ⁦+۲٫۲۷٪⁩ ⁦+۵۴۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/64-%D8%B1%D8%A7%D8%AF%D9%8A%D9%88%D9%8A%D9%8I"
+        },
+        {
+          "text": "مواد دارويي ۱٬۰۴۳٬۶۲۹ ⁦+۲٫۲۷٪⁩ ⁦+۲۳٬۱۸۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/43-%D9%85%D9%88%D8%A7%D8%AF%20%D8%AF%D8%A7%D8%B1%D9%88%D9%8A%D9%8A"
+        },
+        {
+          "text": "دستگاههاي برقي ۲۵٬۵۹۵٬۵۱۳ ⁦+۲٫۱۴٪⁩ ⁦+۵۳۶٬۳۱۷⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/31-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%D9%87%D8%A7%D9%8A%20%D8%A8%D8%B1%D9%82%D9%8A"
+        },
+        {
+          "text": "سيمان ۱۵۳٬۸۲۱ ⁦+۲٫۰۹٪⁩ ⁦+۳٬۱۴۹⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/53-%D8%B3%D9%8A%D9%85%D8%A7%D9%86"
+        },
+        {
+          "text": "كاشي و سراميك ۳۱۴٬۵۳۱ ⁦+۲٫۰۸٪⁩ ⁦+۶٬۴۲۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/49-%D9%83%D8%A7%D8%B4%D9%8A%20%D9%88%20%D8%B3%D8%B1%D8%A7%D9%85%D9%8A%D9%83"
+        },
+        {
+          "text": "حمل و نقل ۲۲۸٬۷۹۲ ⁦+۱٫۹۸٪⁩ ⁦+۴٬۴۳۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/60-%D8%AD%D9%85%D9%84%20%D9%88%20%D9%86%D9%82%D9%84"
+        },
+        {
+          "text": "زراعت ۱٬۹۵۸٬۰۴۷ ⁦+۱٫۹۶٪⁩ ⁦+۳۷٬۵۶۸⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/01-%D8%B2%D8%B1%D8%A7%D8%B9%D8%AA"
+        },
+        {
+          "text": "محصولات كامپيوتري الكترونيكي ۱٬۸۸۰ ⁦+۱٫۸۳٪⁩ ⁦+۳۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/26%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%D9%83%D8%A7%D9%85%D9%BE%D9%8A%D9%88%D8%AA%D8%B1%D9%8A%20%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8I%D9%83%D9%8I"
+        },
+        {
+          "text": "بانكها ۴۱٬۷۵۱ ⁦+۱٫۷۸٪⁩ ⁦+۷۳۲⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/57-%D8%A8%D8%A7%D9%86%D9%83%D9%87%D8%A7"
+        },
+        {
+          "text": "بازار اول فرابورس ۳۹٬۸۱۸ ⁦+۱٫۶۸٪⁩ ⁦+۶۵۷⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%20%D8%A7%D9%88%D9%84%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%Bری"
+        },
+        {
+          "text": "انبوه سازي ۲۹٬۵۰۴ ⁦+۱٫۵۹٪⁩ ⁦+۴۶۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/70-%D8%A7%D9%86%D8%A8%D9%88%D9%87%20%D8%B3%D8%A7%D8%B2%D9%8A"
+        },
+        {
+          "text": "محصولات چوبي ۱٬۲۰۱٬۳۷۸ ⁦+۱٫۵۸٪⁩ ⁦+۱۸٬۷۰۱⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/20-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%DA%86%D9%88%D8%A8%D9%8A"
+        },
+        {
+          "text": "بازار دوم فرابورس ۳۳٬۵۶۳ ⁦+۱٫۵۵٪⁩ ⁦+۵۱۱⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%20%D8%AF%D9%88%D9%85%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%Bری"
+        },
+        {
+          "text": "اداره بازارهاي مالي ۵٬۳۱۱ ⁦+۱٫۲۸٪⁩ ⁦+۶۷⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/67-%D8%A7%D8%AF%D8%A7%D8%B1%D9%87%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%D9%8A%20%D9%85%D8%A7%D9%84%D9%8A"
+        },
+        {
+          "text": "ماشين آلات ۱٬۲۶۱٬۴۵۲ ⁦+۱٫۲۷٪⁩ ⁦+۱۵٬۸۴۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/29-%D9%85%D8%A7%D8%B4%D9%8A%D9%86%20%D8%A2%D9%84%D8%A7%D8%AA"
+        },
+        {
+          "text": "هتل و رستوران ۲٬۶۵۲ ⁦+۱٫۱۸٪⁩ ⁦+۳۱⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/55-%D9%87%D8%AA%D9%84%20%D9%88%20%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86"
+        },
+        {
+          "text": "چند رشته اي ص ۱٬۳۸۰٬۰۲۴ ⁦+۱٫۰۵٪⁩ ⁦+۱۴٬۲۹۲⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/39-%DA%86%D9%86%D8%AF%20%D8%B1%D8%B4%D8%AA%D9%87%20%D8%A7%D9%8A%20%D8%B5"
+        },
+        {
+          "text": "مالي ۷٬۰۱۶٬۳۹۳ ⁦+۰٫۹۷٪⁩ ⁦+۶۷٬۶۶۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/65-%D9%85%D8%A7%D9%84%D9%8A"
+        },
+        {
+          "text": "محصولات كاغذ ۱۸۱٬۰۵۲ ⁦+۰٫۸۲٪⁩ ⁦+۱٬۴۶۶⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/21-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA%20%D9%83%D8%A7%D8%BA%D8%B0"
+        },
+        {
+          "text": "رايانه ۲۳۰٬۳۹۱ ⁦+۰٫۷۷٪⁩ ⁦+۱٬۷۵۱⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/72-%D8%B1%D8%A7%D9%8A%D8%A7%D9%86%D9%87"
+        },
+        {
+          "text": "محصولات فلزي ۱٬۳۹۱٬۵۸۵ ⁦+۰٫۷۰٪⁩ ⁦+۹٬۶۴۶⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/28-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8âte%20%D9%81%D9%84%D8%B2%D9%8A"
+        },
+        {
+          "text": "كانه فلزي ۱٬۶۸۸٬۳۰۶ ⁦+۰٫۴۰٪⁩ ⁦+۶٬۷۴۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/13-%D9%83%D8%A7%D9%89%D9%87%20%D9%81%D9%84%D8%B2%D9%8A"
+        },
+        {
+          "text": "بيمه و بازنشسته66 ۴۱۲٬۳۰۴ ⁦+۰٫۳۶٪⁩ ⁦+۱٬۴۶۲⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D8%A8%D9%8A%D9%85%D9%87%20%D9%88%20%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%D9%8766"
+        },
+        {
+          "text": "سايرمالي ۳۶٬۷۲۹ ⁦+۰٫۱۵٪⁩ ⁦+۵۴⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/58-%D8%B3%D8%A7%D9%8A%D8%B1%D9%85%D8%A7%D9%84%D9%8A"
+        },
+        {
+          "text": "ابزار physicians ۱۰٬۲۴۴ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/33-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%20%D9%BE%D8%B2%D8%B4%D9%83%D9%8A"
+        },
+        {
+          "text": "پيمانكاري ۹۲۰ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/45-%D9%BE%D9%8A%D9%85%D8%A7%D9%86%D9%83%D8%A7%D8%B1%D9%8A"
+        },
+        {
+          "text": "حمل و نقل ۱٬۱۲۵ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/35-%D8%AD%D9%85%D9%84%20%D9%88%20%D9%86%D9%82%D9%84"
+        },
+        {
+          "text": "مبلمان ۲۷۳ ⁦۰٫۰۰٪⁩ ⁦۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/36-%D9%85%D8%A8%D9%84%D9%85%D8%A7%D9%86"
+        },
+        {
+          "text": "كاني غيرفلزي ۳۰۴٬۱۲۲ ⁦−۰٫۱۸٪⁩ ⁦−۵۳۷⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/54-%D9%83%D8%A7%D9%89%D9%8A%20%D8%BA%D9%8A%D8%B1%D9%81%D9%84%D8%B2%D9%8A"
+        },
+        {
+          "text": "سرمايه گذاريها ۷۱٬۶۹۵ ⁦−۰٫۴۴٪⁩ ⁦−۳۱۵⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/56-%D8%B3%D8%B1%D9%85%D8%A7%D9%8A%D9%87%20%DA%AF%D8%B0%D8%A7%D8%B1%D9%8A%D9%87%D8%A7"
+        },
+        {
+          "text": "شيميايي ۸۲۹٬۰۳۴ ⁦−۰٫۵۹٪⁩ ⁦−۴٬۸۹۲⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/44-%D8%B4%D9%8A%D9%85%D9%8A%D8%A7%D9%8A%D9%8A"
+        },
+        {
+          "text": "كاشي و سراميك ۲۵۴ ⁦−۰٫۹۸٪⁩ ⁦−۳⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/%D9%83%D8%A7%D8%B4%D9%8A%20%D9%88%20%D8%B3%D8%B1%D8%A7%D9%85%D9%8A%D9%83"
+        },
+        {
+          "text": "انتشار و چاپ ۹٬۳۶۱٬۰۲۹ ⁦−۱٫۱۴٪⁩ ⁦−۱۰۷٬۸۵۱⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/22-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1%20%D9%88%20%DA%86%D8%A7%D9%BE"
+        },
+        {
+          "text": "فلزات اساسي ۸٬۳۷۴٬۹۲۷ ⁦−۱٫۵۱٪⁩ ⁦−۱۲۸٬۷۳۷⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/27-%D9%81%D9%84%D8%B2%D8%A7%D8%AA%20%D8%A7%D8%B3%D8%A7%D8%B3%D9%8A"
+        },
+        {
+          "text": "منسوجات ۱۱۵٬۲۹۸ ⁦−۲٫۰۳٪⁩ ⁦−۲٬۳۸۵⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/17-%D9%85%D9%86%D8%B3%D9%88%D8%AC%D8%A7%D8%AA"
+        },
+        {
+          "text": "فراورده نفتي ۶۶٬۱۳۷٬۳۳۷ ⁦−۲٫۱۱٪⁩ ⁦−۱٬۴۲۸٬۲۰۰⁩ نمودار و اجزای شاخص",
+          "href": "/app/market/23-%D9%81%D8%B1%D8%A7%D9%88%D8%B1%D8%AF%D9%87%20%D9%86%D9%81%D8%AA%D9%8A"
+        },
+        {
+          "text": "پربازدیدترین نمادها",
+          "href": "/app/market/list/most-viewed"
+        },
+        {
+          "text": "دعوت از دوستان",
+          "href": "/app/club/invite"
+        },
+        {
+          "text": "قوانین و مقررات",
+          "href": "/terms"
+        },
+        {
+          "text": "حریم خصوصی",
+          "href": "/privacy"
+        },
+        {
+          "text": "پذیرش ریسک",
+          "href": "/rules#risk"
+        },
+        {
+          "text": "فولاد",
+          "href": "/app/market/%D9%81%D9%88%D9%84%D8%A7%D8%AF"
+        },
+        {
+          "text": "وبصادر",
+          "href": "/app/market/%D9%88%D8%A8%D9%85%D9%88%D8%B1%D8%B3"
+        },
+        {
+          "text": "وتجارت",
+          "href": "/app/market/%D9%88%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA"
+        },
+        {
+          "text": "خساپا",
+          "href": "/app/market/%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+        },
+        {
+          "text": "سوالات متداول",
+          "href": "/app/support"
+        },
+        {
+          "text": "مجوزها",
+          "href": "/about"
+        },
+        {
+          "text": "ثبت‌نام و ورود به کمان‌دار",
+          "href": "/app/login"
+        },
+        {
+          "text": "نحوه واریز و برداشت در کمان‌دار",
+          "href": "/app/account/deposit"
+        },
+        {
+          "text": "تغییر کارگزار ناظر در پلتفرم کمان‌دار",
+          "href": "/app/account/broker"
+        },
+        {
+          "text": "راهنمای خرید و فروش سهام",
+          "href": "/help/buy-and-sell"
+        },
+        {
+          "text": "مرکز راهنمای کمان‌دار",
+          "href": "/help"
+        },
+        {
+          "text": "بلاگ کمان‌دار",
+          "href": "/blog"
+        },
+        {
+          "text": "دریافت فایل نصب دانلود مستقیم",
+          "href": "https://kamandar.ir/download/kamandar.apk"
+        },
+        {
+          "text": "خانه",
+          "href": "/app"
+        },
+        {
+          "text": "دیده‌بان",
+          "href": "/app/watchlist"
+        },
+        {
+          "text": "دارایی‌ها",
+          "href": "/app/portfolio"
+        },
+        {
+          "text": "میز کار",
+          "href": "/app/workspace"
+        },
+        {
+          "text": "شبکه اجتماعی",
+          "href": "/app/social"
+        },
+        {
+          "text": "باشگاه کمان‌داران",
+          "href": "/app/club"
+        },
+        {
+          "text": "سفارش‌ها",
+          "href": "/app/orders"
+        },
+        {
+          "text": "گردش حساب",
+          "href": "/app/account/statement"
+        }
+      ],
+      "raw_text_sha256": "bbe5d0177ad716e056b48c45a5a4492309c7e98cacaa0ac8487df8bcfd2a0efd",
+      "raw_text": "(function () { try { var t = localStorage.getItem('kamandar.theme'); if (t !== 'dark' && t !== 'light') { t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } document.documentElement.setAttribute('data-theme', t); } catch (e) {} })(); شاخص‌های بورس ایران — ارزش لحظه‌ای و اجزای شاخص | کمان‌دار {\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"می‌توانم روی شاخص معامله کنم؟\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"خیر. شاخص یک عدد محاسبه‌شده است و نماد قابل معامله‌ای ندارد؛ برای همین صفحه‌ی شاخص در کمان‌دار دکمه‌ی خرید و فروش ندارد. در جدول «اجزای شاخص» اما کنار تک‌تک نمادهای تشکیل‌دهنده، دکمه‌ی خرید و فروش هست.\"}},{\"@type\":\"Question\",\"name\":\"چرا شاخص کل مثبت است ولی بیشتر نمادها منفی‌اند؟\",\"acceptedAnswer\":{\"@type\":\"Answer\":\"چون شاخص کل وزنی است: چند شرکت بزرگ می‌توانند اثر ده‌ها نماد کوچک را خنثی کنند. شاخص هم‌وزن و نمودار توزیع تغییر قیمت نمادها در همین برگه، همان روز را از زاویه‌ی دیگری نشان می‌دهند.\"}},{\"@type\":\"Question\",\"name\":\"اجزای شاخص یعنی چه؟\",\"acceptedAnswer\":{\"@type\":\"Answer\":\"فهرست نمادهایی که آن شاخص از آن‌ها ساخته شده، به‌همراه وزن هر نماد. این فهرست را در صفحه‌ی هر شاخص، در برگه‌ی «اجزای شاخص» می‌بینید.\"}},{\"@type\":\"Question\",\"name\":\"شاخص هر چند وقت به‌روز می‌شود؟\",\"acceptedAnswer\":{\"@type\":\"Answer\":\"در ساعت معاملات، همراه با تابلوی بازار. بیرون از ساعت معاملات آخرین مقدار منتشرشده نمایش داده می‌شود؛ اگر مقداری دریافت نشده باشد، به‌جای عدد خط تیره می‌بینید.\"}}]} نماد، شرکت یا صندوق… توربو کمان‌دار م ۰٪ وارد حساب کاربری نشده‌اید — برای استفاده از امکانات معاملاتی وارد شوید یا ثبت‌نام کنید. ثبت‌نام رایگان نمای کلی نبض بازار سهام صندوق اتاق تاکتیک آپشن سبدها شاخص کل، هم‌وزن و شاخص هر صنعت، با ارزش لحظه‌ای شاخص‌های بورس و فرابورس شاخص کل بورس ۹٬۹۲۱٬۱۱۶ واحد (⁦−۰٫۰۹٪⁩) ⁦−۹٬۱۴۶⁩ واحد بالاترین روز ۱۰٬۰۰۲٬۸۰۳ پایین‌ترین روز ۹٬۸۸۲٬۱۴۴ شاخص کل فرابورس ۹۱٬۶۸۹ واحد (⁦+۱٫۵۶٪⁩) ⁦+۱٬۴۰۹⁩ واحد بالاترین روز ۹۲٬۱۳۱ پایین‌ترین روز ۹۱٬۵۶۱ شاخص کل (هم‌وزن) ۳٬۰۳۷٬۱۳۱ واحد (⁦+۱٫۵۶٪⁩) ⁦+۴۶٬۶۹۰⁩ واحد بالاترین روز ۳٬۰۴۵٬۶۹۰ پایین‌ترین روز ۳٬۰۲۸٬۶۳۰ شاخص کل بورس ۱ روز ۱ ماه ۶ ماه ۱ سال نبض بازار سهام، حق تقدم و صندوق‌ها (بجز درآمد ثابت)، دقیقه به دقیقه از ۹:۰۰ تحرک و هیجان بازار هیجان خالص خالص خرید حقیقی مثبت و منفی نماد مثبت / منفی صف‌ها صف خرید / فروش میانگین تغییر قیمت بر پایهٔ قیمت آخرین ارزش معاملات ارزش سفارش‌ها خرید / فروش چطور حساب می‌شود؟ تحرک مثبت: نمادهایی که قیمت آخرینشان برابر یا بالاتر از قیمت پایانی همان جلسه است؛ تحرک منفی: پایین‌تر از آن؛ هیجان خالص = تحرک مثبت منهای تحرک منفی. به‌روزرسانی هر دقیقه تغییر قیمت نمادها مجموع: ۶۱۰ ⁦−۴٪⁩ ⁦−۳٪⁩ ⁦−۲٪⁩ ⁦−۱٪⁩ ۰ ⁦+۱٪⁩ ⁦+۲٪⁩ ⁦+۳٪⁩ ⁦+۴٪⁩ منفی‌ها: ۹۱ بدون تغییر: ۶ مثبت‌ها: ۵۱۳ شاخص‌های کلیدی شاخص‌های سراسری بورس و فرابورس — هر شاخص صفحه‌ی اختصاصی خودش را دارد: ارزش لحظه‌ای، نمودار تاریخی و فهرست نمادهای تشکیل‌دهنده ۲۳ شاخص ⁦−۴٪⁩ ۰ ⁦+۴٪⁩ شاخص کل ۹٬۹۲۱٬۱۱۶ ⁦−۰٫۰۹٪⁩ ⁦−۹٬۱۴۶⁩ نمودار و اجزای شاخص شاخص کل فرابورس ۹۱٬۶۸۹ ⁦+۱٫۵۶٪⁩ ⁦+۱٬۴۰۹⁩ نمودار و اجزای شاخص شاخص کل (هم وزن) ۳٬۰۳۷٬۱۳۱ ⁦+۱٫۵۶٪⁩ ⁦+۴۶٬۶۹۰⁩ نمودار و اجزای شاخص شاخص Values: Value: 11692, Links count: 115, Links: [{\"text\": \"ثبت‌نام رایگان\", \"href\": \"/app/register\", \"url\": \"https://kamandar.ir/app/register\"}, {\"text\": \"نمای کلی\", \"href\": \"/app/market\", \"url\": \"https://kamandar.ir/app/market\"}, {\"text\": \"نبض بازار\", \"href\": \"/app/market/indices\", \"url\": \"https://kamandar.ir/app/market/indices\"}, {\"text\": \"سهام\", \"href\": \"/app/market/stocks\", \"url\": \"https://kamandar.ir/app/market/stocks\"}, {\"text\": \"صندوق\", \"href\": \"/app/market/funds\", \"url\": \"https://kamandar.ir/app/market/funds\"}, {\"text\": \"اتاق تاکتیک\", \"href\": \"/app/market/tactics\", \"url\": \"https://kamandar.ir/app/market/tactics\"}, {\"text\": \"آپشن\", \"href\": \"/app/market/options\", \"url\": \"https://kamandar.ir/app/market/options\"}, {\"text\": \"سبدها\", \"href\": \"/app/market/baskets\", \"url\": \"https://kamandar.ir/app/market/baskets\"}, {\"text\": \"شاخص کل بورس\", \"href\": \"/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84\", \"url\": \"https://kamandar.ir/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84\"}, {\"text\": \"شاخص کل فرابورس ۹۱٬۶۸۹ ⁦+۱٫۵۶٪⁩ ⁦+۱٬۴۰۹⁩ نمودار و اجزای شاخص\", \"href\": \"/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84%20%D9%81%D8%B1%D8%A7%D8%A8%D9%88%D8%Bری\"}, {\"text\": \"شاخص کل (هم وزن) ۳٬۰۳۷٬۱۳۱ ⁦+۱٫۵۶٪⁩ ⁦+۴۶٬۶۹۰⁩ نمودار و اجزای شاخص\", \"href\": \"/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84%20(%D9%87%D9%85%20%D9%88%D8%B2%D9%86)\"}, {\"text\": \"شاخص Values: Value: 11692, Links count: 115, Links: [{\"text\": \"ثبت‌نام رایگان\", \"href\": \"/app/register\", \"url\": \"https://kamandar.ir/app/register\"}, {\"text\": \"نمای کلی\", \"href\": \"/app/market\", \"url\": \"https://kamandar.ir/app/market\"}, {\"text\": \"نبض بازار\", \"href\": \"/app/market/indices\", \"url\": \"https://kamandar.ir/app/market/indices\"}, {\"text\": \"سهام\", \"href\": \"/app/market/stocks\", \"url\": \"https://kamandar.ir/app/market/stocks\"}, {\"text\": \"صندوق\", \"href\": \"/app/market/funds\", \"url\": \"https://kamandar.ir/app/market/funds\"}, {\"text\": \"اتاق تاکتیک\", \"href\": \"/app/market/tactics\", \"url\": \"/app/market/tactics\"}, {\"text\": \"آپشن\", \"href\": \"/app/market/options\", \"url\": \"/app/market/options\"}, {\"text\": \"سبدها\", \"href\": \"/app/market/baskets\", \"url\": \"/app/market/baskets\"}, {\"text\": \"شاخص کل ۹٬۹۲۱٬۱۱۶ واحد ⁦−۰٫۰۹٪⁩ ⁦−۹٬۱۴۶⁩\", \"href\": \"/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84\", \"url\": \"/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84\"}, {\"text\": \"شاخص هم‌وزن ۳٬۰۳۷٬۱۳۱ واحد ⁦+۱٫۵۶٪⁩ ⁦+۴۶٬۶۹۰⁩\", \"href\": \"/app/market/%D8%B4%D8%A7%D8%AE%D8%B5%20%DA%A9%D9%84%20(%D9%87%D9%85%20%D9%88%D8%B2%D9%86)\"}, {\"text\": \"تحرک و هیجان بازار هیجان خالص\", \"href\": \"/app/market/indices?pulse=close\", \"url\": \"/app/market/indices?pulse=close\"}, {\"text\": \"خالص خرید حقیقی\", \"href\": \"/app/market/indices?pulse=retail\", \"url\": \"/app/market/indices?pulse=retail\"}, {\"text\": \"مثبت و منفی\", \"href\": \"/app/market/indices?pulse=breadth\", \"url\": \"/app/market/indices?pulse=breadth\"}, {\"text\": \"صف‌ها صف خرید / فروش\", \"href\": \"/app/market/indices?pulse=queues\", \"url\": \"/app/market/indices?pulse=queues\"}, {\"text\": \"میانگین تغییر قیمت بر پایهٔ قیمت آخرین\", \"href\": \"/app/market/indices?pulse=avg\", \"url\": \"/app/market/indices?pulse=avg\"}, {\"text\": \"ارزش معاملات\", \"href\": \"/app/market/indices?pulse=value\", \"url\": \"/app/market/indices?pulse=value\"}, {\"text\": \"ارزش سفارش‌ها خرید / فروش\", \"href\": \"/app/market/indices?pulse=orders\", \"url\": \"/app/market/indices?pulse=orders\"}, {\"text\": \"وبملت بانک ملت ۱٬۸۷۶ ⁦+۵۴⁩ (⁦+۲٫۹۶٪⁩)\", \"href\": \"/app/market/%D8%A8%D9%88%D9%85%D9%84%D8%AA\"}, {\"text\": \"فملي ملی‌صنایع‌مس‌ایران‌ ۲۸٬۲۴۰ ⁦−۵۲۰⁩ (⁦−۱٫۸۱٪⁩)\", \"href\": \"/app/market/%D9%81%D9%85%D9%84%DB%8C\"}, {\"text\": \"فو فولاد فولاد مبارکه اصفهان ۵٬۸۲۰ ⁦−۱۴۰⁩ (⁦−۲٫۳۵٪⁩)\", \"href\": \"/app/market/%D9%81%D9%88%D9%84%D8%A7%D8%AF\"}, {\"text\": \"شب شبندر پالایش نفت بندرعباس ۱۳٬۴۰۰ ⁦−۲۶۰⁩ (⁦−۱٫۹۰٪⁩)\", \"href\": \"/app/market/%D8%B4%D8%B3%D8%AA%D8%A7\"}, {\"text\": \"وت وتجارت بانک تجارت ۱٬۱۵۱ ⁦+۳۳⁩ (⁦+۲٫۹۵٪⁩)\", \"href\": \"/app/market/%D9%88%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA\"}, {\"text\": \"وم معادن توسعه‌معادن‌وفلزات‌ ۵٬۲۶۰ ⁦+۱۵۰⁩ (⁦+۲٫۹۴٪⁩)\", \"href\": \"/app/market/%D9%88%D9%85%D8%B9%D8%A7%D8%AF%D9%86\"}, {\"text\": \"فز فزر پویا زرکان آق دره ۳۰۵٬۷۰۰ ⁦−۹٬۴۰۰⁩ (⁦−۲٫۹۸٪⁩)\", \"href\": \"/app/market/%D9%81%D9%82%D8%B1\"}, {\"text\": \"تاصيكو سرمایه گذاری صدرتامین ۳۹٬۴۶۰ ⁦−۱٬۰۲۰⁩ (⁦−۲٫۵۲٪⁩)\", \"href\": \"/app/market/%D8%AA%D8%A7%D8%B5%DB%8C%DA%A9%D9%88\"}, {\"text\": \"ميدكو توسعه معادن وص.معدنی خاورمیانه ۸٬۲۳۰ ⁦+۶۰⁩ (⁦+۰٫۷۳٪⁩)\", \"href\": \"/app/market/%D9%85%DB%8C%D8%A7%D8%AF%DA%A9\"}, {\"text\": \"تا تابان گروه پتروشیمی تابان فردا ۳۰٬۷۸۰ ⁦+۴۶۰⁩ (⁦+۱٫۵۲٪⁩)\", \"href\": \"/app/market/%D8%AA%D8%A7%D9%85%D9%8A%D9%86%20%D8%A2%D8%A8%D8%8C%20%D8%A8%D8%B1%D9%82%D8%8C%20%DA%AF%D8%A7%D8%B2\"}, {\"text\": \"خگستر گسترش‌سرمایه‌گذاری‌ایران‌خودرو ۵٬۸۷۰ ⁦+۱۷۰⁩ (⁦+۲٫۹۸٪⁩)\", \"href\": \"/app/market/%D9%83%D9%88%D8%AC%D8%B3%D8%AA\"}, {\"text\": \"سی سيمكات سیم و کابل تبریز ۷۶٬۸۵۰ ⁦−۱٬۸۱۰⁩ (⁦−۲٫۳۰٪⁩)\", \"href\": \"/app/market/%D8%B3%D9%8A%D9%85%D8%A7%D9%86%D8%A7%D9%82%D8%AA\"}, {\"text\": \"مشاهده همه\", \"href\": \"/app/market/list/funds-selected\"}, {\"text\": \"آت آتش صندوق س.کالای کهکشان فیروزه ۴۳٬۷۷۲ ⁦−۱٬۱۵۸⁩ (⁦−۲٫۵۸٪⁩)\", \"href\": \"/app/market/%D8%A2%D8%AA\"}, {\"text\": \"مو موج ص.س.اهرمی موج فیروزه-س ۱۶۲٬۱۹۸ ⁦+۳٬۵۸۷⁩ (⁦+۲٫۲۶٪⁩)\", \"href\": \"/app/market/%D9%85%D9%88%D8%AC\"}, {\"text\": \"نق نقرابي صندوق س.کالای کهکشان فیروزه1 ۱۰٬۹۱۷ ⁦−۴۱۶⁩ (⁦−۳٫۶۷٪⁩)\", \"href\": \"/app/market/%D9%86%D9%82%D8%A7%D8%A8%DB%8C\"}, {\"text\": \"در دريا صندوق س دریای آبی فیروزه-سهام ۵۷٬۹۵۰ ⁦−۲۳۵⁩ (⁦−۰٫۴۰٪⁩)\", \"href\": \"/app/market/%D8%AF%D8%B1%DB%8C%D8%A7\"}, {\"text\": \"مسگون صندوق س.بخشی گستره فیروزه4-ب ۱۷٬۹۷۴ ⁦−۴۶۲⁩ (⁦−۲٫۵۱٪⁩)\", \"href\": \"/app/market/%D9%85%D8%B4%D9%88%D9%86\"}, {\"text\": \"فيروزا صندوق ارمغان فیروزه آسیا-ثابت ۹۸٬۵۵۴ ⁦+۱۳۱⁩ (⁦+۰٫۱۳٪⁩)\", \"href\": \"/app/market/%D9%81%D9%88%D8%B1%D9%88%D8%9A\"}, {\"text\": \"چتر صندوق س.بخشی گستره فیروزه2-ب ۳۳٬۵۶۲ ⁦+۹۷۶⁩ (⁦+۳٫۰۰٪⁩)\", \"href\": \"/app/market/%D9%87%D8%B4%D8%AA\"}, {\"text\": \"فيروزه صندوق شاخص30 شرکت فیروزه- سهام ۵۲٬۲۳۶ ⁦+۳۸⁩ (⁦+۰٫۰۷٪⁩)\", \"href\": \"/app/market/%D9%81%D9%88%D8%B1%D9%88%D8%9A\"}, {\"text\": \"رسانا صندوق س.بخشی گستره فیروزه1-ب ۳۶٬۹۷۴ ⁦−۲۴۰⁩ (⁦−۰٫۶۴٪⁩)\", \"href\": \"/app/market/%D8%B1%D8%B3%D8%A7%D9%86%D8%A7\"}, {\"text\": \"ثروت ص.خ.ثروت آفرين فيروزه — قیمت لحظه‌ای در دسترس نیست\", \"href\": \"/app/market/%D8%B5%D8%AD%D8%B1\"}, {\"text\": \"ونچر ص.ج.فيروزه ۱٬۵۸۱٬۱۴۲ قیمت پایانی ۷ آذر\", \"href\": \"/app/market/%D9%86%D9%88%D8%B4%D8%B1\"}, {\"text\": \"نمك صندوق س.بخشی گستره فیروزه3 -ب ۵۷٬۰۸۰ ⁦+۱٬۶۶۲⁩ (⁦+۳٫۰۰٪⁩)\", \"href\": \"/app/market/%D9%86%D9%83\"}, {\"text\": \"فملي ملی‌صنایع‌مس‌ایران‌ ۲۸٬۲۴۰ ⁦−۱٫۸۱٪⁩ ⁦−۵۲۰⁩\", \"href\": \"/app/market/%D9%81%D9%85%D9%84%DB%8C\"}, {\"text\": \"خودرو ایران‌خودرو ۹۶۴ ⁦+۲٫۹۹٪⁩ ⁦+۲۸⁩\", \"href\": \"/app/market/%D8%AE%D9%88%D8%AF%D8%B1%D9%88\"}, {\"text\": \"طلایی فیروزه معاف از مالیات بازده بر پایهٔ دلار حداقل سرمایه‌گذاری ۲ میلیارد ریال معیار بازدهی صندوق آتش مشاهده جزئیات سبد\", \"href\": \"/app/market/baskets/firouzeh-gold\"}, {\"text\": \"طلا-نقره معاف از مالیات بازده بر پایهٔ دلار حداقل سرمایه‌گذاری ۱۵ میلیارد ریال معیار بازدهی صندوق آتش مشاهده جزئیات سبد\", \"href\": \"/app/market/baskets/firouzeh-gold-silver\"}, {\"text\": \"پوشش تورم بلندمدت ریسک متوسط حداقل سرمایه‌گذاری ۳ میلیارد ریال بازدهی بدون کارمزد ۴۰٪ مشاهده جزئیات سبد\", \"href\": \"/app/market/baskets/firouzeh-inflation\"}, {\"text\": \"فیروزا پلاس کوتاه‌مدت بدون ریسک حداقل سرمایه‌گذاری ۳ میلیارد ریال معیار بازدهی فیروزا + ۰٫۵٪ مشاهده جزئیات سبد\", \"href\": \"/app/market/baskets/firouza-plus\"}, {\"text\": \"سپرده بانکی کوتاه‌مدت بدون ریسک حداقل سرمایه‌گذاری ۲ میلیارد ریال بازدهی بدون کارمزد ۳۴٪ مشاهده جزئیات سبد\", \"href\": \"/app/market/baskets/bank-deposit\"}, {\"text\": \"ممتاز فیروزه بلندمدت شخصی‌سازی حداقل سرمایه‌گذاری ۲ میلیارد ریال بازدهی بدون کارمزد ۲۵٪ مشاهده جزئیات سبد\", \"href\": \"/app/market/baskets/firouzeh-premium\"}, {\"text\": \"مطمئن فیروزه بدون ریسک کوتاه‌مدت حداقل سرمایه‌گذاری ۱۰ میلیارد ریال معیار بازدهی صندوق فیروزا مشاهده جزئیات سبد\", \"href\": \"/app/market/baskets/firouzeh-secure\"}, {\"text\": \"سوالات متداول\", \"href\": \"/app/support\"}, {\"text\": \"دعوت از دوستان\", \"href\": \"/app/club/invite\"}, {\"text\": \"قوانین و مقررات\", \"href\": \"/terms\"}, {\"text\": \"حریم خصوصی\", \"href\": \"/privacy\"}, {\"text\": \"پذیرش ریسک\", \"href\": \"/rules#risk\"}, {\"text\": \"فولاد\", \"href\": \"/app/market/%D9%81%D9%88%D9%84%D8%A7%D8%AF\"}, {\"text\": \"وبصادر\", \"href\": \"/app/market/%D9%88%D8%A8%D9%85%D9%84%D8%AA\"}, {\"text\": \"وتجارت\", \"href\": \"/app/market/%D9%88%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA\"}, {\"text\": "
     },
-    "decision": {
-      "regime": "Bull",
-      "primary_strategy": "SCALE-IN BUY فملی only on confirmed support/accumulation with flow validation",
-      "score": 68,
-      "risk": "High",
-      "confidence": 65,
-      "best_industry": "فنی مهندسی / فلزات اساسی",
-      "best_symbol": "فملی (conditional)",
-      "highest_risk_symbol": "خودرو (gamma squeeze risk)",
-      "key_support": "TEDPIX 9,221,959 (7 آذر) / فملی 26,000 (thesis risk line)",
-      "key_resistance": "TEDPIX 9,930,286 (today high) / فملی 30,000 (psychological)",
-      "main_catalyst": "Copper price + real-money flow return",
-      "main_risk": "US blockade persistence + gasoline hike + missing flow data",
-      "entry_trigger": "IF فملی pulls back to 27,000-27,500 with expanding volume + real-money net buying ≥2 sessions → THEN scale-in",
-      "exit_trigger": "IF فملی breaks 26,000 on volume + outflow accelerates → THEN reduce",
-      "invalidation": "فملی <25,000 on volume OR copper <$4.00/lb OR breadth <300"
-    },
-    "if_i_were_the_investor": {
-      "buy_now_or_wait": "WAIT — فملی 45% above thesis map; no flow confirmation; enter only on pullback with volume/flow",
-      "hold_reduce_sell": "HOLD existing فملی; REDUCE خودرو/وبملت if option gamma risk materializes",
-      "priority_industry": "فنی مهندسی (momentum) + فلزات اساسی (copper beta)",
-      "avoid_industry": "هتل/رستوران, رادیویی, منسوجات (negative momentum)",
-      "best_opportunity": "فملی on 27,000-27,500 pullback with real-money inflow confirmation",
-      "most_dangerous_setup": "خودرو CALL gamma squeeze (62M OI, 32 DTE) — unlimited upside risk for sellers",
-      "single_event_reversal": "US-Iran de-escalation → Brent <$80 + gasoline subsidy maintained → risk-on rotation"
+    "raw_text_sha256": "bbe5d0177ad716e056b48c45a5a4492309c7e98cacaa0ac8487df8bcfd2a0efd",
+    "raw_text": "(function () { try { var t = localStorage.getItem('kamandar.theme'); if (t !== 'dark' && t !== 'light') { t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } document.documentElement.setAttribute('data-theme', t); } catch (e) {} })(); شاخص‌های بورس ایران — ارزش لحظه‌ای و اجزای شاخص | کمان‌دار {\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"می‌توانم روی شاخص معامله کنم؟\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"خیر. شاخص یک عدد محاسبه‌شده است و نماد قابل معامله‌ای ندارد؛ برای همین صفحه‌ی شاخص در کمان‌دار دکمه‌ی خرید و فروش ندارد. در جدول «اجزای شاخص» اما کنار تک‌تک نمادهای تشکیل‌دهنده، دکمه‌ی خرید و فروش هست.\"}},{\"@type\":\"Question\",\"name\":\"چرا شاخص کل مثبت است ولی بیشتر نمادها منفی‌اند؟\",\"acceptedAnswer\":{\"@type\":\"Answer\":\"چون شاخص کل وزنی است: چند شرکت بزرگ می‌توانند اثر ده‌ها نماد کوچک را خنثی کنند. شاخص هم‌وزن و نمودار توزیع تغییر قیمت نمادها در همین برگه، همان روز را از زاویه‌ی دیگری نشان می‌دهند.\"}},{\"@type\":\"Question\",\"name\":\"اجزای شاخص یعنی چه؟\",\"acceptedAnswer\":{\"@type\":\"Answer\":\"فهرست نمادهایی که آن شاخص از آن‌ها ساخته شده، به‌همراه وزن هر نماد. این فهرست را در صفحه‌ی هر شاخص، در برگه‌ی «اجزای شاخص» می‌بینید.\"}},{\"@type\":\"Question\",\"name\":\"شاخص هر چند وقت به‌روز می‌شود؟\",\"acceptedAnswer\":{\"@type\":\"Answer\":\"در ساعت معاملات، همراه با تابلوی بازار. بیرون از ساعت معاملات آخرین مقدار منتشرشده نمایش داده می‌شود؛ اگر مقداری دریافت نشده باشد، به‌جای عدد خط تیره می‌بینید.\"}}]} نماد، شرکت یا صندوق… توربو کمان‌دار م ۰٪ وارد حساب کاربری نشده‌اید — برای استفاده از امکانات معاملاتی وارد شوید یا ثبت‌نام کنید. ثبت‌نام رایگان نمای کلی نبض بازار سهام صندوق اتاق تاکتیک آپشن سبدها مهم‌ترین نمادها، صندوق‌ها، سبدها و اختیار معامله، در یک نگاه بازار سرمایه در یک نگاه شاخص کل ۹٬۹۲۱٬۱۱۶ واحد ⁦−۰٫۰۹٪⁩ ⁦−۹٬۱۴۶⁩ شاخص هم‌وزن ۳٬۰۳۷٬۱۳۱ واحد ⁦+۱٫۵۶٪⁩ ⁦+۴۶٬۶۹۰⁩ ارزش معاملات خرد — وضعیت بازار بازار بسته است نبض بازار تحرک و هیجان بازار هیجان خالص خالص خرید حقیقی مثبت و منفی نماد مثبت / منفی صف‌ها صف خرید / فروش میانگین تغییر قیمت بر پایهٔ قیمت آخرین ارزش معاملات ارزش سفارش‌ها خرید / فروش نمودار تاریخی و اجزای شاخص با وزن هر نماد شاخص را چطور بخوانیم و چطور نخوانیم رشد شاخص کل به این معنا نیست که پرتفوی شما رشد کرده است. شاخص میانگین وزنی بازار است و پرتفوی شما وزن‌های خود را دارد؛ ممکن است شاخص مثبت باشد و بیشتر نمادهای شما منفی، یا برعکس. توزیع تغییر قیمت نمادها که در همین برگه رسم شده، دقیقاً برای همین است: نشان می‌دهد عدد میانگین از چه چیزی ساخته شده. یک نکته‌ی دیگر: شاخصی که ارزش لحظه‌ای‌اش دریافت نشده باشد در کمان‌دار با خط تیره نمایش داده می‌شود، نه با عدد صفر. صفر یک قیمت است و نبودِ داده یک قیمت نیست. شاخص چه چیزی را تضمین نمی‌کند شاخص یک ابزار خواندن بازار است، نه یک دارایی. بالا رفتن شاخص تضمینی برای هیچ نمادی نیست و پایین آمدن آن هم به‌تنهایی درباره‌ی یک شرکت خاص چیزی نمی‌گوید. آنچه در کمان‌دار می‌بینید داده و ابزار است، نه توصیه‌ی خرید یا فروش. پرسش‌های پرتکرار می‌توانم روی شاخص معامله کنم؟ خیر. شاخص یک عدد محاسبه‌شده است و نماد قابل معامله‌ای ندارد؛ برای همین صفحه‌ی شاخص در کمان‌دار دکمه‌ی خرید و فروش ندارد. چرا شاخص کل مثبت است ولی بیشتر نمادها منفی‌اند؟ چون شاخص کل وزنی است: چند شرکت بزرگ می‌توانند اثر ده‌ها نماد کوچک را خنثی کنند. شاخص هم‌وزن و نمودار توزیع تغییر قیمت نمادها در همین برگه، همان روز را از زاویه‌ی دیگری نشان می‌دهند. اجزای شاخص یعنی چه؟ فهرست نمادهایی که آن شاخص از آن‌ها ساخته شده، به‌همراه وزن هر نماد. این فهرست را در صفحه‌ی هر شاخص، در برگه‌ی «اجزای شاخص» می‌بینید. شاخص هر چند وقت به‌روز می‌شود؟ در ساعت معاملات، همراه با تابلوی بازار. بیرون از ساعت معاملات آخرین مقدار منتشرشده نمایش داده می‌شود؛ اگر مقداری دریافت نشده باشد، به‌جای عدد خط تیره می‌بینید. ادامه‌ی مسیر صنایع بورس بازار سهام پربازدیدترین نمادها همه‌ی بازارها مطالعه کامل ⌄ پشتیبانی دعوت از دوستان بازارها و ساعت‌های معاملات قوانین و مقررات حریم خصوصی پذیرش ریسک نمادهای مهم فولاد وبصادر وتجارت خساپا درباره کمان‌دار سوالات متداول مجوزها آموزش ثبت‌نام و ورود به کمان‌دار نحوه واریز و برداشت در کمان‌دار تغییر کارگزار ناظر در پلتفرم کمان‌دار راهنمای خرید و فروش سهام مرکز راهنمای کمان‌دار بلاگ کمان‌دار اپلیکیشن کمان‌دار را دانلود کنید. دریافت از کافه‌بازار دریافت از مایکت دریافت فایل نصب دانلود مستقیم راه‌های ارتباطی: ایمیل support@kamandar.ir تلفن ۰۲۱-۹۲۰۰۴۷۱۱ (شنبه تا چهارشنبه ۰۸:۳۰ تا ۱۶) پیامک ۱۰۰۰۹۲۰۰۴۷۱۱ استفاده از مطالب کمان‌دار با ذکر منبع بلامانع است و کلیه حقوق برای کمان‌دار محفوظ است. معاملات خانه بازار دیده‌بان دارایی‌ها میز کار کمان‌داران شبکه اجتماعی باشگاه کمان‌داران حساب من سفارش‌ها واریز و برداشت وجه گردش حساب تغییر کارگزار ناظر شروع معامله خانه بازار دارایی‌ها دیده‌بان شبکه بیشتر",
+    "data_quality": {
+      "schema_preserved": true,
+      "missing_values_preserved": true,
+      "greeks_or_iv_inferred": false,
+      "warning": "Workbook values are ingested as published. No IV, Greeks, timestamps or market semantics are inferred when absent."
     }
   }
 }

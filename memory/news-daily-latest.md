@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-11 02:48 UTC
+# Daily Economic News Digest — 2026-12-12 20:10 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **14** · Total stored: **2500**
+> New items this run: **110** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| macro_monetary | Egypt Inflation Quickens for First Time Since July on War Impact - Bloomberg.com | Bloomberg.com | Thu, 10 Dec 2026 12:21 |
-| macro_monetary | Rising gas prices frustrate voters. Trump says it's an 'inexpensive price to pay' for the Iran war - PBS | PBS | Mon, 21 Sep 2026 07:00 |
-| oil | Oil Prices Today: Brent Crude Near $90 Despite Persian Gulf Attacks. Why Are Rising US Inventories Keeping Oil In Check? | NDTV Profit | Thu, 10 Dec 2026 00:36 |
-| oil | Russia's Baltic Crude Oil Exports Rise 7.3% as Refining Slumps - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 10 Dec 2026 15:30 |
-| oil | Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? - NDTV Profit | NDTV Profit | Fri, 11 Dec 2026 00:50 |
-| geopolitics | Iran Declares Nationwide Shutdown Over Fuel Shortages, Flu Outbreak - Foreign Policy | Foreign Policy | Thu, 10 Dec 2026 04:27 |
-| geopolitics | Iran faces its toughest budget in decades without oil income - Iran International | Iran International | Thu, 10 Dec 2026 23:16 |
-| geopolitics | New US sanctions on Iran’s oil trade: What are they, whom do they target? - Al Jazeera | Al Jazeera | Wed, 09 Dec 2026 11:01 |
-| geopolitics | Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want - Bloomberg.com | Bloomberg.com | Thu, 10 Dec 2026 05:00 |
-| fx | Shafaq News..The Iranian Rial to a new record low - شفق نيوز | شفق نيوز | Sun, 20 Sep 2020 07:00 |
-| bourse | ‘Stock market gains on lower interest rates, deregulation’ - Tehran Times | Tehran Times | Fri, 20 Dec 2024 08:00 |
-| bourse | Tehran stock market could remain strong despite Iran's economic downturn - Al-Monitor | Al-Monitor | Tue, 31 Mar 2020 07:00 |
-| oil | افزایش قیمت نفت در بازار جهانی؛ برنت به ۹۰ دلار رسید/بازار - خبرپو | خبرپو | Wed, 09 Dec 2026 09:04 |
-| macro_monetary | سناریوی سخت اقتصاد ایران تا ۱۴۰۶ - vista.ir | vista.ir | Tue, 08 Dec 2026 05:37 |
-| macro_monetary | Japan’s Gasoline Prices Surge to Record High on Iran War Impact - Bloomberg | Bloomberg | Tue, 17 Mar 2026 07:00 |
-| macro_monetary | Iran’s Parliament Reveals Fears of New Uprising as Gasoline Price Dispute Intensifies - Iran News Update | Iran News Update | Tue, 17 Nov 2026 08:00 |
-| oil | Brent crude hits $90 range on tanker attack fears, while WTI falls - 재경일보 | 재경일보 | Thu, 10 Dec 2026 22:45 |
-| oil | Iraq's Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 09 Dec 2026 21:00 |
-| oil | BOE Report Daily Wrap – Tamarack’s Clearwater transformation, U.S. natural gas hits 10-month high and Barclays raises 20 | BOE Report | Thu, 10 Dec 2026 22:09 |
-| oil | Crude Oil Prices Today: Brent Falls to $89.60 - HDFC Sky | HDFC Sky | Thu, 10 Dec 2026 04:32 |
-| oil | Brent crude rises 0.5% on December 10 after tanker attacks - Nation Thailand | Nation Thailand | Thu, 10 Dec 2026 23:52 |
-| oil | Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 10 Dec 2026 23:00 |
-| oil | Crude Oil Prices Expected to Ease in 2027 - WSJ | WSJ | Thu, 10 Dec 2026 20:07 |
-| oil | Oil settles higher as tanker attacks outweigh oversupply concerns - Reuters | Reuters | Thu, 10 Dec 2026 20:20 |
-| oil | Germany Needs Backup Power. It Does Not Need 15 Years of Gas Lock-In - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 10 Dec 2026 18:00 |
-| geopolitics | Iran prepares to resume oil exports despite US blockade — OilPrice - UA.NEWS | UA.NEWS | Fri, 20 Nov 2026 08:00 |
-| geopolitics | US blockade prevents Iran from exporting oil by sea, cuts over USD 35 billion in revenue: CENTCOM chief - ANI News | ANI News | Thu, 10 Dec 2026 13:45 |
-| geopolitics | IMF Says US Naval Blockade Cuts Iran Seaborne Oil Exports to Zero: 6 outlets compared - NewsCord | NewsCord | Thu, 10 Dec 2026 17:42 |
-| geopolitics | Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 10 Dec 2026 14:30 |
-| geopolitics | Iran extends school closures as US touts impact of blockade - Iran International | Iran International | Wed, 09 Dec 2026 20:38 |
-| geopolitics | IMF says war taking ‘heavy toll’ on Iran economy, seaborne oil exports ‘at zero’ - The Times of Israel | The Times of Israel | Thu, 10 Dec 2026 17:34 |
-| geopolitics | Iran faces dwindling cash reserves as US blockade chokes oil exports - Fox Business | Fox Business | Thu, 10 Dec 2026 12:38 |
-| geopolitics | Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters | Reuters | Tue, 08 Dec 2026 20:54 |
-| geopolitics | COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters | Reuters | Thu, 10 Dec 2026 11:02 |
-| geopolitics | Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want - Bloomberg | Bloomberg | Thu, 10 Dec 2026 05:00 |
-| pezeshkian | Iran Has To Expand Non-Oil Exports as U.S. Blockade Persists, President Says: 'Strategic Necessity' - International Busi | International Business Times | Thu, 10 Dec 2026 14:17 |
-| fx | Iran's currency tumbles as tensions escalate in the Middle East - Euronews.com | Euronews.com | Mon, 29 Jan 2024 08:00 |
-| bourse | Defying slump, Iran stocks soar on sanctions relief / Gulf Times - Gulf Times | Gulf Times | Mon, 15 Feb 2016 08:00 |
-| bourse | TSE moves to bridge foreign investment gap - Tehran Times | Tehran Times | Mon, 23 Oct 2017 07:00 |
-| bourse | As the rial sinks, Iranians seek shelter in almost anything else - Iran International | Iran International | Fri, 02 Oct 2026 07:00 |
+| macro_monetary | US Average Gasoline Price Breaches $4 for First Time in a Month as Middle East Conflict and Peak Season Demand Fuel Infl | BigGo Finance | Mon, 20 Jul 2026 07:00 |
+| oil | Oil Prices Today: Brent Near $97 After Middle East Attacks, But 20% Monthly Slump Tells Another Story - NDTV Profit | NDTV Profit | Fri, 27 Nov 2026 08:00 |
+| oil | Algorithmic selling spree and fading geopolitical premium drive international oil prices down 6% overnight, hitting a fo | 富途牛牛 | Fri, 11 Dec 2026 23:31 |
+| oil | Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Yahoo! Finance Can | Yahoo! Finance Canada | Fri, 11 Dec 2026 20:14 |
+| oil | Oil prices plunge 6% to lowest levels since August - Sharjah24 | Sharjah24 | Sat, 12 Dec 2026 13:12 |
+| oil | Oil Prices Sink, Brent Hits 4-Month Low As US Moves To Halt Iran War - MarketForces Africa | MarketForces Africa | Fri, 11 Dec 2026 20:44 |
+| oil | Wall Street’s Oil Trade Reverses: Airline Stocks Rally 16%; Exxon, Chevron Drop 5% As Brent Slides Below $85 - NDTV Prof | NDTV Profit | Fri, 11 Dec 2026 18:15 |
+| oil | Oil and gas will generate an extra trillion dollars in 2026 - Inspenet | Inspenet | Fri, 11 Dec 2026 14:26 |
+| oil | Oil prices fell 4% following Netanyahu's ouster and an anti-war resolution in the U.S. - Oninvest | Oninvest | Fri, 11 Dec 2026 07:57 |
+| oil | Crude Oil Price Forecast 2027: Why Does Goldman Sachs See Brent Falling to $78? - INDmoney | INDmoney | Wed, 02 Dec 2026 08:00 |
+| oil | Crude Oil Prices Fall on US Inventory Build, 11 Dec 2026 - CMB News | CMB News | Fri, 11 Dec 2026 07:43 |
+| oil | Standard Chartered Strategic Stockpiling Putting a Floor Under Oil in 2027 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 11 Dec 2026 01:01 |
+| oil | Brent crude falls 7% to $84 amid easing geopolitical tensions - Realnews Magazine | Realnews Magazine | Sat, 12 Dec 2026 02:26 |
+| oil | Oil Prices Fall 6% On Hopes For Iran War De-Escalation - The Globe and Mail | The Globe and Mail | Fri, 11 Dec 2026 14:26 |
+| oil | Oil prices plunge 6% amid supply concerns and weaker demand outlook - سانا | سانا | Sat, 12 Dec 2026 09:49 |
+| oil | Robot traders turn bearish on oil as market influence grows - Crypto Briefing | Crypto Briefing | Fri, 11 Dec 2026 23:43 |
+| oil | US Stock Market Trends (December 12): Crude oil prices plunge 6%, the Philadelphia Semiconductor Index rebounds 4.24%,…  | 深潮TechFlow | Sat, 12 Dec 2026 01:37 |
+| oil | Geopolitical Risk Predicts Uneven Fossil Fuel Returns Across Four Decades - Bioengineer.org | Bioengineer.org | Sat, 12 Dec 2026 03:23 |
+| oil | Oil Prices Plunge as Potential Middle East De-Escalation Eases Global Supply Fears - EnergyNow | EnergyNow | Fri, 11 Dec 2026 11:27 |
+| oil | World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5% - 95.5 WSB | 95.5 WSB | Fri, 11 Dec 2026 09:00 |
+| oil | Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war - MarketWatch | MarketWatch | Fri, 11 Dec 2026 18:15 |
+| oil | World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5% - myMotherLode.com | myMotherLode.com | Fri, 11 Dec 2026 12:06 |
+| oil | The Oil price saves the day - FXStreet | FXStreet | Fri, 11 Dec 2026 14:44 |
+| oil | Government Lowers Petroleum Price Cap Despite 25% Oil Price Rise - 조선일보 | 조선일보 | Sat, 12 Dec 2026 00:01 |
+| oil | Nasdaq Futures Edge Higher as Technology Stocks Stabilise and Brent Crude Falls Below $85 - Yahoo Finance | Yahoo Finance | Fri, 11 Dec 2026 13:45 |
+| oil | Oil Prices Today, December 11, 2026: Brent Falls 2% To $88.4 As Iran War Risk Premium Eases - HDFC Sky | HDFC Sky | Fri, 11 Dec 2026 04:40 |
+| oil | Crude Oil Prices Fall Globally, 12 Dec 2026 - CMB News | CMB News | Sat, 12 Dec 2026 02:12 |
+| oil | U.S. Oil Rig Count Inches Up Just as Prices Crash - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 11 Dec 2026 18:14 |
+| oil | Brent crude falls 5% to $85 after US House vote to curb Iran war, Netanyahu ouster - Moneycontrol.com | Moneycontrol.com | Fri, 11 Dec 2026 12:28 |
+| oil | Brent crude oil price falls below $85 - Apa.az | Apa.az | Sat, 12 Dec 2026 04:34 |
+| oil | Brent crude futures fall 5% to $85.57 a barrel - Crypto Briefing | Crypto Briefing | Fri, 11 Dec 2026 08:35 |
+| oil | Oil Prices Down - 11-12-26 - Armenpress | Armenpress | Sat, 12 Dec 2026 06:55 |
+| oil | Oil Prices Fall as Geopolitical Risks Ease - Inspenet | Inspenet | Fri, 11 Dec 2026 13:41 |
+| oil | Oil prices plummet as investors retreat from risk - Transport Topics | Transport Topics | Fri, 11 Dec 2026 13:20 |
+| oil | Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 11 Dec 2026 10:30 |
+| oil | The drop in oil prices boosted airline stocks and sent energy giants tumbling - Oninvest | Oninvest | Fri, 11 Dec 2026 17:12 |
+| oil | Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war - Nation Thailand | Nation Thailand | Fri, 11 Dec 2026 23:37 |
+| oil | US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments - Yahoo Finance | Yahoo Finance | Fri, 11 Dec 2026 13:26 |
+| oil | Wall Street halts global sell-off after oil prices drop and AI stocks stabilize, at least for now - Jackson Hole News&Gu | Jackson Hole News&Guide | Sat, 12 Dec 2026 07:00 |
+| oil | Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks - Bloomberg | Bloomberg | Fri, 11 Dec 2026 20:16 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-11 02:48 UTC | 14 new | 2500 total
+NEWS_DIGEST | 2026-12-12 20:10 UTC | 110 new | 2500 total
