@@ -1,10 +1,27 @@
-# Daily Economic News Digest — 2026-12-13 19:36 UTC
+# Daily Economic News Digest — 2026-12-13 23:15 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **38** · Total stored: **2500**
+> New items this run: **17** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| macro_monetary | Paying at the Pump: A Timeline of US Gas Prices - History.com | History.com | Wed, 13 May 2026 07:00 |
+| macro_monetary | Spain sets out $5.8 billion support package to counter Iran war's impact - Reuters | Reuters | Fri, 20 Mar 2026 07:00 |
+| oil | Oil prices fall to lowest level in months on Middle East optimism - Crypto Briefing | Crypto Briefing | Fri, 11 Dec 2026 14:36 |
+| oil | Brent and WTI Crude Oil Price Extend Decline on Iraq's Record Supply and Middle East De-escalation Hopes - FXLeaders | FXLeaders | Sun, 13 Dec 2026 23:11 |
+| oil | Oil price forecast: could Brent fall into the $70s despite the Iran conflict? - Invezz | Invezz | Thu, 10 Dec 2026 07:19 |
+| oil | Oil falls after US House vote to curb Iran war, Netanyahu ouster - Yahoo Finance | Yahoo Finance | Fri, 11 Dec 2026 09:58 |
+| oil | Brent Last Day Financial Futures - CME Group | CME Group | Sat, 12 Dec 2026 16:49 |
+| oil | The difference between the "paper" price of Brent crude and what refiners pay for it - Marketplace.org | Marketplace.org | Tue, 22 Sep 2026 07:00 |
+| geopolitics | Iran Threatens To Choke Gulf's Oil Lifeline; US Scrambles To Shield UAE's Strategic Escape Route - The Times of India | The Times of India | Sun, 13 Dec 2026 08:06 |
+| geopolitics | US-Iran blockade: How risky is the Strait of Hormuz? Gulf shipping threat levels revealed - Gulf News | Gulf News | Sun, 13 Dec 2026 16:37 |
+| geopolitics | U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC | CNBC | Sun, 13 Dec 2026 13:40 |
+| bourse | Tehran Stock Exchange: The end of an illusion - Al-Monitor | Al-Monitor | Fri, 19 Mar 2021 13:57 |
+| oil | قیمت نفت برنت امروز 1405/09/20 - سیگنال | سیگنال | Fri, 11 Dec 2026 08:00 |
+| macro_monetary | بازگشت دلار از کف قیمتی - vista.ir | vista.ir | Sun, 13 Dec 2026 20:46 |
+| macro_monetary | اضافه‌برداشت بانک‌ها به خط پایان می‌رسد؟ │ تصمیم تازه بانک مرکزی چه تغییری در انضباط پولی و تأمین نقدینگی ایجاد می‌کند؟  | نبض قیمت | Sun, 13 Dec 2026 19:00 |
+| macro_monetary | بانک مرکزی دو هدف را هم‌زمان دنبال می‌کند؛ مهار تورم و تأمین مالی تولید - https://purson.ir/ | https://purson.ir/ | Sun, 13 Dec 2026 07:25 |
+| bourse | Peru arrests more than 50 in anti-drug bust at Colombian border - Tabnak | Tabnak | Tue, 17 Jul 2018 07:00 |
 | macro_monetary | After 60 Days at War With Iran, See Where Gas Prices Have Risen the Most - U.S. News & World Report | U.S. News & World Report | Fri, 01 May 2026 07:00 |
 | oil | US markets point higher as oil prices tumble after power shift in Israel - Naharnet | Naharnet | Fri, 11 Dec 2026 13:37 |
 | oil | Oil prices face further pressure as global supply surplus outweighs geopolitical risks: Analysts - Moneycontrol.com | Moneycontrol.com | Sun, 13 Dec 2026 12:33 |
@@ -28,27 +45,10 @@
 | geopolitics | War and US blockade batter Iran's trade with major partners - Iran International | Iran International | Sat, 12 Dec 2026 18:32 |
 | geopolitics | Iran’s authorities defiant as US eyes squeezed Chinese oil exports - Al Jazeera | Al Jazeera | Sun, 13 Dec 2026 15:59 |
 | geopolitics | Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC | CNBC | Sun, 13 Dec 2026 13:40 |
-| fx | US dollar hits record high in Iran as rial weakens amid renewed regional conflict - Euronews | Euronews | Sat, 18 Jul 2026 07:00 |
-| bourse | TEDPIX climbs 8,400 points on Wednesday - Tehran Times | Tehran Times | Wed, 30 Jun 2021 07:00 |
-| oil | سقوط ۶ درصدی قیمت نفت؛ امید به پایان جنگ ایران بازار را عقب راند - انرژی پرس | انرژی پرس | Sun, 13 Dec 2026 10:29 |
-| macro_monetary | مسابقه بانک‌ها برای پرداخت سود ۳۳ درصدی به بیمه‌ها؛ بانک مرکزی کجاست؟ - vista.ir | vista.ir | Sun, 13 Dec 2026 14:02 |
-| macro_monetary | مهار تورم و تأمین مالی تولید؛ دو محور سیاست پولی بانک مرکزی/مهر - خبرپو | خبرپو | Sun, 13 Dec 2026 07:03 |
-| macro_monetary | بن‌بست کنترل مقداری؛ چرا بانک مرکزی باید به نرخ بهره بازگردد/تسنیم - خبرپو | خبرپو | Sun, 13 Dec 2026 08:54 |
-| macro_monetary | همتی دست به تغییرات پولی زد؛ برنامه جدید بانک مرکزی چیست؟ - بنکر | بنکر | Fri, 11 Dec 2026 06:52 |
-| macro_monetary | نرخ سود سپرده بانکی در برابر تورم کم آورد │ نگهداری پول در بانک هنوز صرفه اقتصادی دارد؟ - نبض قیمت | نبض قیمت | Sun, 13 Dec 2026 11:56 |
-| macro_monetary | تقویم اقتصادی بازار جهانی در هفته آینده؛ سه بانک مرکزی مهم در مسیر افزایش نرخ بهره - vista.ir | vista.ir | Sun, 13 Dec 2026 13:31 |
-| macro_monetary | اضافه‌برداشت بانک‌ها، اثر سیاست‌های پولی را خنثی می‌کند - ایبِنا | ایبِنا | Sun, 13 Dec 2026 11:39 |
-| macro_monetary | اقتصاد اروپا زیر فشار تورم و سیاست پولی │ آیا افزایش نرخ بهره می‌تواند موج تازه گرانی را مهار کند؟ - نبض قیمت | نبض قیمت | Sun, 13 Dec 2026 16:59 |
-| macro_monetary | اتفاق تازه در شبکه بانکی / نرخ‌ها دوباره تغییر مسیر دادند + جدول - اقتصاد آنلاین | اقتصاد آنلاین | Sun, 13 Dec 2026 10:19 |
-| macro_monetary | واکاوی افزایش نرخ ارز و تورم از منظر کارشناسی - بانک مردم | بانک مردم | Sun, 13 Dec 2026 12:11 |
-| macro_monetary | مهار تورم نباید به قیمت قفل‌شدن تأمین مالی بنگاه‌ها تمام شود - Tasnim | Tasnim | Sun, 13 Dec 2026 06:24 |
-| macro_monetary | بانک مرکزی صفر شدن اضافه‌برداشت بانک‌ها را هدف گرفت؛ اثر آن بر تورم چیست؟ - www.tgju.org | www.tgju.org | Sun, 13 Dec 2026 18:15 |
-| oil | Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs | Goldman Sachs | Wed, 18 Nov 2026 08:00 |
-| oil | Oil Prices Rebound Amid Persistent Middle East Supply Risks - WSJ | WSJ | Mon, 12 Oct 2026 07:00 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-13 19:36 UTC | 38 new | 2500 total
+NEWS_DIGEST | 2026-12-13 23:15 UTC | 17 new | 2500 total

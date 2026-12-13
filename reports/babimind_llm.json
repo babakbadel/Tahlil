@@ -3,30 +3,9 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "report_type": "babiMind_final_report",
-    "generated_at_utc": "2026-12-13T19:36:45Z",
-    "evidence_base": [
-      "reports/babimind_pipeline.json",
-      "reports/babimind_graph.json",
-      "reports/babimind_memory_context.json",
-      "reports/babimind_source_health.json",
-      "reports/babimind_factor_coverage.json",
-      "reports/babimind_signal_weights.json",
-      "reports/babimind_model_stage_status.json",
-      "data/raw/kamandar_indices.json",
-      "data/raw/kamandar_market_report.json",
-      "data/raw/kamandar_stocks.json",
-      "data/raw/kamandar_options.json",
-      "data/raw/option_market_watch_snapshot.json",
-      "data/raw/brs_options_snapshot.json",
-      "data/raw/options_babimind_ranked.json",
-      "data/raw/options_babimind_scenario_ranked.json",
-      "data/raw/options_babimind_risk_adjusted.json",
-      "data/raw/tse_option_snapshot.json",
-      "data/raw/finpy_tse_snapshot.json",
-      "artifacts/babimind_daily_economic_news.json",
-      "artifacts/babimind_pezeshkian_news.json",
-      "memory/news-daily-latest.md"
-    ]
+    "model": "BabiMind",
+    "pipeline_version": "1.7",
+    "generated_at": "2026-12-13T23:15:16.837283+00:00",
+    "note": "Decision support only. Missing data is not zero. Observed / Inference / Scenario / Decision are separated."
   }
 }
