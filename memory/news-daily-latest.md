@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-14 01:03 UTC
+# Daily Economic News Digest — 2026-12-14 21:37 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **9** · Total stored: **2500**
+> New items this run: **69** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| oil | Brent crude slips as G7 oil reserve release eases supply concerns - Anadolu Ajansı | Anadolu Ajansı | Mon, 05 Oct 2026 07:00 |
-| oil | Oil prices fall as fears of wider war ease - Hürriyet Daily News | Hürriyet Daily News | Sun, 13 Dec 2026 04:13 |
-| oil | Oil Prices Today: Brent Crude Steadies After Slumping To $85 A Barrel As Oversupply Concerns Weigh On Market - شبكة تواص | شبكة تواصل الإخبارية | Mon, 14 Dec 2026 00:56 |
-| geopolitics | Trump Weighs New Iran Strikes As Another Oil Tanker Is Hit In Strait Of Hormuz - AOL.com | AOL.com | Sun, 13 Dec 2026 02:18 |
-| bourse | US-Israel-Iran War Latest News: Why is Iran’s Stock Market Rising Despite Rial Collapse, US Oil Blockade and 73.6% Infla | The Sunday Guardian | Wed, 14 Oct 2026 07:00 |
-| oil | اتفاقات واشنگتن و تل‌آویو بازار نفت را تکان داد / برنت به زیر ۹۰ دلار رسید - vista.ir | vista.ir | Fri, 11 Dec 2026 07:46 |
-| oil | قیمت نفت در بازار جهانی سقوط کرد │ چرا با وجود تنش‌ها، افت تقاضا و چشم‌انداز عرضه نفت را پایین کشید؟ - نبض قیمت | نبض قیمت | Sun, 13 Dec 2026 18:49 |
-| macro_monetary | تازه‌ترین آمار از سود بین‌بانکی - افکارنیوز | افکارنیوز | Sun, 13 Dec 2026 10:07 |
-| macro_monetary | تازه‌ترین آمار از سود بین‌بانکی - vista.ir | vista.ir | Sun, 13 Dec 2026 22:27 |
-| macro_monetary | Paying at the Pump: A Timeline of US Gas Prices - History.com | History.com | Wed, 13 May 2026 07:00 |
-| macro_monetary | Spain sets out $5.8 billion support package to counter Iran war's impact - Reuters | Reuters | Fri, 20 Mar 2026 07:00 |
-| oil | Oil prices fall to lowest level in months on Middle East optimism - Crypto Briefing | Crypto Briefing | Fri, 11 Dec 2026 14:36 |
-| oil | Brent and WTI Crude Oil Price Extend Decline on Iraq's Record Supply and Middle East De-escalation Hopes - FXLeaders | FXLeaders | Sun, 13 Dec 2026 23:11 |
-| oil | Oil price forecast: could Brent fall into the $70s despite the Iran conflict? - Invezz | Invezz | Thu, 10 Dec 2026 07:19 |
-| oil | Oil falls after US House vote to curb Iran war, Netanyahu ouster - Yahoo Finance | Yahoo Finance | Fri, 11 Dec 2026 09:58 |
-| oil | Brent Last Day Financial Futures - CME Group | CME Group | Sat, 12 Dec 2026 16:49 |
-| oil | The difference between the "paper" price of Brent crude and what refiners pay for it - Marketplace.org | Marketplace.org | Tue, 22 Sep 2026 07:00 |
-| geopolitics | Iran Threatens To Choke Gulf's Oil Lifeline; US Scrambles To Shield UAE's Strategic Escape Route - The Times of India | The Times of India | Sun, 13 Dec 2026 08:06 |
-| geopolitics | US-Iran blockade: How risky is the Strait of Hormuz? Gulf shipping threat levels revealed - Gulf News | Gulf News | Sun, 13 Dec 2026 16:37 |
-| geopolitics | U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC | CNBC | Sun, 13 Dec 2026 13:40 |
-| bourse | Tehran Stock Exchange: The end of an illusion - Al-Monitor | Al-Monitor | Fri, 19 Mar 2021 13:57 |
-| oil | قیمت نفت برنت امروز 1405/09/20 - سیگنال | سیگنال | Fri, 11 Dec 2026 08:00 |
-| macro_monetary | بازگشت دلار از کف قیمتی - vista.ir | vista.ir | Sun, 13 Dec 2026 20:46 |
-| macro_monetary | اضافه‌برداشت بانک‌ها به خط پایان می‌رسد؟ │ تصمیم تازه بانک مرکزی چه تغییری در انضباط پولی و تأمین نقدینگی ایجاد می‌کند؟  | نبض قیمت | Sun, 13 Dec 2026 19:00 |
-| macro_monetary | بانک مرکزی دو هدف را هم‌زمان دنبال می‌کند؛ مهار تورم و تأمین مالی تولید - https://purson.ir/ | https://purson.ir/ | Sun, 13 Dec 2026 07:25 |
-| bourse | Peru arrests more than 50 in anti-drug bust at Colombian border - Tabnak | Tabnak | Tue, 17 Jul 2018 07:00 |
-| macro_monetary | After 60 Days at War With Iran, See Where Gas Prices Have Risen the Most - U.S. News & World Report | U.S. News & World Report | Fri, 01 May 2026 07:00 |
-| oil | US markets point higher as oil prices tumble after power shift in Israel - Naharnet | Naharnet | Fri, 11 Dec 2026 13:37 |
-| oil | Oil prices face further pressure as global supply surplus outweighs geopolitical risks: Analysts - Moneycontrol.com | Moneycontrol.com | Sun, 13 Dec 2026 12:33 |
-| oil | Crude Oil Prices Bearish Amid Supply Surplus & Geopolitical Risks - Rediff MoneyWiz | Rediff MoneyWiz | Sun, 13 Dec 2026 12:24 |
-| oil | China fuels surge in Russian oil price to fund Putin’s war machine - The Telegraph | The Telegraph | Sun, 13 Dec 2026 09:00 |
-| oil | China's oil demand slowdown could reshape global crude prices, supply and major oil exporters / World News - Hindustan T | Hindustan Times | Sun, 13 Dec 2026 13:31 |
-| oil | Oil Prices Retreat, Brent Posts Second Weekly Loss At $84.97 - MarketForces Africa | MarketForces Africa | Sun, 13 Dec 2026 12:50 |
-| oil | Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks - Bloomberg.com | Bloomberg.com | Fri, 11 Dec 2026 20:16 |
-| oil | Brent and WTI crude prices poised for biggest one-day drop since early November - Crypto Briefing | Crypto Briefing | Sun, 13 Dec 2026 01:40 |
-| oil | Crude oil prices may remain under pressure as supply surplus concerns outweigh geopolitical risks - The Times of India | The Times of India | Sun, 13 Dec 2026 14:02 |
-| oil | Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50 - Benzinga | Benzinga | Sun, 13 Dec 2026 17:15 |
-| oil | Crude Oil Futures - CME Group | CME Group | Fri, 11 Dec 2026 22:39 |
-| oil | Brent crude oil price on Dec 14, 2026 at 5:00 PM EST - Robinhood | Robinhood | Sun, 13 Dec 2026 16:02 |
-| oil | China and Europe Lead a Global Push for Electrification - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sat, 12 Dec 2026 20:00 |
+| macro_monetary | For Israeli consumers, Iran war will likely fuel price hikes well beyond the pump - The Times of Israel | The Times of Israel | Tue, 17 Mar 2026 07:00 |
+| oil | Middle East War Fears Ease as Brent Crude Rebounds Above $85 in Asian Trading - BigGo Finance | BigGo Finance | Mon, 14 Dec 2026 02:05 |
+| oil | Brent tops $106 after deadly Saudi airport attack, Ukraine says Russia violated energy ceasefire - CNBC | CNBC | Sun, 11 Oct 2026 07:00 |
+| oil | Brent Supply Surplus Weighs on Prices. Forecast as of 14.12.2026 - LiteFinance | LiteFinance | Mon, 14 Dec 2026 10:22 |
+| oil | Oil price today: OPEC cuts 2026 demand growth view as Saudi output falls - Invezz | Invezz | Mon, 14 Dec 2026 14:55 |
+| oil | Oil prices rebound after reports of Houthi attacks on Saudi Arabia - Crypto Briefing | Crypto Briefing | Mon, 14 Dec 2026 06:06 |
+| oil | Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns / Hindustan Times - Hindusta | Hindustan Times | Mon, 14 Dec 2026 10:24 |
+| oil | Türkiye's crude oil and petroleum product imports fall 3.7% in October - Anadolu Ajansı | Anadolu Ajansı | Mon, 14 Dec 2026 08:12 |
+| oil | Crude Oil Prices Today: Brent Rises 0.8% to $85.5 - HDFC Sky | HDFC Sky | Mon, 14 Dec 2026 04:22 |
+| oil | Crude Oil Prices Rise on Hormuz Mine Risk, 14 Dec 2026 - CMB News | CMB News | Mon, 14 Dec 2026 11:12 |
+| oil | Brent Crude Oil Price Falls Below $91 Today; 5 Factors Keeping Global Oil Prices Under Pressure - Kotak Neo | Kotak Neo | Wed, 09 Dec 2026 05:03 |
+| oil | Oil Price Today (December 14): Brent crude rises above $85 after 4-month lows as traders weigh attack worr - The Economi | The Economic Times | Mon, 14 Dec 2026 02:16 |
+| oil | Crude Oil Prices Fall Globally, 14 Dec 2026 - CMB News | CMB News | Mon, 14 Dec 2026 07:46 |
+| oil | Brent Crude Oil Rises After Reaching Our Price Target – Analysis –14-12-2026 - Economies.com | Economies.com | Mon, 14 Dec 2026 03:24 |
+| oil | Brent Crude Oil Holds Above $85 as Iran De-Escalation Hopes Cushion Post-Selloff Slide - APAC Media | APAC Media | Mon, 14 Dec 2026 15:29 |
+| oil | Brent crude plunges 6% as easing geopolitical tensions offer relief for Australian inflation - Yahoo Finance Australia | Yahoo Finance Australia | Sun, 13 Dec 2026 23:48 |
+| oil | Oil prices slump 6% to lowest since August on easing Iran war concerns - Business Standard | Business Standard | Sun, 13 Dec 2026 03:48 |
+| oil | Oil prices rise as Houthi threats revive Middle East supply concerns - Anadolu Ajansı | Anadolu Ajansı | Mon, 14 Dec 2026 08:06 |
+| oil | Crude oil prices dip 6%, hit lowest levels since August on hopes of de-escalation. Where are prices headed - The Economi | The Economic Times | Sat, 12 Dec 2026 04:42 |
+| oil | Oil Prices Today: Brent Crude Steadies After Slumping To $85 A Barrel As Oversupply Concerns Weigh On Market - NDTV Prof | NDTV Profit | Mon, 14 Dec 2026 00:47 |
+| oil | Can you guess how oil, gold and the dollar moved in 2026? - Al Jazeera | Al Jazeera | Mon, 14 Dec 2026 08:46 |
+| oil | Oil Price Today: Brent $85.71 as US Denies Iran Mine Claims - FinanceFeeds | FinanceFeeds | Sat, 12 Dec 2026 06:50 |
+| oil | Brent crude oil price has formed a rare pattern pointing to a crash to $23 in 2027 - Invezz | Invezz | Mon, 14 Dec 2026 04:55 |
+| oil | WTI Crude Oil Faces $80 Retest Raises Short Risk - FXEmpire | FXEmpire | Mon, 14 Dec 2026 13:56 |
+| oil | Visualized: Total Returns of WTI vs. Brent Since 2020 - Visual Capitalist | Visual Capitalist | Mon, 14 Dec 2026 16:55 |
+| oil | Oil Prices Rebound From Four-Month Lows as Renewed Middle East Attacks Raise Global Supply Concerns - EnergyNow.com | EnergyNow.com | Mon, 14 Dec 2026 11:29 |
+| oil | Oil edges higher from 4-month lows on worries about Middle East supply - Reuters | Reuters | Mon, 14 Dec 2026 18:22 |
+| oil | Brent crude oil price on Dec 15, 2026 at 5:00 PM EST - Robinhood | Robinhood | Mon, 14 Dec 2026 12:42 |
+| oil | Current price of oil as of December 14, 2026 - Fortune | Fortune | Mon, 14 Dec 2026 14:17 |
+| oil | Germany's Renewable Energy Boom Enters a Critical New Phase - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 13 Dec 2026 16:00 |
+| oil | Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 13 Dec 2026 22:00 |
+| oil | Crude oil price today: Brent trades near $85 per barrel; what's the outlook - The Times of India | The Times of India | Mon, 14 Dec 2026 01:44 |
+| oil | Europe's Energy Crisis Forces a Return to Fossil Fuels - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 14 Dec 2026 00:00 |
+| geopolitics | When Oil Becomes a Weapon: The Strait of Hormuz, the Blockade, and the Economic Cost of War for Iraq and the Gul - مركز  | مركز الروابط للدراسات الاستراتيجية والسياسية | Sun, 13 Dec 2026 14:17 |
+| geopolitics | Oil prices near 4-month low as glut concerns outweigh Hormuz - Transport Topics | Transport Topics | Mon, 14 Dec 2026 13:08 |
+| geopolitics | Cross-Gulf Smuggling Continues Despite the War - The Maritime Executive | The Maritime Executive | Sun, 13 Dec 2026 19:55 |
+| geopolitics | Iran dares Trump as oil exports dry up and domestic economy buckles - The Economic Times | The Economic Times | Mon, 14 Dec 2026 14:34 |
+| geopolitics | US naval blockade pushes Iran’s economy to the brink; Joey Jones breaks it down - Fox News | Fox News | Sun, 13 Dec 2026 23:01 |
+| geopolitics | Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 14 Dec 2026 18:00 |
+| geopolitics | Iran's regime remains economically resilient despite oil export collapse - The Jerusalem Post | The Jerusalem Post | Mon, 14 Dec 2026 19:44 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-14 01:03 UTC | 9 new | 2500 total
+NEWS_DIGEST | 2026-12-14 21:37 UTC | 69 new | 2500 total
