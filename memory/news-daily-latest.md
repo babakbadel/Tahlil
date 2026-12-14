@@ -1,10 +1,19 @@
-# Daily Economic News Digest — 2026-12-13 23:15 UTC
+# Daily Economic News Digest — 2026-12-14 01:03 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **17** · Total stored: **2500**
+> New items this run: **9** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Brent crude slips as G7 oil reserve release eases supply concerns - Anadolu Ajansı | Anadolu Ajansı | Mon, 05 Oct 2026 07:00 |
+| oil | Oil prices fall as fears of wider war ease - Hürriyet Daily News | Hürriyet Daily News | Sun, 13 Dec 2026 04:13 |
+| oil | Oil Prices Today: Brent Crude Steadies After Slumping To $85 A Barrel As Oversupply Concerns Weigh On Market - شبكة تواص | شبكة تواصل الإخبارية | Mon, 14 Dec 2026 00:56 |
+| geopolitics | Trump Weighs New Iran Strikes As Another Oil Tanker Is Hit In Strait Of Hormuz - AOL.com | AOL.com | Sun, 13 Dec 2026 02:18 |
+| bourse | US-Israel-Iran War Latest News: Why is Iran’s Stock Market Rising Despite Rial Collapse, US Oil Blockade and 73.6% Infla | The Sunday Guardian | Wed, 14 Oct 2026 07:00 |
+| oil | اتفاقات واشنگتن و تل‌آویو بازار نفت را تکان داد / برنت به زیر ۹۰ دلار رسید - vista.ir | vista.ir | Fri, 11 Dec 2026 07:46 |
+| oil | قیمت نفت در بازار جهانی سقوط کرد │ چرا با وجود تنش‌ها، افت تقاضا و چشم‌انداز عرضه نفت را پایین کشید؟ - نبض قیمت | نبض قیمت | Sun, 13 Dec 2026 18:49 |
+| macro_monetary | تازه‌ترین آمار از سود بین‌بانکی - افکارنیوز | افکارنیوز | Sun, 13 Dec 2026 10:07 |
+| macro_monetary | تازه‌ترین آمار از سود بین‌بانکی - vista.ir | vista.ir | Sun, 13 Dec 2026 22:27 |
 | macro_monetary | Paying at the Pump: A Timeline of US Gas Prices - History.com | History.com | Wed, 13 May 2026 07:00 |
 | macro_monetary | Spain sets out $5.8 billion support package to counter Iran war's impact - Reuters | Reuters | Fri, 20 Mar 2026 07:00 |
 | oil | Oil prices fall to lowest level in months on Middle East optimism - Crypto Briefing | Crypto Briefing | Fri, 11 Dec 2026 14:36 |
@@ -36,19 +45,10 @@
 | oil | Crude Oil Futures - CME Group | CME Group | Fri, 11 Dec 2026 22:39 |
 | oil | Brent crude oil price on Dec 14, 2026 at 5:00 PM EST - Robinhood | Robinhood | Sun, 13 Dec 2026 16:02 |
 | oil | China and Europe Lead a Global Push for Electrification - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sat, 12 Dec 2026 20:00 |
-| oil | Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 13 Dec 2026 00:00 |
-| geopolitics | Strait of Hormuz Blockade / China Iran Oil Exports / Scott Bessent Statement - Aaj News - Aaj TV | Aaj TV | Sat, 12 Dec 2026 20:02 |
-| geopolitics | Iran announces a fourth day of nationwide shutdowns as fuel shortages, illness and economic pressure mount - Internation | International Business Times | Fri, 11 Dec 2026 12:42 |
-| geopolitics | Iran war, conflicting strategies risk fracturing Saudi-Russia oil pact - The Arab Weekly | The Arab Weekly | Fri, 11 Dec 2026 10:45 |
-| geopolitics | Iran says three tankers struck mines, caught fire in Strait of Hormuz - Al Arabiya English | Al Arabiya English | Sun, 13 Dec 2026 09:06 |
-| geopolitics | Supertanker with 2m-barrel oil explodes in Hormuz - Dawn | Dawn | Sat, 12 Dec 2026 23:40 |
-| geopolitics | War and US blockade batter Iran's trade with major partners - Iran International | Iran International | Sat, 12 Dec 2026 18:32 |
-| geopolitics | Iran’s authorities defiant as US eyes squeezed Chinese oil exports - Al Jazeera | Al Jazeera | Sun, 13 Dec 2026 15:59 |
-| geopolitics | Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC | CNBC | Sun, 13 Dec 2026 13:40 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-13 23:15 UTC | 17 new | 2500 total
+NEWS_DIGEST | 2026-12-14 01:03 UTC | 9 new | 2500 total

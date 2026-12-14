@@ -3,9 +3,10 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "model": "BabiMind",
+    "report_type": "babiMind_market_decision",
+    "generated_at_utc": "2026-12-14T01:03:00Z",
+    "model": "BabiMind Web Research & Decision Agent",
     "pipeline_version": "1.7",
-    "generated_at": "2026-12-13T23:15:16.837283+00:00",
-    "note": "Decision support only. Missing data is not zero. Observed / Inference / Scenario / Decision are separated."
+    "data_freshness_note": "Repository snapshot as of 2026-12-14T01:03 UTC. Several primary sources (TSETMC price history, Codal, CBI, SCI) timed out or unavailable; Kamandar secondary market data is current. Missing data is treated as missing, not zero."
   }
 }

@@ -1,22 +1,21 @@
 {
   "factor_count": 500,
   "counts": {
-    "Available": 285,
-    "Partial": 215,
+    "Available": 249,
+    "Partial": 179,
     "Stale": 0,
-    "Unavailable": 0,
+    "Unavailable": 72,
     "Error": 0
   },
-  "covered": 500,
-  "coverage_percent": 100.0,
-  "healthy_source_count": 180,
+  "covered": 428,
+  "coverage_percent": 85.6,
+  "healthy_source_count": 178,
   "records": [
     {
       "factor_id": "F001",
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -28,29 +27,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F002",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F003",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -63,30 +59,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F004",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F005",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -95,7 +88,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F006",
@@ -153,7 +146,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -171,7 +163,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F009",
@@ -315,7 +307,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -327,29 +318,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F016",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F017",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -362,30 +350,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F018",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F019",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -394,7 +379,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F020",
@@ -452,7 +437,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -470,7 +454,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F023",
@@ -614,7 +598,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -626,29 +609,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F030",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F031",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -661,30 +641,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F032",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F033",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -693,7 +670,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F034",
@@ -751,7 +728,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -769,7 +745,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F037",
@@ -913,7 +889,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -925,29 +900,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F044",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F045",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -960,30 +932,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F046",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F047",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -992,7 +961,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F048",
@@ -1050,7 +1019,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -1068,7 +1036,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F051",
@@ -1212,7 +1180,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -1224,29 +1191,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F058",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F059",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -1259,30 +1223,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F060",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F061",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -1291,7 +1252,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F062",
@@ -1349,7 +1310,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -1367,7 +1327,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F065",
@@ -1511,7 +1471,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -1523,29 +1482,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F072",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F073",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -1558,30 +1514,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F074",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F075",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -1590,7 +1543,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F076",
@@ -1648,7 +1601,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -1666,7 +1618,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F079",
@@ -1810,7 +1762,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -1822,29 +1773,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F086",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F087",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -1857,30 +1805,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F088",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F089",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -1889,7 +1834,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F090",
@@ -1947,7 +1892,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -1965,7 +1909,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F093",
@@ -2109,7 +2053,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -2121,29 +2064,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F100",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F101",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -2156,30 +2096,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F102",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F103",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -2188,7 +2125,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F104",
@@ -2246,7 +2183,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -2264,7 +2200,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F107",
@@ -2408,7 +2344,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -2420,29 +2355,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F114",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F115",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -2455,30 +2387,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F116",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F117",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -2487,7 +2416,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F118",
@@ -2545,7 +2474,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -2563,7 +2491,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F121",
@@ -2707,7 +2635,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -2719,29 +2646,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F128",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F129",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -2754,30 +2678,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F130",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F131",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -2786,7 +2707,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F132",
@@ -2844,7 +2765,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -2862,7 +2782,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F135",
@@ -3006,7 +2926,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -3018,29 +2937,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F142",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F143",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -3053,30 +2969,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F144",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F145",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -3085,7 +2998,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F146",
@@ -3143,7 +3056,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -3161,7 +3073,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F149",
@@ -3305,7 +3217,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -3317,29 +3228,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F156",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F157",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -3352,30 +3260,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F158",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F159",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -3384,7 +3289,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F160",
@@ -3442,7 +3347,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -3460,7 +3364,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F163",
@@ -3604,7 +3508,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -3616,29 +3519,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F170",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F171",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -3651,30 +3551,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F172",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F173",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -3683,7 +3580,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F174",
@@ -3741,7 +3638,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -3759,7 +3655,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F177",
@@ -3903,7 +3799,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -3915,29 +3810,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F184",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F185",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -3950,30 +3842,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F186",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F187",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -3982,7 +3871,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F188",
@@ -4040,7 +3929,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -4058,7 +3946,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F191",
@@ -4202,7 +4090,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -4214,29 +4101,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F198",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F199",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -4249,30 +4133,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F200",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F201",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -4281,7 +4162,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F202",
@@ -4339,7 +4220,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -4357,7 +4237,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F205",
@@ -4501,7 +4381,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -4513,29 +4392,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F212",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F213",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -4548,30 +4424,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F214",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F215",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -4580,7 +4453,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F216",
@@ -4638,7 +4511,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -4656,7 +4528,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F219",
@@ -4800,7 +4672,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -4812,29 +4683,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F226",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F227",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -4847,30 +4715,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F228",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F229",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -4879,7 +4744,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F230",
@@ -4937,7 +4802,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -4955,7 +4819,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F233",
@@ -5099,7 +4963,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -5111,29 +4974,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F240",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F241",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -5146,30 +5006,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F242",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F243",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -5178,7 +5035,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F244",
@@ -5236,7 +5093,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -5254,7 +5110,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F247",
@@ -5398,7 +5254,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -5410,29 +5265,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F254",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F255",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -5445,30 +5297,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F256",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F257",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -5477,7 +5326,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F258",
@@ -5535,7 +5384,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -5553,7 +5401,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F261",
@@ -5697,7 +5545,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -5709,29 +5556,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F268",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F269",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -5744,30 +5588,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F270",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F271",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -5776,7 +5617,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F272",
@@ -5834,7 +5675,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -5852,7 +5692,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F275",
@@ -5996,7 +5836,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -6008,29 +5847,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F282",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F283",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -6043,30 +5879,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F284",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F285",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -6075,7 +5908,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F286",
@@ -6133,7 +5966,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -6151,7 +5983,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F289",
@@ -6295,7 +6127,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -6307,29 +6138,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F296",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F297",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -6342,30 +6170,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F298",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F299",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -6374,7 +6199,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F300",
@@ -6432,7 +6257,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -6450,7 +6274,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F303",
@@ -6594,7 +6418,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -6606,29 +6429,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F310",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F311",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -6641,30 +6461,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F312",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F313",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -6673,7 +6490,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F314",
@@ -6731,7 +6548,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -6749,7 +6565,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F317",
@@ -6893,7 +6709,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -6905,29 +6720,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F324",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F325",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -6940,30 +6752,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F326",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F327",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -6972,7 +6781,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F328",
@@ -7030,7 +6839,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -7048,7 +6856,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F331",
@@ -7192,7 +7000,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -7204,29 +7011,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F338",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F339",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -7239,30 +7043,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F340",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F341",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -7271,7 +7072,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F342",
@@ -7329,7 +7130,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -7347,7 +7147,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F345",
@@ -7491,7 +7291,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -7503,29 +7302,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F352",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F353",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -7538,30 +7334,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F354",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F355",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -7570,7 +7363,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F356",
@@ -7628,7 +7421,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -7646,7 +7438,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F359",
@@ -7790,7 +7582,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -7802,29 +7593,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F366",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F367",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -7837,30 +7625,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F368",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F369",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -7869,7 +7654,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F370",
@@ -7927,7 +7712,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -7945,7 +7729,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F373",
@@ -8089,7 +7873,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -8101,29 +7884,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F380",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F381",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -8136,30 +7916,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F382",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F383",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -8168,7 +7945,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F384",
@@ -8226,7 +8003,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -8244,7 +8020,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F387",
@@ -8388,7 +8164,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -8400,29 +8175,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F394",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F395",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -8435,30 +8207,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F396",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F397",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -8467,7 +8236,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F398",
@@ -8525,7 +8294,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -8543,7 +8311,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F401",
@@ -8687,7 +8455,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -8699,29 +8466,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F408",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F409",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -8734,30 +8498,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F410",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F411",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -8766,7 +8527,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F412",
@@ -8824,7 +8585,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -8842,7 +8602,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F415",
@@ -8986,7 +8746,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -8998,29 +8757,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F422",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F423",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -9033,30 +8789,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F424",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F425",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -9065,7 +8818,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F426",
@@ -9123,7 +8876,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -9141,7 +8893,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F429",
@@ -9285,7 +9037,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -9297,29 +9048,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F436",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F437",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -9332,30 +9080,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F438",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F439",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -9364,7 +9109,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F440",
@@ -9422,7 +9167,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -9440,7 +9184,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F443",
@@ -9584,7 +9328,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -9596,29 +9339,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F450",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F451",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -9631,30 +9371,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F452",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F453",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -9663,7 +9400,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F454",
@@ -9721,7 +9458,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -9739,7 +9475,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F457",
@@ -9883,7 +9619,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -9895,29 +9630,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F464",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F465",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -9930,30 +9662,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F466",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F467",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -9962,7 +9691,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F468",
@@ -10020,7 +9749,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -10038,7 +9766,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F471",
@@ -10182,7 +9910,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -10194,29 +9921,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F478",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F479",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -10229,30 +9953,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F480",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F481",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -10261,7 +9982,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F482",
@@ -10319,7 +10040,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -10337,7 +10057,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F485",
@@ -10481,7 +10201,6 @@
       "group": "macro",
       "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "FRED"
       ],
       "candidate_sources": [
@@ -10493,29 +10212,26 @@
         "OECD",
         "FRED"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F492",
       "group": "inflation",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "World Bank",
         "IMF"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F493",
       "group": "fx_regime",
-      "status": "Available",
+      "status": "Partial",
       "healthy_sources": [
-        "Central Bank of Iran",
         "Donya-e-Eqtesad",
         "IRNA"
       ],
@@ -10528,30 +10244,27 @@
         "Donya-e-Eqtesad",
         "IRNA"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "factor_id": "F494",
       "group": "liquidity",
-      "status": "Partial",
-      "healthy_sources": [
-        "Central Bank of Iran"
-      ],
+      "status": "Unavailable",
+      "healthy_sources": [],
       "candidate_sources": [
         "Central Bank of Iran",
         "Statistical Center of Iran",
         "IMF",
         "BIS"
       ],
-      "source_count": 1
+      "source_count": 0
     },
     {
       "factor_id": "F495",
       "group": "fiscal_stress",
       "status": "Partial",
       "healthy_sources": [
-        "Ministry of Economic Affairs and Finance",
-        "Central Bank of Iran"
+        "Ministry of Economic Affairs and Finance"
       ],
       "candidate_sources": [
         "Ministry of Economic Affairs and Finance",
@@ -10560,7 +10273,7 @@
         "IMF",
         "World Bank"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "factor_id": "F496",
@@ -10618,7 +10331,6 @@
       "healthy_sources": [
         "US Treasury OFAC",
         "UN Security Council",
-        "European Commission",
         "UK FCDO",
         "CSIS"
       ],
@@ -10636,7 +10348,7 @@
         "ICG",
         "CSIS"
       ],
-      "source_count": 5
+      "source_count": 4
     },
     {
       "factor_id": "F499",
