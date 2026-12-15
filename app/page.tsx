@@ -94,7 +94,7 @@ export default function App(){
   return <main className="wrap" dir="rtl">
     <header className="hero">
       <div>
-        <div className="eyebrow">BABIMIND • KAMANDAR INTELLIGENCE</div>
+        <div className="eyebrow">BABIMIND • KAMANDAR INTELLIGENCE</div><a href="/bourse" style={{color:"#2dd4bf",display:"inline-block",marginTop:8}}>رصدخانه گرافیکی بورس ↗</a>
         <h1 className="title">داشبورد کامل داده‌های کماندار</h1>
         <div className="muted">داده خام ریپو Tahlil → استخراج → دسته‌بندی → شواهد قابل ردیابی</div>
       </div>
