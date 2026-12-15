@@ -1,10 +1,17 @@
-# Daily Economic News Digest — 2026-12-15 04:15 UTC
+# Daily Economic News Digest — 2026-12-15 06:46 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **47** · Total stored: **2500**
+> New items this run: **7** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| pezeshkian | Why Does Pezeshkian Keep Telling Iranians How Bad Things Are? - National Council of Resistance of Iran - NCRI | National Council of Resistance of Iran - NCRI | Sat, 21 Nov 2026 08:00 |
+| bourse | Iranian Capital Market Annual Conference 2026 - ISNA News Agency | ISNA News Agency | Sat, 21 Nov 2026 08:00 |
+| oil | قیمت نفت برنت به 85 دلار و 74 سنت رسید - تسنیم - vista.ir | vista.ir | Mon, 14 Dec 2026 05:51 |
+| oil | قیمت نفت در سایه تهدید نفتکش‌ها؛ برنت ۸۵ دلار و ۹ سنت معامله/خبر جدید - خبرپو | خبرپو | Tue, 15 Dec 2026 05:38 |
+| oil | 🔴 کاهش بهای نفت به زیر ۸۵ دلار؛ بسنت: وابستگی جمهوری اسلامی به دسترسی به بازارهای جهانی، بیش از وابستگی بازارهای جهانی ب | صدای آمریکا | Sat, 12 Dec 2026 05:04 |
+| macro_monetary | آژیر قرمز تورم در دهلی‌نو به صدا در آمد - www.ibena.ir | www.ibena.ir | Tue, 15 Dec 2026 04:30 |
+| macro_monetary | افزایش سود بانکی ضرب تورم را می‌گیرد؟ - ایسنا | ایسنا | Tue, 15 Dec 2026 06:22 |
 | macro_monetary | Gas prices set record for highest number of days above $4 a gallon in a calendar year - ABC News - Breaking News, Latest | ABC News - Breaking News, Latest News and Videos | Wed, 14 Oct 2026 07:00 |
 | macro_monetary | Gas was pricier on this Election Day than any before it — up almost 40% to $4.15 a gallon since the Iran war began - For | Fortune | Fri, 06 Nov 2026 08:00 |
 | oil | Oil Price Today in the UAE: Brent Rebounds Above $85 After Hitting a Four-Month Low - Markets.com | Markets.com | Sun, 13 Dec 2026 16:02 |
@@ -38,17 +45,10 @@
 | geopolitics | Iran orders strikes on US ships in naval blockade - NewsNation | NewsNation | Tue, 15 Dec 2026 02:03 |
 | geopolitics | Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks - Al Jazeera | Al Jazeera | Tue, 15 Dec 2026 04:01 |
 | pezeshkian | Pezeshkian says Iran facing ‘silent economic war’ tougher than war with missiles - Moneycontrol.com | Moneycontrol.com | Sat, 21 Nov 2026 08:00 |
-| pezeshkian | Iran's winter of discontent: blackouts, soaring prices and fears of renewed unrest - Ynetnews | Ynetnews | Sun, 29 Nov 2026 08:00 |
-| fx | Iranian rial gains against dollar, Saudi riyal and Pakistani rupee - Daily Times | Daily Times | Fri, 20 Nov 2026 12:22 |
-| fx | Shafaq News..Iranian toman extends losses against US dollar - شفق نيوز | شفق نيوز | Sat, 28 Nov 2026 08:00 |
-| bourse | TEDPIX gains 1,800 points on Monday - Tehran Times | Tehran Times | Mon, 11 Oct 2021 07:00 |
-| bourse | Iran outlines capital market reforms to drive growth - Tehran Times | Tehran Times | Sat, 21 Nov 2026 08:00 |
-| oil | نفت از کف چهارماهه فاصله گرفت/ حملات خاورمیانه بازار انرژی را دوباره ملتهب کرد - vista.ir | vista.ir | Mon, 14 Dec 2026 12:02 |
-| oil | نفت برنت و نفت آمریکا در شروع معاملات │ قیمت جهانی انرژی امروز چقدر است و بازار نفت چه مسیری را دنبال می‌کند؟ - نبض قیمت | نبض قیمت | Mon, 14 Dec 2026 23:55 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-15 04:15 UTC | 47 new | 2500 total
+NEWS_DIGEST | 2026-12-15 06:46 UTC | 7 new | 2500 total

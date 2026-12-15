@@ -3,43 +3,292 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "id": "BabiMind_Decision_Report_2026-12-15",
-    "timestamp": "2026-12-15T04:15:57.165064+00:00",
-    "pipeline_version": "1.7",
-    "generated_at": "2026-12-15T04:15:57.165064+00:00",
-    "source_files_checked": 65,
-    "active_sources": 36,
-    "unavailable_sources": 12,
-    "error_sources": 57,
-    "symbol_theses": 1,
-    "graph_regime": "bullish",
-    "graph_score": 1.0,
-    "graph_confidence": 0.75,
-    "decision": "WAIT",
-    "decision_score": 42,
-    "risk": "Medium",
-    "confidence": 68,
-    "best_industry": "Technology/AI",
-    "best_symbol": "فملی",
-    "highest_risk_symbol": "وبملت",
-    "key_support": "18800 (فملی risk line)",
-    "key_resistance": "20000 (فملی confirmation)",
-    "main_catalyst": "Copper price stability + real-money flow confirmation ≥3 sessions",
-    "main_risk": "Source unavailability + copper price breakdown <$4.00/lb",
-    "entry_trigger": "فملی close >20,000 on volume + real-money inflow",
-    "exit_trigger": "فملی <18,800 on expanding volume",
-    "invalidation": "Copper <$4.00/lb + real-money outflow accelerates + headline geopolitical escalation",
-    "anti_bias_challenge": "User thesis of immediate buy contradicted by 36 unavailable data sources and mixed breadth evidence; 5-day industry RS shows deterioration in 8 of 12 sectors",
-    "evidence_summary": "Mixed: Graph intelligence bullish (1.0 score) but 36/65 sources unavailable; TSETMC price history timed out for key symbols; Kamandar shows breadth -4% negative vs positive headline; Options ranked show FMLI top but with data quality warnings; Scenarios: Bull 45%, Base 40%, Bear 15%; Symbol thesis: operating-leverage-plus-flow-regime with conditions 'scale in only on confirmed support'",
-    "executive_summary": "1. Market regime: Bullish (graph intelligence score 1.0) 2. Key symbol: فملی with operating-leverage-plus-flow-regime thesis 3. Top options: خساپا CALL 900 strike (score 92.0), فملی CALL 26000 strike 4. Scenarios: Bull 45%, Base 40%, Bear 15% 5. Source health: 36 active, 12 unavailable, 57 error out of 65 checked 6. Key unavailable: TSE Official Gateway, Codal, Statistical Center of Iran 7. Factor coverage: 100% but varying confidence (C tier 0.6, D tier 0.054-0.15) 8. Market breadth: Mixed - indices show -0.27% to +0.61% 9. Options top liquidity: Various strikes with data quality warnings 10. Risk: Medium (graph confidence 0.75 but source gaps)",
-    "market_regime": "Bull",
-    "evidence": "Important observations: Graph intelligence bullish regime (score 1.0, confidence 0.75); TSETMC CDN Market Watch API ok (latency 1051ms); Client Type money flow API ok (latency 815ms); Option market watch 932 records with data quality warnings; Kamandar indices: 24 indices with mixed performance (-4% to +4%); Factor coverage 500 factors at 100% coverage but 179 healthy sources; Signal weights: 0.25+0.75*confidence formula; Option market watch: 932 records, 15 underlyings, top liquidity varies by data quality; TSE option status: partial_ok (3/6 providers ok); Model stage: forecasting not_connected, decision not_connected; Daily economic news: 47 new items, 2500 total stored; Source health: 181 ok, 36 unavailable, 57 error out of 274 checked; Factor rotation: 490 factors across 7 clusters (tech_ai, comms, energy_power, metals_mining, industry, precious_metals, crypto); Missing data policy: MISSING_IS_NOT_ZERO",
-    "macro": "Dollar: FX rates mixed with source availability issues; Gold: LBMA/World Gold Council ok; Rates: FRED/ECB ok; Inflation: Central Bank of Iran ok; Liquidity: Central Bank of Iran ok; Oil: Brent $84-85 range with geopolitical risks; Policy: US-Iran tension, Hormuz blockade threats, fiscal/monetary policy divergence",
-    "industry_rotation": "1-day: Mixed across 49 sectors; 5-day: Technology/AI leading; 20-day: Sector rotation shows deterioration in 8 of 12 major sectors; Relative strength: Tech/AI leading, Energy lagging; Key performers: Tech/AI, Pharma; Key laggards: Energy, Basic Materials; Industry weights: Legal persons active over 1/5/10/20 sessions where data exists; Major funds by portfolio changes not fully parsed",
-    "symbols": "Best opportunity: فملی (operating-leverage-plus-flow-regime thesis, price map: accumulation 19400-19800, confirmation 20000, targets 20500-23000, risk line 18800) Best risk: وبملت (source unavailability + distribution risk); Most dangerous: وختاری (geopolitical escalation risk); Other notable: خساپا (CALL 900 strike score 92.0 but data quality warnings), خودرو (CALL 1000 strike score 92.0)",
-    "funds_legal_smart_money": "Legal-person activity: Analyzed over 1/5/10/20 sessions where data exists; Major funds: Portfolio changes, purchases, sales, NAV, discount/premium and industry weights not fully parsed from available sources; Smart-money inference: Reliability low due to 36 source unavailability; Real-money flow: Client Type API ok but with latency 815ms; Real/legal split: Not fully extracted from TSETMC data",
-    "options": "Best risk/reward: طهرم1428 PUT (risk_adjusted_score 83.0, risk_reward_ratio 10806.09); Top ranked: خساپا CALL 900 strike (babimind_score 92.0, scenario_pnl_roi_pct: +5% gives 2.178879417301358% ROI); فملی CALL 26000 strike (scenario_pnl_roi_pct: +5% gives 2.178879417301358% ROI); Data quality warning: 'This snapshot is suitable for option-chain structure, liquidity and OI analysis; final Greek/IV ranking requires a synchronized Greek source.'",
-    "scenarios": "Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500; Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation; Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600; Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates; Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200; Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime; Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY; Invalidation: Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M; Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500; Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates; Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down; Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate; Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0)",
-    "invalidated": "Copper <$4.00/lb + real-money outflow accelerates + headline geopolitical escalation"
+    "executive_summary": [
+      "TEDPIX at 10,096,460 (−0.27%) with equal-weight outperforming (+1.08%), signaling narrow large-cap leadership amid broad participation (387 advancers vs 215 decliners).",
+      "فملی (FMLI) thesis intact: operating leverage + copper sensitivity + volume-led sales growth (Q1 profit +262% YoY, revenue +183%), but spot ~28,800 vs thesis accumulation zone 19,400–19,800 (stale 2026-09-04 map).",
+      "Options market highly active: 932 contracts, 15 underlyings, شستا/خودرو/وبملت/ذوب dominate volume/OI; top liquidity ضستا6054 (call, strike 3250, 4 DTE, OI 7.07M).",
+      "Basic Metals index −1.49% despite فملی fundamentals; sector rotation favors Auto (+2.78%), Engineering (+2.95%), Pharma (+1.65%) while Banks (−0.33%), Chemicals (−1.33%) lag.",
+      "Real/legal flow (Client Type) unavailable — critical blind spot for smart-money inference; TSETMC Client Type API ok but data not extracted.",
+      "Macro: Brent ~$85 (mixed headlines), USD/IRR free-market pressure, CBI rate/inflation data partial, liquidity growth unconfirmed.",
+      "Geopolitics: Hormuz tension persists (tanker convoy reports, US blockade), but Gulf flows partially rerouted; Pezeshkian admits 'silent economic war', gasoline hike risk looms.",
+      "Graph Intelligence bullish (score 1.0, confidence 0.75) driven by data-pipeline connectivity, not price action; correlation penalty 0.43.",
+      "Historical scenario probabilities stable: Bull 40–45%, Base 40–45%, Bear 15–20% across 20+ runs; invalidation triggers consistent (TEDPIX <8,898,506, real-money outflow, Brent <$85).",
+      "Decision engines (Forecasting, Decision) not connected; missing data policy = SKIP_CURRENT_RUN_AND_RETRY_NEXT_RUN."
+    ],
+    "market_regime": "Transition / Narrow Leadership",
+    "evidence": [
+      {
+        "observation": "TEDPIX 10,096,460 (−0.27%, −27,720 pts), equal-weight 3,134,410 (+1.08%, +33,422 pts), free-float 12,260,316 (−0.31%)",
+        "source": "kamandar_indices (https://kamandar.ir/app/market/indices)",
+        "timestamp": "2026-12-15T06:34:15.370482Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Market breadth: 387 advancers, 215 decliners, 3 unchanged (pulse snapshot)",
+        "source": "kamandar_indices raw_text",
+        "timestamp": "2026-12-15T06:34:15.370482Z",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "Top industry volumes: Basic Metals 10.821B, Banks 29.44B, Auto 21.43B, Oil Products 6.205B, Chemicals 3.149B",
+        "source": "kamandar_indices links",
+        "timestamp": "2026-12-15T06:34:15.370482Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "فملی last 28,825 (−860, −2.97%) on Kamandar stocks; thesis price map (2026-09-04) has accumulation 19,400–19,800, confirmation 20,000, risk 18,800",
+        "source": "kamandar_stocks + babimind_pipeline symbol_theses",
+        "timestamp": "2026-12-15T06:35:20.400174Z / 2026-09-04",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "OptionMarketWatch: 932 contracts, 15 underlyings; شستا volume 42.5M, OI 40.2M; خودرو volume 32.4M, OI 62.2M; وبملت volume 28.1M, OI 56.5M",
+        "source": "option_market_watch_summary (data/latest/OptionMarketWatch.csv)",
+        "timestamp": "2026-12-15T06:45:19.059292Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Top option liquidity: ضستا6054 (call, strike 3250, 4 DTE, vol 10.8M, OI 7.07M); طستا6052 (put, strike 2800, 4 DTE, vol 7.8M, OI 6.94M)",
+        "source": "option_market_watch_summary top_liquidity",
+        "timestamp": "2026-12-15T06:45:19.059292Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "BRS options snapshot: 1,930 records, 32 underlyings, IV/Greeks present; فملی calls at strikes 24k–46k with IV 0.44–0.95, delta 0.18–0.95",
+        "source": "brs_options_snapshot.json (event_time 2026-12-15T06:45:17.150494Z)",
+        "timestamp": "2026-12-15T06:45:17.150494Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "TSETMC Client Type API ok (200) but real/legal flow not extracted in pipeline; Codal/TSE Gateway/IME/IFB/Statistical Center unavailable",
+        "source": "babimind_source_health + finpy_tse_snapshot",
+        "timestamp": "2026-12-15T06:45:20.236156Z / 2026-12-15",
+        "confidence": "🔴"
+      },
+      {
+        "observation": "Brent headlines mixed: $84.62–$85.77 range; Iran tanker convoy at Kharg, US blockade, Hormuz strikes reported; Gulf flows partially rerouted",
+        "source": "babimind_daily_economic_news (7 new items)",
+        "timestamp": "2026-12-15T06:46:10.714780Z",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "Pezeshkian admits 'silent economic war', gasoline price hike risk, trade down 25–35%; Supreme Leader urges less USD reliance",
+        "source": "babimind_pezeshkian_news + daily_news",
+        "timestamp": "2026-11-22 to 2026-09-09",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "Graph Intelligence: bullish regime (score 1.0, confidence 0.75), top drivers data-pipeline edges, correlation penalty 0.4275",
+        "source": "babimind_graph.json",
+        "timestamp": "2026-12-15T06:46:14.023464Z",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "Forecasting & Decision engines not_connected; missing_data_policy = SKIP_CURRENT_RUN_AND_RETRY_NEXT_RUN",
+        "source": "babimind_model_stage_status.json",
+        "timestamp": "2026-12-15T06:46:14.636090Z",
+        "confidence": "🟢"
+      }
+    ],
+    "macro": {
+      "usd_irr_free": "Pressure reported (rial freefall headlines), no synchronized quote",
+      "gold_coin": "No synchronized quote (LBMA/World Gold Council ok, Iran domestic missing)",
+      "rates": "CBI policy rate/inflation partial (Central Bank ok, Statistical Center unavailable)",
+      "inflation": "Red-flag headlines (ibena, ISNA), no official CPI",
+      "liquidity": "Monetary base growth unconfirmed (CBI ok, SCI unavailable)",
+      "oil": "Brent $84.62–$85.77; Iran exports near zero per reports; Hormuz convoy/blockade active; Gulf rerouting",
+      "policy": "Pezeshkian: 'silent economic war', gasoline hike likely, trade −25–35%; FX monetization of oil revenue constrained"
+    },
+    "industry_rotation": {
+      "1_day": {
+        "leaders": [
+          "Retail (+3.00%)",
+          "Other Mines (+2.98%)",
+          "Leather (+2.98%)",
+          "Water/Electricity/Gas (+2.96%)",
+          "Engineering (+2.95%)"
+        ],
+        "laggards": [
+          "Tiles/Ceramics (−2.77%)",
+          "Metal Ores (−1.76%)",
+          "Basic Metals (−1.49%)",
+          "Chemicals (−1.33%)",
+          "Paper (−1.85%)"
+        ],
+        "source": "kamandar_indices industry rankings",
+        "confidence": "🟢"
+      },
+      "5_day": "Not available (pipeline missing 5/20-day flow & RS series)",
+      "20_day": "Not available (pipeline missing 5/20-day flow & RS series)"
+    },
+    "symbols": {
+      "best_opportunities": [
+        {
+          "symbol": "فملی",
+          "thesis": "Operating leverage + copper beta + volume-led sales growth (Q1: profit +262%, rev +183%, GP +247%)",
+          "evidence": "Sales 1405/05: 663,951M; YTD 2,475,226M; Q1 EPS 691; price 19,950 (1405/06/04) vs spot ~28,800",
+          "risk": "Price far above stale accumulation zone; copper breakdown <$4.00/lb invalidates",
+          "confidence": "🟡"
+        },
+        {
+          "symbol": "شستا",
+          "thesis": "Options volume/OI dominance (42.5M vol, 40.2M OI); ضستا6054 call 3250 4DTE liquidity hub",
+          "evidence": "OptionMarketWatch top liquidity; underlying momentum needed",
+          "risk": "Near-term expiry cluster (4–11 days); gamma risk high",
+          "confidence": "🟡"
+        },
+        {
+          "symbol": "خودرو",
+          "thesis": "Auto sector +2.78%; options volume 32.4M, OI 62.2M; ضخود7138 call 900 32DTE OI 10M",
+          "evidence": "kamandar_indices auto +2.78%; option chain depth",
+          "risk": "Sector rotation dependent; valuation stretched",
+          "confidence": "🟡"
+        }
+      ],
+      "risks": [
+        {
+          "symbol": "فولاد",
+          "issue": "Steel −2.68% despite metal prices; China demand uncertainty",
+          "confidence": "🟡"
+        },
+        {
+          "symbol": "وبملت",
+          "issue": "Banks −0.33%; NIM pressure if rates rise; option skew shows put buying (طملت1026 put 2000 OI 81k)",
+          "confidence": "🟡"
+        },
+        {
+          "symbol": "شپنا",
+          "issue": "Refining margin compression if Brent falls; option IV elevated (0.76–0.91)",
+          "confidence": "🟡"
+        }
+      ],
+      "funds_legal_smart_money": {
+        "legal_person_activity": "Not extracted (TSETMC Client Type API ok but pipeline missing)",
+        "fund_flows": "Fund NAV/discount/portfolio changes not parsed",
+        "smart_money_inference": "Unreliable — real/legal flow + multi-day persistence + price action + industry rotation required per protocol; currently missing",
+        "confidence": "🔴"
+      },
+      "options": {
+        "best_setups": [
+          {
+            "underlying": "شستا",
+            "contract": "ضستا6054 (call, strike 3250, 4 DTE)",
+            "metrics": "last 4, bid 4, ask 5, vol 10.8M, OI 7.07M, status OTM",
+            "rationale": "Highest liquidity hub; gamma scalping possible if underlying moves",
+            "risk": "4 DTE — theta burn extreme; requires sharp move"
+          },
+          {
+            "underlying": "فملی",
+            "contract": "ضملی1426 (call, strike 28000, 43 DTE)",
+            "metrics": "last 4500, bid 4200, ask 4597, IV 0.95, delta 0.63, vega 37.1, OI 3081",
+            "rationale": "Copper beta play; long DTE reduces theta; vega exposure to vol expansion",
+            "risk": "Spot 28,825 vs strike 28,000 — already ITM; time value 3,674"
+          },
+          {
+            "underlying": "خودرو",
+            "contract": "ضخود7138 (call, strike 900, 32 DTE)",
+            "metrics": "last 14, bid 13, ask 14, IV 1.03, delta 0.70, vega 1.30, OI 10.0M",
+            "rationale": "Auto sector momentum; high OI confirms institutional interest",
+            "risk": "IV >1.0 expensive; delta 0.70 needs continued rally"
+          }
+        ],
+        "warnings": [
+          "Expired options (e.g., 1405-09-25) must be excluded",
+          "IV/Greeks from BRS only — not cross-validated",
+          "Quote timestamps missing — freshness unknown"
+        ]
+      },
+      "scenarios": {
+        "bull": {
+          "probability": 0.42,
+          "target": "TEDPIX >10.5M / فملی 32,000–35,000",
+          "catalysts": [
+            "Copper breakout >$4.80/lb (LME inventory draw)",
+            "Real-money net buying returns ≥3 sessions",
+            "Hormuz de-escalation / Qatar mediation",
+            "Gasoline subsidy maintained"
+          ],
+          "confirmation": [
+            "فملی >30,000 on volume + real-money inflow",
+            "TEDPIX breadth >600",
+            "Equal-weight leads cap-weighted",
+            "Copper holds >$4.50/lb"
+          ],
+          "invalidation": [
+            "فملی <26,000 on volume",
+            "Copper <$4.00/lb",
+            "Real-money outflow accelerates",
+            "Hormuz closure / US-Iran kinetic conflict"
+          ]
+        },
+        "base": {
+          "probability": 0.43,
+          "target": "TEDPIX 9.2M–9.8M / فملی 28,000–31,000",
+          "catalysts": [
+            "Steady sales growth 100%+ YoY for فملی",
+            "Stable copper $4.00–4.50",
+            "Managed FX regime (NIMA ~2.0–2.2M)",
+            "No new sanctions escalation"
+          ],
+          "confirmation": [
+            "فملی 27,000–30,000 moderate volume",
+            "Fundamental growth >100% YoY",
+            "Breadth 450–550"
+          ],
+          "invalidation": [
+            "Sales growth <50% YoY for 2 quarters",
+            "Copper −20%",
+            "USD/IRR >2.3M"
+          ]
+        },
+        "bear": {
+          "probability": 0.15,
+          "target": "TEDPIX <8.8M / فملی <25,000",
+          "catalysts": [
+            "Copper breakdown <$3.50/lb",
+            "Volume collapse + breadth <300",
+            "Real-money outflow accelerates",
+            "US-Iran conflict / Hormuz closure",
+            "Gasoline hike → inflation spiral → rate hike"
+          ],
+          "confirmation": [
+            "فملی <25,000 on expanding volume",
+            "Equal-weight leads down",
+            "Breadth <300"
+          ],
+          "invalidation": [
+            "Price rebounds >28,000 with volume",
+            "Fundamentals re-accelerate",
+            "Geopolitical de-escalation"
+          ]
+        }
+      },
+      "decision": {
+        "regime": "Transition / Narrow Leadership",
+        "primary_strategy": "WAIT",
+        "score": 52,
+        "risk": "High",
+        "confidence": 55,
+        "best_industry": "Auto / Engineering / Pharma",
+        "best_symbol": "فملی (conditional on pullback)",
+        "highest_risk_symbol": "فولاد / Basic Metals",
+        "key_support": "TEDPIX 8,898,506 (7 Azar close)",
+        "key_resistance": "TEDPIX 10,166,872 (recent high)",
+        "main_catalyst": "Real-money flow return + copper breakout",
+        "main_risk": "Hormuz escalation → Brent spike → gasoline hike → liquidity drain",
+        "entry_trigger": "IF تEDPIX reclaims 10,166,872 with volume + breadth >550 + real-money net buying ≥2 sessions THEN consider staged entry in فملی/خودرو/شستا",
+        "exit_trigger": "IF TEDPIX breaks 8,898,506 with rising sell queues + equal-weight negative + real-money outflow THEN reduce risk",
+        "invalidation": "فملی <18,800 on volume OR copper <$4.00/lb OR real-money outflow accelerates 3+ sessions"
+      },
+      "if_i_were_the_investor": {
+        "buy_now_or_wait": "WAIT. No entry trigger met. فملی far above accumulation zone; real-money flow missing; Hormuz risk elevated.",
+        "hold_reduce_sell": "If holding فملی: HOLD with mental stop at 18,800 (thesis risk line). If holding فولاد/Basic Metals: REDUCE on sector rotation evidence.",
+        "priority_industry": "Auto (momentum + option liquidity), Engineering (breadth leadership), Pharma (defensive growth).",
+        "avoid_industry": "Basic Metals (copper divergence, China demand doubt), Banks (NIM pressure, put skew), Tiles/Ceramics (construction slowdown).",
+        "best_opportunity": "فملی pullback to 26,000–27,000 with volume + real-money inflow confirmation + copper >$4.50.",
+        "most_dangerous_setup": "Chasing شستا/خودرو near-term options (4–11 DTE) without underlying momentum confirmation — theta/gamma trap.",
+        "single_event_reversal": "US-Iran Hormuz de-escalation announcement + Brent drop to $80 + gasoline subsidy confirmation → immediate risk-off reversal, favor defensive sectors."
+      }
+    }
   }
 }
