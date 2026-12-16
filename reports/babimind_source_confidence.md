@@ -13,16 +13,10 @@ Confidence is operational trust, not truth probability.
 | World Gold Council | ok | 0.600 | C | no |
 | LBMA | ok | 0.600 | C | no |
 | CFTC | ok | 0.600 | C | no |
-| UNCTADstat | ok | 0.600 | C | no |
 | FAOSTAT | ok | 0.600 | C | no |
 | WHO Data | ok | 0.600 | C | no |
-| TSETMC Instrument Search | ok | 0.600 | C | no |
-| TSETMC Index | ok | 0.600 | C | no |
-| TSETMC Funds | ok | 0.600 | C | no |
-| TSETMC Client Type | ok | 0.600 | C | no |
-| TSETMC Market Overview | ok | 0.600 | C | no |
-| TSETMC Price History | ok | 0.600 | C | no |
 | Ministry of Petroleum | ok | 0.600 | C | no |
+| SHANA | ok | 0.600 | C | no |
 | Iran Open Data | ok | 0.600 | C | no |
 | World Bank Iran | ok | 0.600 | C | no |
 | IMF Iran | ok | 0.600 | C | no |
@@ -36,9 +30,6 @@ Confidence is operational trust, not truth probability.
 | Vortexa | ok | 0.600 | C | no |
 | MarineTraffic | ok | 0.600 | C | no |
 | Windy | ok | 0.600 | C | no |
-| Kamandar Market Report | ok | 0.600 | C | no |
-| Ministry of Economic Affairs and Finance | ok | 0.600 | C | no |
-| National Iranian Oil Company | ok | 0.600 | C | no |
 | WTO | ok | 0.600 | C | no |
 | Federal Reserve | ok | 0.600 | C | no |
 | US Treasury | ok | 0.600 | C | no |
@@ -49,7 +40,6 @@ Confidence is operational trust, not truth probability.
 | ONS UK | ok | 0.600 | C | no |
 | Bank of Japan | ok | 0.600 | C | no |
 | Japan Statistics Bureau | ok | 0.600 | C | no |
-| India MOSPI | ok | 0.600 | C | no |
 | Statistics Canada | ok | 0.600 | C | no |
 | Australian Bureau of Statistics | ok | 0.600 | C | no |
 | Swiss National Bank | ok | 0.600 | C | no |
@@ -62,6 +52,7 @@ Confidence is operational trust, not truth probability.
 | Fitch Ratings | ok | 0.600 | C | no |
 | MSCI | ok | 0.600 | C | no |
 | NYSE | ok | 0.600 | C | no |
+| Cboe | ok | 0.600 | C | no |
 | DTCC | ok | 0.600 | C | no |
 | FINRA | ok | 0.600 | C | no |
 | LSEG | ok | 0.600 | C | no |
@@ -75,6 +66,7 @@ Confidence is operational trust, not truth probability.
 | ACLED | ok | 0.600 | C | no |
 | UN Security Council | ok | 0.600 | C | no |
 | European Commission | ok | 0.600 | C | no |
+| UK FCDO | ok | 0.600 | C | no |
 | NATO | ok | 0.600 | C | no |
 | OPCW | ok | 0.600 | C | no |
 | BBC | ok | 0.600 | C | no |
@@ -83,6 +75,7 @@ Confidence is operational trust, not truth probability.
 | Euronews | ok | 0.600 | C | no |
 | DW | ok | 0.600 | C | no |
 | South China Morning Post | ok | 0.600 | C | no |
+| Nikkei Asia | ok | 0.600 | C | no |
 | The National | ok | 0.600 | C | no |
 | Al Monitor | ok | 0.600 | C | no |
 | OilPrice | ok | 0.600 | C | no |
@@ -97,15 +90,14 @@ Confidence is operational trust, not truth probability.
 | Atlantic Council | ok | 0.600 | C | no |
 | CSIS | ok | 0.600 | C | no |
 | RUSI | ok | 0.600 | C | no |
-| Kamandar | ok | 0.600 | C | no |
 | IRNA | ok | 0.600 | C | no |
 | ISNA | ok | 0.600 | C | no |
 | Mehr News | ok | 0.600 | C | no |
 | Donya-e-Eqtesad | ok | 0.600 | C | no |
 | EcoIran | ok | 0.600 | C | no |
 | Tejarat News | ok | 0.600 | C | no |
-| Khabar Online | ok | 0.600 | C | no |
 | Fararu | ok | 0.600 | C | no |
+| Alef | ok | 0.600 | C | no |
 | Raja News | ok | 0.600 | C | no |
 | Aftab News | ok | 0.600 | C | no |
 | CNN | ok | 0.600 | C | no |
@@ -126,6 +118,7 @@ Confidence is operational trust, not truth probability.
 | Le Monde | ok | 0.600 | C | no |
 | La Tribune | ok | 0.600 | C | no |
 | TASS | ok | 0.600 | C | no |
+| Interfax | ok | 0.600 | C | no |
 | The Moscow Times | ok | 0.600 | C | no |
 | Middle East Eye | ok | 0.600 | C | no |
 | Asharq Al-Awsat | ok | 0.600 | C | no |
@@ -133,6 +126,7 @@ Confidence is operational trust, not truth probability.
 | Breaking Defense | ok | 0.600 | C | no |
 | Jerusalem Post | ok | 0.600 | C | no |
 | China Daily | ok | 0.600 | C | no |
+| Global Times | ok | 0.600 | C | no |
 | Japan Times | ok | 0.600 | C | no |
 | NHK World | ok | 0.600 | C | no |
 | Times of India | ok | 0.600 | C | no |
@@ -147,50 +141,58 @@ Confidence is operational trust, not truth probability.
 | Folha de S.Paulo | ok | 0.600 | C | no |
 | Clarin | ok | 0.600 | C | no |
 | La Nacion Argentina | ok | 0.600 | C | no |
+| El Comercio Peru | ok | 0.600 | C | no |
 | El Universal Mexico | ok | 0.600 | C | no |
-| USGS Minerals | ok | 0.540 | C | no |
-| TSETMC CDN Market Watch | ok | 0.540 | C | no |
-| SHANA | ok | 0.540 | C | no |
-| Iran Ports and Maritime Organization | ok | 0.540 | C | no |
+| Kamandar Market Report | ok | 0.540 | C | no |
+| Ministry of Economic Affairs and Finance | ok | 0.540 | C | no |
+| National Iranian Oil Company | ok | 0.540 | C | no |
+| China National Bureau of Statistics | ok | 0.540 | C | no |
 | China Customs | ok | 0.540 | C | no |
 | India RBI | ok | 0.540 | C | no |
+| India MOSPI | ok | 0.540 | C | no |
 | SAMA | ok | 0.540 | C | no |
 | UAE Central Bank | ok | 0.540 | C | no |
 | Central Bank of Russia | ok | 0.540 | C | no |
 | EEX | ok | 0.540 | C | no |
 | ACER | ok | 0.540 | C | no |
-| Cboe | ok | 0.540 | C | no |
-| UK FCDO | ok | 0.540 | C | no |
-| Nikkei Asia | ok | 0.540 | C | no |
+| Kamandar | ok | 0.540 | C | no |
 | PANA | ok | 0.540 | C | no |
 | IMNA | ok | 0.540 | C | no |
 | Eghtesad News | ok | 0.540 | C | no |
 | Bourse24 | ok | 0.540 | C | no |
 | Sedaye Bourse | ok | 0.540 | C | no |
+| Khabar Online | ok | 0.540 | C | no |
 | Tabnak | ok | 0.540 | C | no |
 | Mashregh News | ok | 0.540 | C | no |
 | Hamshahri Online | ok | 0.540 | C | no |
 | RIA Novosti | ok | 0.540 | C | no |
-| Interfax | ok | 0.540 | C | no |
 | RT | ok | 0.540 | C | no |
-| Global Times | ok | 0.540 | C | no |
 | Korea Herald | ok | 0.540 | C | no |
 | Yonhap | ok | 0.540 | C | no |
-| El Comercio Peru | ok | 0.540 | C | no |
 | ECB Data API | ok | 0.450 | D | no |
-| TSETMC Messages | ok | 0.450 | D | no |
-| TSETMC Shareholders | ok | 0.450 | D | no |
+| USGS Minerals | ok | 0.450 | D | no |
 | Central Bank of Iran | ok | 0.450 | D | no |
 | Shanghai Futures Exchange | ok | 0.450 | D | no |
-| China National Bureau of Statistics | ok | 0.450 | D | no |
 | Central Bank of Turkey | ok | 0.450 | D | no |
 | Statistical Center of Iran | unavailable | 0.150 | D | no |
 | Iran Chamber of Commerce | unavailable | 0.150 | D | no |
 | Iran Chamber Research Center | unavailable | 0.150 | D | no |
-| Rosstat | unavailable | 0.150 | D | no |
 | Tasnim | unavailable | 0.150 | D | no |
 | Fars | unavailable | 0.150 | D | no |
+| Rosstat | unavailable | 0.135 | D | no |
+| UNCTADstat | unavailable | 0.113 | D | no |
 | TSE Official Gateway | unavailable | 0.113 | D | no |
+| TSETMC CDN Market Watch | unavailable | 0.113 | D | no |
+| TSETMC Instrument Search | unavailable | 0.113 | D | no |
+| TSETMC Index | unavailable | 0.113 | D | no |
+| TSETMC Funds | unavailable | 0.113 | D | no |
+| TSETMC Client Type | unavailable | 0.113 | D | no |
+| TSETMC Market Overview | unavailable | 0.113 | D | no |
+| TSETMC Codal Publisher | unavailable | 0.113 | D | no |
+| TSETMC Messages | unavailable | 0.113 | D | no |
+| TSETMC Shareholders | unavailable | 0.113 | D | no |
+| TSETMC Trade Top | unavailable | 0.113 | D | no |
+| TSETMC Price History | unavailable | 0.113 | D | no |
 | Codal | unavailable | 0.113 | D | no |
 | Iran Mercantile Exchange | unavailable | 0.113 | D | no |
 | Iran Energy Exchange | unavailable | 0.113 | D | no |
@@ -204,6 +206,7 @@ Confidence is operational trust, not truth probability.
 | National Iranian Gas Company | unavailable | 0.113 | D | no |
 | Ministry of Energy Iran | unavailable | 0.113 | D | no |
 | Iran Tax Administration | unavailable | 0.113 | D | no |
+| Iran Ports and Maritime Organization | unavailable | 0.113 | D | no |
 | Sena | unavailable | 0.113 | D | no |
 | Turkish Statistical Institute | unavailable | 0.113 | D | no |
 | COMEX | unavailable | 0.113 | D | no |
@@ -217,7 +220,6 @@ Confidence is operational trust, not truth probability.
 | Iran Economist | unavailable | 0.113 | D | no |
 | Entekhab | unavailable | 0.113 | D | no |
 | Asr Iran | unavailable | 0.113 | D | no |
-| Alef | unavailable | 0.113 | D | no |
 | Washington Post | unavailable | 0.113 | D | no |
 | Xinhua | unavailable | 0.113 | D | no |
 | IMF SDMX Central | error | 0.060 | D | no |
@@ -227,8 +229,6 @@ Confidence is operational trust, not truth probability.
 | UN Comtrade | error | 0.060 | D | no |
 | ILOStat | error | 0.060 | D | no |
 | Reuters | error | 0.060 | D | no |
-| TSETMC Codal Publisher | error | 0.060 | D | no |
-| TSETMC Trade Top | error | 0.060 | D | no |
 | UNDP Data | error | 0.060 | D | no |
 | Energy Institute | error | 0.060 | D | no |
 | LME | error | 0.060 | D | no |
@@ -290,22 +290,22 @@ Primary selection uses the highest-confidence healthy source in each topic/type 
 - **commodities** → primary: `USGS Minerals`; fallback: Shanghai Futures Exchange, S&P Global Commodity Insights, Platts
 - **gold** → primary: `World Gold Council`; fallback: LBMA, Kitco
 - **positioning** → primary: `CFTC`; fallback: -
-- **trade** → primary: `UNCTADstat`; fallback: WTO, US Census Bureau, China Customs
+- **trade** → primary: `WTO`; fallback: US Census Bureau, China Customs, UNCTADstat
 - **agriculture** → primary: `FAOSTAT`; fallback: FAO Iran
 - **labor** → primary: `ILOStat`; fallback: BLS
 - **health** → primary: `WHO Data`; fallback: -
 - **events** → primary: `BBC`; fallback: France 24, DW, TSETMC Messages
-- **iran_market** → primary: `TSETMC Instrument Search`; fallback: TSETMC Index, TSETMC Market Overview, Kamandar
+- **iran_market** → primary: `Kamandar`; fallback: TSE Official Gateway, TSETMC CDN Market Watch, TSETMC Instrument Search
 - **funds** → primary: `TSETMC Funds`; fallback: Morningstar
 - **money_flow** → primary: `TSETMC Client Type`; fallback: -
-- **codal** → primary: `Codal`; fallback: TSETMC Codal Publisher
+- **codal** → primary: `TSETMC Codal Publisher`; fallback: Codal
 - **ownership** → primary: `TSETMC Shareholders`; fallback: -
 - **market_breadth** → primary: `TSETMC Trade Top`; fallback: -
 - **price_history** → primary: `TSETMC Price History`; fallback: -
 - **iran_macro** → primary: `Iran Open Data`; fallback: World Bank Iran, IMF Iran, CEIC Iran
 - **iran_commodities** → primary: `Iran Mercantile Exchange`; fallback: -
 - **iran_energy** → primary: `Ministry of Petroleum`; fallback: SHANA, Iran Energy Exchange, Iran Power Grid Management
-- **iran_trade** → primary: `Iran Ports and Maritime Organization`; fallback: Iran Customs
+- **iran_trade** → primary: `Iran Customs`; fallback: Iran Ports and Maritime Organization
 - **iran_industry** → primary: `Ministry of Industry Mine Trade`; fallback: -
 - **development** → primary: `UNDP Data`; fallback: -
 - **metals** → primary: `World Platinum Investment Council`; fallback: COMEX, LME, Mining.com

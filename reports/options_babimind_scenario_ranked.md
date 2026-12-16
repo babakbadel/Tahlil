@@ -1,6 +1,6 @@
 # BabiMind Option Scenario Ranking
 
-Generated: 2026-12-16T15:50:55.002447+00:00
+Generated: 2026-12-16T15:47:48.696820+00:00
 Contracts ranked: 308
 
 | Rank | Underlying | Contract | Type | Score | Decision | Price | Strike | IV | Delta | Days | P/L -20% | P/L -10% | P/L +10% | P/L +20% |

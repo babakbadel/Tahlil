@@ -1,6 +1,6 @@
 # BabiMind Option Ranking
 
-Generated: 2026-12-16T15:50:54.966404+00:00
+Generated: 2026-12-16T15:47:48.654891+00:00
 Contracts ranked: 308
 
 | Rank | Underlying | Contract | Type | Score | Decision | Strike | Price | IV | Delta | Gamma | Theta | Vega | Days | BE |
