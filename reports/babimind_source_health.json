@@ -1,11 +1,11 @@
 {
   "model": "BabiMind",
-  "checked_at": "2026-12-15T06:45:20.236156+00:00",
+  "checked_at": "2026-12-16T00:52:10.935456+00:00",
   "summary": {
     "checked": 274,
-    "ok": 187,
-    "unavailable": 29,
-    "error": 58,
+    "ok": 182,
+    "unavailable": 35,
+    "error": 57,
     "data_sources": 65,
     "news_sources": 97,
     "news_iran": 29,
@@ -13,21 +13,21 @@
     "class_counts": {
       "data": {
         "total": 65,
-        "ok": 39,
+        "ok": 41,
         "error": 14,
-        "unavailable": 12
+        "unavailable": 10
       },
       "expanded": {
         "total": 112,
-        "ok": 74,
+        "ok": 75,
         "error": 25,
-        "unavailable": 13
+        "unavailable": 12
       },
       "news": {
         "total": 97,
-        "ok": 74,
-        "error": 19,
-        "unavailable": 4
+        "ok": 66,
+        "error": 18,
+        "unavailable": 13
       }
     }
   },
@@ -40,9 +40,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 204,
-      "latency_ms": 180.9,
+      "latency_ms": 283.9,
       "bytes_sampled": 0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "IMF SDMX Central",
@@ -53,8 +53,8 @@
       "status": "error",
       "http_status": 400,
       "error": "HTTP Error 400: ",
-      "latency_ms": 1136.6,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 617.6,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "World Bank API",
@@ -64,9 +64,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 244.0,
+      "latency_ms": 195.0,
       "bytes_sampled": 309,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "BIS Statistics",
@@ -76,9 +76,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1091.7,
+      "latency_ms": 939.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "OECD Data",
@@ -89,8 +89,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 59.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 190.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "FRED",
@@ -100,9 +100,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 296.8,
+      "latency_ms": 194.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ECB Data API",
@@ -112,9 +112,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 580.4,
+      "latency_ms": 1124.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "EIA",
@@ -124,9 +124,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 407.9,
+      "latency_ms": 264.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "IEA Data",
@@ -137,8 +137,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 245.9,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 90.5,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "OPEC",
@@ -149,8 +149,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 219.9,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 91.4,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "JODI",
@@ -160,9 +160,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 714.8,
+      "latency_ms": 625.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "USGS Minerals",
@@ -170,10 +170,11 @@
       "topic": "commodities",
       "url": "https://www.usgs.gov/centers/national-minerals-information-center",
       "source_class": "data",
-      "status": "unavailable",
-      "error": "The read operation timed out",
-      "latency_ms": 10078.9,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 2313.2,
+      "bytes_sampled": 512,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "World Gold Council",
@@ -183,9 +184,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 261.4,
+      "latency_ms": 85.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "LBMA",
@@ -195,9 +196,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1109.8,
+      "latency_ms": 833.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "CFTC",
@@ -207,9 +208,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 35.1,
+      "latency_ms": 75.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "UN Comtrade",
@@ -220,8 +221,8 @@
       "status": "error",
       "http_status": 404,
       "error": "HTTP Error 404: Resource Not Found",
-      "latency_ms": 642.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 863.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "UNCTADstat",
@@ -231,9 +232,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 595.3,
+      "latency_ms": 1033.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "FAOSTAT",
@@ -243,9 +244,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 187.8,
+      "latency_ms": 676.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ILOStat",
@@ -256,8 +257,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 201.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 66.6,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "WHO Data",
@@ -267,9 +268,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 410.7,
+      "latency_ms": 183.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Reuters",
@@ -280,8 +281,8 @@
       "status": "error",
       "http_status": 401,
       "error": "HTTP Error 401: HTTP Forbidden",
-      "latency_ms": 84.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 161.4,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSE Official Gateway",
@@ -291,8 +292,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 10333.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10352.5,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC CDN Market Watch",
@@ -302,9 +303,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 20951.6,
+      "latency_ms": 11141.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Instrument Search",
@@ -314,9 +315,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 20842.5,
+      "latency_ms": 11008.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Index",
@@ -326,9 +327,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 20821.8,
+      "latency_ms": 10818.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Funds",
@@ -338,9 +339,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 20867.3,
+      "latency_ms": 10926.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Client Type",
@@ -350,9 +351,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 20752.0,
+      "latency_ms": 10898.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Market Overview",
@@ -362,9 +363,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 20723.6,
-      "bytes_sampled": 464,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10836.0,
+      "bytes_sampled": 467,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Codal Publisher",
@@ -375,8 +376,8 @@
       "status": "error",
       "http_status": 500,
       "error": "HTTP Error 500: Internal Server Error",
-      "latency_ms": 20883.1,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 895.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Messages",
@@ -386,9 +387,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1555.6,
+      "latency_ms": 20904.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Shareholders",
@@ -398,9 +399,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 619.6,
+      "latency_ms": 10631.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Trade Top",
@@ -411,8 +412,8 @@
       "status": "error",
       "http_status": 500,
       "error": "HTTP Error 500: Internal Server Error",
-      "latency_ms": 631.6,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10809.9,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TSETMC Price History",
@@ -422,9 +423,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 10566.7,
+      "latency_ms": 10873.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Codal",
@@ -434,8 +435,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 10508.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10426.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Central Bank of Iran",
@@ -445,9 +446,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 880.3,
+      "latency_ms": 1129.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Statistical Center of Iran",
@@ -457,8 +458,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
-      "latency_ms": 655.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 778.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Mercantile Exchange",
@@ -468,8 +469,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 10411.6,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10602.6,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Energy Exchange",
@@ -479,8 +480,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
-      "latency_ms": 11455.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 11700.0,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Customs",
@@ -490,8 +491,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-      "latency_ms": 10015.3,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10011.9,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Ministry of Industry Mine Trade",
@@ -501,8 +502,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 10262.3,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10446.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Ministry of Petroleum",
@@ -510,10 +511,11 @@
       "topic": "iran_energy",
       "url": "https://mop.ir/",
       "source_class": "data",
-      "status": "unavailable",
-      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
-      "latency_ms": 10641.3,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 1073.0,
+      "bytes_sampled": 512,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "SHANA",
@@ -523,9 +525,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1021.1,
+      "latency_ms": 1187.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Power Grid Management",
@@ -535,8 +537,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 10372.1,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10420.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Open Data",
@@ -546,9 +548,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1066.8,
+      "latency_ms": 767.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "World Bank Iran",
@@ -558,9 +560,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 159.0,
+      "latency_ms": 193.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "IMF Iran",
@@ -570,9 +572,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 110.0,
+      "latency_ms": 271.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "UNData",
@@ -582,9 +584,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 277.9,
+      "latency_ms": 196.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "UNDP Data",
@@ -595,8 +597,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 145.2,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 353.4,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "FAO Iran",
@@ -606,9 +608,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 460.6,
+      "latency_ms": 2570.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Energy Institute",
@@ -619,8 +621,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 217.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 319.0,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Shanghai Futures Exchange",
@@ -630,9 +632,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 2119.4,
+      "latency_ms": 1120.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "LME",
@@ -643,8 +645,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 68.0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 112.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "CME Group",
@@ -654,8 +656,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "The read operation timed out",
-      "latency_ms": 10059.0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10114.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ICE Markets",
@@ -665,9 +667,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 86.5,
+      "latency_ms": 164.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Nasdaq",
@@ -677,8 +679,8 @@
       "source_class": "data",
       "status": "unavailable",
       "error": "The read operation timed out",
-      "latency_ms": 10076.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10154.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "S&P Global",
@@ -689,8 +691,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 44.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 167.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Trading Economics",
@@ -700,9 +702,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 164.0,
+      "latency_ms": 152.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "CEIC Iran",
@@ -712,9 +714,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 340.1,
+      "latency_ms": 548.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Global Rates",
@@ -724,9 +726,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 931.7,
+      "latency_ms": 1033.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Investing Iran Markets",
@@ -737,8 +739,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 22.0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 50.0,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Kpler",
@@ -748,9 +750,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 109.9,
+      "latency_ms": 211.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Vortexa",
@@ -760,9 +762,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 262.9,
+      "latency_ms": 277.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "MarineTraffic",
@@ -772,9 +774,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 66.3,
+      "latency_ms": 568.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Windy",
@@ -784,9 +786,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 59.6,
+      "latency_ms": 223.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Kamandar Market Report",
@@ -796,9 +798,9 @@
       "source_class": "data",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 935.8,
+      "latency_ms": 1268.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Tehran Stock Exchange",
@@ -808,8 +810,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 10394.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10325.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Fara Bourse",
@@ -818,9 +820,9 @@
       "url": "https://www.ifb.ir/",
       "source_class": "expanded",
       "status": "unavailable",
-      "error": "<urlopen error timed out>",
-      "latency_ms": 20283.1,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "latency_ms": 10020.6,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Ministry of Economic Affairs and Finance",
@@ -830,9 +832,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1175.0,
+      "latency_ms": 1199.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "National Iranian Oil Company",
@@ -842,9 +844,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 892.7,
+      "latency_ms": 1082.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "National Iranian Gas Company",
@@ -854,8 +856,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 15284.2,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10900.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Ministry of Energy Iran",
@@ -865,8 +867,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 11209.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 11139.6,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Tax Administration",
@@ -876,8 +878,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 20588.0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 20326.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Ports and Maritime Organization",
@@ -887,9 +889,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 2170.7,
+      "latency_ms": 2161.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Chamber of Commerce",
@@ -899,8 +901,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "latency_ms": 201.0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 196.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Chamber Research Center",
@@ -910,8 +912,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "latency_ms": 175.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 194.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Sena",
@@ -921,8 +923,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 14828.4,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 12645.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "WTO",
@@ -932,9 +934,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 217.6,
+      "latency_ms": 230.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "World Economic Forum",
@@ -945,8 +947,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 146.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 202.5,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Federal Reserve",
@@ -956,9 +958,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 35.4,
+      "latency_ms": 122.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "US Treasury",
@@ -968,9 +970,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 107.7,
+      "latency_ms": 70.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "BEA",
@@ -980,9 +982,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 36.8,
+      "latency_ms": 187.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "BLS",
@@ -993,8 +995,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 60.2,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 120.0,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "US Census Bureau",
@@ -1004,9 +1006,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 85.4,
+      "latency_ms": 184.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Eurostat",
@@ -1016,9 +1018,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 444.5,
+      "latency_ms": 559.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Bank of England",
@@ -1028,9 +1030,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 227.1,
+      "latency_ms": 522.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ONS UK",
@@ -1040,9 +1042,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 113.7,
+      "latency_ms": 283.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Bank of Japan",
@@ -1052,9 +1054,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 446.1,
+      "latency_ms": 260.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Japan Statistics Bureau",
@@ -1064,9 +1066,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 580.7,
+      "latency_ms": 557.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "PBOC",
@@ -1077,8 +1079,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 3229.3,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 1962.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "China National Bureau of Statistics",
@@ -1086,10 +1088,11 @@
       "topic": "macro",
       "url": "https://www.stats.gov.cn/english/",
       "source_class": "expanded",
-      "status": "unavailable",
-      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
-      "latency_ms": 16212.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 3343.1,
+      "bytes_sampled": 512,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "China Customs",
@@ -1099,9 +1102,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 5635.0,
+      "latency_ms": 4249.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "India RBI",
@@ -1111,9 +1114,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1569.6,
+      "latency_ms": 1217.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "India MOSPI",
@@ -1123,9 +1126,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1114.8,
+      "latency_ms": 1045.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Statistics Canada",
@@ -1135,9 +1138,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 129.2,
+      "latency_ms": 157.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Australian Bureau of Statistics",
@@ -1147,9 +1150,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 374.6,
+      "latency_ms": 474.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Swiss National Bank",
@@ -1159,9 +1162,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 527.7,
+      "latency_ms": 889.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Deutsche Bundesbank",
@@ -1171,9 +1174,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 591.4,
+      "latency_ms": 829.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Banque de France",
@@ -1183,9 +1186,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 747.8,
+      "latency_ms": 750.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "SAMA",
@@ -1195,9 +1198,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1306.1,
+      "latency_ms": 1273.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "UAE Central Bank",
@@ -1207,9 +1210,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1673.3,
+      "latency_ms": 2392.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Turkish Statistical Institute",
@@ -1219,8 +1222,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "The read operation timed out",
-      "latency_ms": 12725.2,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10677.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Central Bank of Turkey",
@@ -1230,9 +1233,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 3666.5,
+      "latency_ms": 4238.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Central Bank of Russia",
@@ -1242,9 +1245,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1146.5,
+      "latency_ms": 1251.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Rosstat",
@@ -1254,8 +1257,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1035)>",
-      "latency_ms": 1005.3,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 1025.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Argus Media",
@@ -1265,9 +1268,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 202,
-      "latency_ms": 36.5,
+      "latency_ms": 108.0,
       "bytes_sampled": 0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "S&P Global Commodity Insights",
@@ -1278,8 +1281,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 35.1,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 48.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Platts",
@@ -1290,8 +1293,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 30.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 29.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "COMEX",
@@ -1301,8 +1304,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "The read operation timed out",
-      "latency_ms": 10112.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10060.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "NYMEX",
@@ -1312,8 +1315,8 @@
       "source_class": "expanded",
       "status": "unavailable",
       "error": "The read operation timed out",
-      "latency_ms": 10061.6,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10054.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Genscape",
@@ -1324,8 +1327,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 81.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 266.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "OPIS",
@@ -1335,9 +1338,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 229.8,
+      "latency_ms": 229.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "EEX",
@@ -1347,9 +1350,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1202.6,
+      "latency_ms": 1463.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ACER",
@@ -1359,9 +1362,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1672.9,
+      "latency_ms": 1913.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "World Platinum Investment Council",
@@ -1371,9 +1374,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 347.0,
+      "latency_ms": 498.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Moody's",
@@ -1383,9 +1386,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 87.3,
+      "latency_ms": 190.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -1395,9 +1398,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 163.0,
+      "latency_ms": 228.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Morningstar",
@@ -1408,8 +1411,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 226.0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 211.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "MSCI",
@@ -1419,9 +1422,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 74.3,
+      "latency_ms": 186.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "NYSE",
@@ -1431,9 +1434,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 118.5,
+      "latency_ms": 157.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Cboe",
@@ -1443,9 +1446,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1562.2,
+      "latency_ms": 3191.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "DTCC",
@@ -1455,9 +1458,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 114.2,
+      "latency_ms": 173.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "SEC EDGAR",
@@ -1468,8 +1471,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 36.1,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 220.5,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "FINRA",
@@ -1479,9 +1482,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 106.8,
+      "latency_ms": 130.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "LSEG",
@@ -1491,9 +1494,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 262.8,
+      "latency_ms": 169.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "FactSet",
@@ -1503,9 +1506,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 211.2,
+      "latency_ms": 160.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "IISS",
@@ -1516,8 +1519,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 249.3,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 271.0,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Brookings Institution",
@@ -1527,9 +1530,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 36.8,
+      "latency_ms": 117.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "RAND",
@@ -1540,8 +1543,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 272.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 164.0,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Wilson Center",
@@ -1551,9 +1554,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 280.5,
+      "latency_ms": 145.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ECFR",
@@ -1563,9 +1566,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 162.1,
+      "latency_ms": 231.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Bruegel",
@@ -1576,8 +1579,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 211.1,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 102.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Peterson Institute",
@@ -1587,9 +1590,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 89.0,
+      "latency_ms": 98.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Stimson Center",
@@ -1599,9 +1602,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 46.9,
+      "latency_ms": 116.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Middle East Institute",
@@ -1611,9 +1614,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 125.6,
+      "latency_ms": 386.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Washington Institute",
@@ -1624,8 +1627,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 94.4,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 220.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Institute for the Study of War",
@@ -1636,8 +1639,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 202.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 64.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ACLED",
@@ -1647,9 +1650,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 242.4,
+      "latency_ms": 330.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "UN Security Council",
@@ -1659,9 +1662,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 202,
-      "latency_ms": 254.0,
+      "latency_ms": 331.8,
       "bytes_sampled": 0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "US State Department",
@@ -1672,8 +1675,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 124.0,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 222.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "US Treasury OFAC",
@@ -1683,9 +1686,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 9125.8,
+      "latency_ms": 8178.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "European Commission",
@@ -1695,9 +1698,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 359.1,
+      "latency_ms": 314.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "UK FCDO",
@@ -1707,9 +1710,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 522.2,
+      "latency_ms": 790.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "NATO",
@@ -1719,9 +1722,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 71.8,
+      "latency_ms": 175.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "IAEA",
@@ -1732,8 +1735,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 197.9,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 74.0,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "OPCW",
@@ -1743,9 +1746,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 61.8,
+      "latency_ms": 254.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Reuters Markets",
@@ -1756,8 +1759,8 @@
       "status": "error",
       "http_status": 401,
       "error": "HTTP Error 401: HTTP Forbidden",
-      "latency_ms": 35.6,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 81.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -1768,8 +1771,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 48.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 141.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Associated Press",
@@ -1780,8 +1783,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 66.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 58.6,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "AFP",
@@ -1792,8 +1795,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 186.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 339.9,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "BBC",
@@ -1803,9 +1806,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 221.4,
+      "latency_ms": 264.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Al Jazeera",
@@ -1815,9 +1818,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 102.3,
+      "latency_ms": 144.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "France 24",
@@ -1827,9 +1830,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 156.7,
+      "latency_ms": 300.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Euronews",
@@ -1839,9 +1842,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 53.9,
+      "latency_ms": 132.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "DW",
@@ -1851,9 +1854,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 147.0,
+      "latency_ms": 1911.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "South China Morning Post",
@@ -1863,9 +1866,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 72.4,
+      "latency_ms": 49.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Nikkei Asia",
@@ -1875,9 +1878,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 2309.4,
+      "latency_ms": 1365.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Arab News",
@@ -1888,8 +1891,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 68.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 51.4,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The National",
@@ -1899,9 +1902,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 411.4,
+      "latency_ms": 253.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Al Arabiya",
@@ -1912,8 +1915,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 120.6,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 127.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Al Monitor",
@@ -1923,9 +1926,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 59.4,
+      "latency_ms": 146.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "OilPrice",
@@ -1935,9 +1938,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 154.1,
+      "latency_ms": 243.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Rigzone",
@@ -1947,9 +1950,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 108.0,
+      "latency_ms": 353.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Offshore Energy",
@@ -1960,8 +1963,8 @@
       "status": "error",
       "http_status": 429,
       "error": "HTTP Error 429: Too Many Requests",
-      "latency_ms": 155.2,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 140.5,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Mining.com",
@@ -1972,8 +1975,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 161.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 126.6,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Kitco",
@@ -1983,9 +1986,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 208.4,
+      "latency_ms": 191.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "CoinDesk",
@@ -1996,8 +1999,8 @@
       "status": "error",
       "http_status": 429,
       "error": "HTTP Error 429: Too Many Requests",
-      "latency_ms": 45.9,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 126.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Foreign Affairs",
@@ -2007,9 +2010,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 84.0,
+      "latency_ms": 160.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Foreign Policy",
@@ -2019,9 +2022,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 74.5,
+      "latency_ms": 118.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "War on the Rocks",
@@ -2031,9 +2034,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 83.7,
+      "latency_ms": 311.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Council on Foreign Relations",
@@ -2043,9 +2046,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 234.9,
+      "latency_ms": 390.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Carnegie Endowment",
@@ -2055,9 +2058,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 226.5,
+      "latency_ms": 101.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Chatham House",
@@ -2067,9 +2070,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 219.9,
+      "latency_ms": 127.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Atlantic Council",
@@ -2079,9 +2082,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 61.1,
+      "latency_ms": 298.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "International Crisis Group",
@@ -2092,8 +2095,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 21.8,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 106.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "CSIS",
@@ -2103,9 +2106,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 165.6,
+      "latency_ms": 112.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "RUSI",
@@ -2115,9 +2118,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 194.6,
+      "latency_ms": 401.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Kamandar",
@@ -2128,9 +2131,9 @@
       "source_class": "expanded",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 899.1,
+      "latency_ms": 1202.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "IRNA",
@@ -2142,9 +2145,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 632.5,
+      "latency_ms": 862.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ISNA",
@@ -2156,9 +2159,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 640.1,
+      "latency_ms": 762.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Mehr News",
@@ -2170,9 +2173,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 854.6,
+      "latency_ms": 959.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Tasnim",
@@ -2184,8 +2187,8 @@
       "region": "iran",
       "status": "unavailable",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "latency_ms": 40.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 63.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Fars",
@@ -2197,8 +2200,8 @@
       "region": "iran",
       "status": "unavailable",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.farsnews.ir'. (_ssl.c:1035)>",
-      "latency_ms": 891.4,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 1014.4,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "YJC",
@@ -2208,11 +2211,10 @@
       "tier": "B",
       "source_class": "news",
       "region": "iran",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 997.1,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
+      "latency_ms": 10539.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "PANA",
@@ -2224,9 +2226,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 947.1,
+      "latency_ms": 1137.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "IMNA",
@@ -2238,9 +2240,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 2202.5,
+      "latency_ms": 2677.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Shabestan",
@@ -2252,8 +2254,8 @@
       "region": "iran",
       "status": "unavailable",
       "error": "<urlopen error timed out>",
-      "latency_ms": 10532.4,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10454.4,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "SNN",
@@ -2263,11 +2265,10 @@
       "tier": "B",
       "source_class": "news",
       "region": "iran",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 899.0,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
+      "latency_ms": 10527.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Donya-e-Eqtesad",
@@ -2279,9 +2280,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 857.9,
+      "latency_ms": 984.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Eghtesad Online",
@@ -2291,11 +2292,10 @@
       "tier": "B",
       "source_class": "news",
       "region": "iran",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 917.2,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
+      "latency_ms": 10473.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "EcoIran",
@@ -2307,9 +2307,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 725.9,
+      "latency_ms": 803.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Tejarat News",
@@ -2321,9 +2321,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 658.3,
+      "latency_ms": 875.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Eghtesad News",
@@ -2335,9 +2335,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1416.5,
+      "latency_ms": 1668.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Bourse News",
@@ -2347,11 +2347,10 @@
       "tier": "B",
       "source_class": "news",
       "region": "iran",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 911.3,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
+      "latency_ms": 10646.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Bourse24",
@@ -2363,9 +2362,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1492.0,
+      "latency_ms": 1539.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Sedaye Bourse",
@@ -2377,9 +2376,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1605.6,
+      "latency_ms": 1517.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Iran Economist",
@@ -2389,11 +2388,10 @@
       "tier": "B",
       "source_class": "news",
       "region": "iran",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 727.4,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
+      "latency_ms": 10702.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Khabar Online",
@@ -2405,9 +2403,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1115.2,
+      "latency_ms": 1185.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Tabnak",
@@ -2419,9 +2417,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 3195.1,
+      "latency_ms": 2244.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Entekhab",
@@ -2431,11 +2429,10 @@
       "tier": "B",
       "source_class": "news",
       "region": "iran",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 1937.1,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
+      "latency_ms": 11263.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Fararu",
@@ -2447,9 +2444,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 871.7,
+      "latency_ms": 1099.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Asr Iran",
@@ -2459,11 +2456,10 @@
       "tier": "B",
       "source_class": "news",
       "region": "iran",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 947.6,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
+      "latency_ms": 10507.5,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Alef",
@@ -2473,11 +2469,10 @@
       "tier": "C",
       "source_class": "news",
       "region": "iran",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 931.7,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "The read operation timed out",
+      "latency_ms": 10724.9,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Mashregh News",
@@ -2489,9 +2484,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 2208.1,
+      "latency_ms": 2582.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Raja News",
@@ -2503,9 +2498,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1249.5,
+      "latency_ms": 1224.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Aftab News",
@@ -2517,9 +2512,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 838.9,
+      "latency_ms": 864.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Hamshahri Online",
@@ -2531,9 +2526,9 @@
       "region": "iran",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 2122.7,
+      "latency_ms": 2125.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "CNN",
@@ -2545,9 +2540,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 152.2,
+      "latency_ms": 135.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "France 24",
@@ -2559,9 +2554,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 58.1,
+      "latency_ms": 120.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "DW",
@@ -2573,9 +2568,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 25.5,
+      "latency_ms": 77.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Sky News",
@@ -2588,8 +2583,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 134.9,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 181.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Bloomberg",
@@ -2602,8 +2597,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 40.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 102.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Financial Times",
@@ -2616,8 +2611,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 89.4,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 112.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Wall Street Journal",
@@ -2630,8 +2625,8 @@
       "status": "error",
       "http_status": 401,
       "error": "HTTP Error 401: HTTP Forbidden",
-      "latency_ms": 130.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 115.6,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "CNBC",
@@ -2643,9 +2638,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 107.0,
+      "latency_ms": 146.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "MarketWatch",
@@ -2658,8 +2653,8 @@
       "status": "error",
       "http_status": 401,
       "error": "HTTP Error 401: HTTP Forbidden",
-      "latency_ms": 54.6,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 148.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Barron's",
@@ -2672,8 +2667,8 @@
       "status": "error",
       "http_status": 401,
       "error": "HTTP Error 401: HTTP Forbidden",
-      "latency_ms": 132.9,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 179.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The Economist",
@@ -2686,8 +2681,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 50.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 124.4,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Forbes",
@@ -2700,8 +2695,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 60.1,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 90.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Business Insider",
@@ -2713,9 +2708,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 64.4,
+      "latency_ms": 94.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Fortune",
@@ -2727,9 +2722,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 83.7,
+      "latency_ms": 116.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "New York Times",
@@ -2742,8 +2737,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 185.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 75.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Washington Post",
@@ -2755,8 +2750,8 @@
       "region": "international",
       "status": "unavailable",
       "error": "The read operation timed out",
-      "latency_ms": 10103.2,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 10139.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "NBC News",
@@ -2768,9 +2763,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 45.8,
+      "latency_ms": 441.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "ABC News",
@@ -2782,9 +2777,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 325.8,
+      "latency_ms": 513.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "CBS News",
@@ -2796,9 +2791,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 44.3,
+      "latency_ms": 109.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "NPR",
@@ -2810,9 +2805,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 185.9,
+      "latency_ms": 255.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "PBS NewsHour",
@@ -2824,9 +2819,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 260.1,
+      "latency_ms": 361.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Politico",
@@ -2839,8 +2834,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 52.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 94.9,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Axios",
@@ -2853,8 +2848,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 41.1,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 67.5,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The Hill",
@@ -2867,8 +2862,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 107.2,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 102.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The Guardian",
@@ -2880,9 +2875,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 25.4,
+      "latency_ms": 169.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The Telegraph",
@@ -2894,9 +2889,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 607.1,
+      "latency_ms": 258.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The Times UK",
@@ -2908,9 +2903,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 518.8,
+      "latency_ms": 627.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Der Spiegel",
@@ -2922,9 +2917,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 458.3,
+      "latency_ms": 685.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Die Zeit",
@@ -2937,8 +2932,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: ",
-      "latency_ms": 96.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 107.7,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Le Monde",
@@ -2950,9 +2945,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 186.5,
+      "latency_ms": 415.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Les Echos",
@@ -2965,8 +2960,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 149.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 116.8,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "La Tribune",
@@ -2978,9 +2973,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 139.0,
+      "latency_ms": 475.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "El Pais",
@@ -2990,11 +2985,11 @@
       "tier": "B",
       "source_class": "news",
       "region": "international",
-      "status": "error",
-      "http_status": 403,
-      "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 113.4,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 448.5,
+      "bytes_sampled": 512,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "TASS",
@@ -3006,9 +3001,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 805.6,
+      "latency_ms": 630.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "RIA Novosti",
@@ -3020,9 +3015,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1717.8,
+      "latency_ms": 5381.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Interfax",
@@ -3034,9 +3029,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 916.5,
+      "latency_ms": 744.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "RT",
@@ -3048,9 +3043,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1937.5,
+      "latency_ms": 3522.4,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The Moscow Times",
@@ -3062,9 +3057,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 42.8,
+      "latency_ms": 243.2,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Middle East Eye",
@@ -3076,9 +3071,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 104.7,
+      "latency_ms": 227.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Middle East Monitor",
@@ -3091,8 +3086,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 49.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 107.4,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Asharq Al-Awsat",
@@ -3104,9 +3099,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 26.2,
+      "latency_ms": 158.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Defense News",
@@ -3118,9 +3113,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 68.3,
+      "latency_ms": 113.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Breaking Defense",
@@ -3132,9 +3127,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 98.7,
+      "latency_ms": 636.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Jerusalem Post",
@@ -3146,9 +3141,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 92.5,
+      "latency_ms": 158.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "China Daily",
@@ -3160,9 +3155,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 359.3,
+      "latency_ms": 669.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Global Times",
@@ -3174,9 +3169,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 988.3,
+      "latency_ms": 757.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Xinhua",
@@ -3186,11 +3181,10 @@
       "tier": "A",
       "source_class": "news",
       "region": "international",
-      "status": "ok",
-      "http_status": 200,
-      "latency_ms": 492.1,
-      "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "status": "unavailable",
+      "error": "[Errno 104] Connection reset by peer",
+      "latency_ms": 5755.1,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Japan Times",
@@ -3202,9 +3196,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 212.1,
+      "latency_ms": 490.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "NHK World",
@@ -3216,9 +3210,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 349.5,
+      "latency_ms": 606.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Times of India",
@@ -3230,9 +3224,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 176.7,
+      "latency_ms": 619.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Hindustan Times",
@@ -3244,9 +3238,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 39.9,
+      "latency_ms": 110.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Indian Express",
@@ -3259,8 +3253,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 91.9,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 66.2,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Economic Times India",
@@ -3272,9 +3266,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 304.0,
+      "latency_ms": 520.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Channel NewsAsia",
@@ -3286,9 +3280,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 67.7,
+      "latency_ms": 167.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Straits Times",
@@ -3300,9 +3294,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 285.6,
+      "latency_ms": 415.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Korea Herald",
@@ -3314,9 +3308,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1176.9,
+      "latency_ms": 1179.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Yonhap",
@@ -3328,9 +3322,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 1305.1,
+      "latency_ms": 1125.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Africanews",
@@ -3342,9 +3336,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 166.8,
+      "latency_ms": 125.0,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "News24",
@@ -3356,9 +3350,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 492.4,
+      "latency_ms": 285.7,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Daily Maverick",
@@ -3370,9 +3364,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 39.9,
+      "latency_ms": 103.1,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The EastAfrican",
@@ -3385,8 +3379,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 555.5,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 596.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Brazil Journal",
@@ -3398,9 +3392,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 452.7,
+      "latency_ms": 494.9,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Folha de S.Paulo",
@@ -3412,9 +3406,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 832.6,
+      "latency_ms": 537.6,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "Clarin",
@@ -3426,9 +3420,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 82.9,
+      "latency_ms": 83.5,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "La Nacion Argentina",
@@ -3440,9 +3434,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 253.4,
+      "latency_ms": 364.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "El Comercio Peru",
@@ -3454,9 +3448,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 176.9,
+      "latency_ms": 411.8,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "El Universal Mexico",
@@ -3468,9 +3462,9 @@
       "region": "international",
       "status": "ok",
       "http_status": 200,
-      "latency_ms": 280.2,
+      "latency_ms": 204.3,
       "bytes_sampled": 512,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     },
     {
       "name": "The Block",
@@ -3483,8 +3477,8 @@
       "status": "error",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latency_ms": 35.7,
-      "checked_at": "2026-12-15T06:45:20.236156+00:00"
+      "latency_ms": 144.3,
+      "checked_at": "2026-12-16T00:52:10.935456+00:00"
     }
   ]
 }
