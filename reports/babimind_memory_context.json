@@ -1,26 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 74,
+  "historical_runs_available": 75,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-11-26T14:25:39.757447+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {},
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [
-        "TSETMC price history timed out for فملی, وبملت, شستا, خساپا",
-        "Codal and TSE Official Gateway unavailable",
-        "Statistical Center of Iran unavailable",
-        "No IV/Greeks in Kamandar options crawl",
-        "Global market snapshot pending upstream data",
-        "No Client Type / real-legal flow figures extracted"
-      ],
-      "fingerprint": "9c99a3cd60ef1660e800"
-    },
     {
       "timestamp": "2026-11-28T13:41:24.731752+00:00",
       "provider": "openrouter",
@@ -907,6 +889,17 @@
       "confidence": 68,
       "data_gaps": [],
       "fingerprint": "9bde35f037bbe3cdd4a3"
+    },
+    {
+      "timestamp": "2026-12-16T00:54:59.826700+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": "Bull / Base / Bear with probabilities: - Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500; Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation; Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600; Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates; - Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200; Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime; Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY; Invalidation: Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M; - Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500; Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates; Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down; Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate; - Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0).",
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "cf0d524e32d73ea25f3a"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."
