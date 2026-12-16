@@ -1,10 +1,20 @@
-# Daily Economic News Digest — 2026-12-16 03:21 UTC
+# Daily Economic News Digest — 2026-12-16 04:31 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **20** · Total stored: **2500**
+> New items this run: **10** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Oil prices jump as Iran steps up tanker attacks, hurricane threatens U.S. Gulf production - CNBC | CNBC | Wed, 07 Oct 2026 07:00 |
+| oil | Brent Crude Falls 4% Weekly to $91.39: Oil Price Outlook - HDFC Sky | HDFC Sky | Sat, 05 Dec 2026 08:00 |
+| oil | Oil prices bounce back from four-month low, but weak demand limits recovery - The Times of India | The Times of India | Wed, 16 Dec 2026 02:52 |
+| oil | BP's Record Earnings Expose the Cost of Its Energy Transition Gamble - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 16 Dec 2026 00:00 |
+| geopolitics | Hormuz ship attacks surge: Are increased oil exports sustainable? - Al Jazeera | Al Jazeera | Tue, 06 Oct 2026 07:00 |
+| geopolitics | Iran war live: Tehran moves to ‘break’ US blockade as orders go out - Al Jazeera | Al Jazeera | Wed, 16 Dec 2026 04:03 |
+| pezeshkian | Iran’s oil minister resigns as country’s economic crisis worsens - The Guardian | The Guardian | Mon, 05 Oct 2026 07:00 |
+| gold | Venezuela opposition holds unofficial plebiscite to defy Maduro - Tabnak | Tabnak | Sun, 16 Jul 2017 07:00 |
+| oil | قیمت جهانی نفت به مدار صعودی بازگشت/مهر - خبرپو | خبرپو | Mon, 14 Dec 2026 05:29 |
+| oil | نگرانی از مازاد عرضه، اثر کاهش تولید عربستان بر قیمت نفت را خنثی کرد - vista.ir | vista.ir | Tue, 15 Dec 2026 13:17 |
 | oil | World oil prices plunge 2% to four-month low - IDNFinancials | IDNFinancials | Wed, 16 Dec 2026 01:05 |
 | oil | Brent settles at $83.17 after dipping below $83 on demand worries - MLQ.ai | MLQ.ai | Tue, 15 Dec 2026 19:57 |
 | oil | Oil prices gain on attacks in Saudi Arabia, Iran's new tactics to target tankers - Reuters | Reuters | Wed, 14 Oct 2026 07:00 |
@@ -35,20 +45,10 @@
 | oil | 2026 market recap: How stocks, bonds, gold and oil performed - Chase Bank | Chase Bank | Mon, 14 Dec 2026 18:19 |
 | oil | Brent crude oil price consolidates as seller pressure keeps contract below resistance - Traders Union | Traders Union | Tue, 15 Dec 2026 09:19 |
 | oil | Oil price today: Brent hits lowest since early August as surplus fears bite - Invezz | Invezz | Tue, 15 Dec 2026 12:22 |
-| oil | Oil slips on surplus concerns, even as Saudi Arabia cuts output - アラブニュース | アラブニュース | Tue, 15 Dec 2026 12:23 |
-| oil | WTI at $76, Brent at $83... Global Oil Prices Fall to Lowest Level Since Early August - news.sbs.co.kr | news.sbs.co.kr | Tue, 15 Dec 2026 21:46 |
-| oil | Brent Crude Falls to Four-Month Low as Demand Concerns Overshadow Geopolitical Tensions - BigGo Finance | BigGo Finance | Wed, 16 Dec 2026 00:35 |
-| oil | Oil News: Surplus Fears Weigh on Crude Despite Saudi Cuts and Tanker Fires - FXEmpire | FXEmpire | Tue, 15 Dec 2026 09:52 |
-| oil | Brent Crude Oil Price Prepares to Break Its Current Support – Analysis –15-12-2026 - Economies.com | Economies.com | Tue, 15 Dec 2026 03:07 |
-| oil | Crude oil price today: Brent edges up as OPEC projects higher demand outlook - BusinessLine | BusinessLine | Tue, 15 Dec 2026 04:33 |
-| oil | Oil Price Forecast: Oversupply Fears Outweigh Saudi Output Cuts - FXEmpire | FXEmpire | Tue, 15 Dec 2026 06:54 |
-| oil | Russian Crude at Sea Hits Record 155 Million Barrels - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 15 Dec 2026 20:00 |
-| oil | Oil Price Today: Brent $85 as Two Tankers Hit Off Oman - FinanceFeeds | FinanceFeeds | Sun, 13 Dec 2026 06:51 |
-| oil | WTI Oil Slips as U.S. Crude Inventories Build for Five Weeks - FXEmpire | FXEmpire | Tue, 15 Dec 2026 14:16 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-16 03:21 UTC | 20 new | 2500 total
+NEWS_DIGEST | 2026-12-16 04:31 UTC | 10 new | 2500 total

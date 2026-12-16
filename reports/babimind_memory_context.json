@@ -1,68 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 75,
+  "historical_runs_available": 76,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-11-28T13:41:24.731752+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {
-        "bull": {
-          "prob": 0.35,
-          "target": "TEDPIX ۹٫۲–۹٫۵M / فملی ۳۰–۳۳ هزار",
-          "catalysts": [
-            "تداوم حملات حوثی/سعودی و برنت >۹۵",
-            "عدم توافق آمریکا–ایران",
-            "بازگشت پایدار پول حقیقی ≥۳ جلسه"
-          ],
-          "invalidation": [
-            "شکست ۸٬۶۷۳٬۶۶۲ با حجم",
-            "خروج حقیقی تشدید"
-          ]
-        },
-        "base": {
-          "prob": 0.45,
-          "target": "TEDPIX ۸٫۷–۹٫۰M / فملی ۲۶–۲۹ هزار",
-          "catalysts": [
-            "نفت نوسانی ۸۸–۹۸",
-            "ریسک ژئوپلیتیک مدیریت‌شده",
-            "چرخش صنعتی محدود"
-          ],
-          "invalidation": [
-            "شکست ۸٬۳۵۴٬۰۰۷",
-            "برنت <$۸۵ پایدار"
-          ]
-        },
-        "bear": {
-          "prob": 0.2,
-          "target": "TEDPIX ۸٫۳–۸٫۵M / فملی <۲۴ هزار",
-          "catalysts": [
-            "توافق آمریکا–ایران → سقوط برنت <$۸۰",
-            "گرانی بنزین → تورم → انقباض نقدینگی",
-            "خروج حقیقی + شکست ۸٬۳۵۴"
-          ],
-          "invalidation": [
-            "بازگشت >۸٬۸۹۹ با حجم",
-            "تداوم تنش انرژی"
-          ]
-        },
-        "sum": 1.0
-      },
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [
-        "جریان حقیقی/قانونی (Client Type) — بدون مقدار",
-        "قیمت لحظه‌ای دلار/طلا/سکه و نرخ سود — بدون مقدار",
-        "سری ۵/۲۰ روزهٔ جریان و RS صنعت — موجود نیست",
-        "Codal/TSE Gateway/IME/IFB/مرکز آمار — unavailable",
-        "تعارض قیمت فملی (کماندار ۲۶٬۶۲۰ در برابر آپشن ۲۸–۲۹ هزار)",
-        "breadth ۷ آذر (۵۶۱/۵۶۱) — احتمال خطای parser",
-        "global_market_snapshot و forecasting/decision engine — not_connected"
-      ],
-      "fingerprint": "caf831b732c094df5569"
-    },
     {
       "timestamp": "2026-11-28T16:36:27.954845+00:00",
       "provider": "openrouter",
@@ -900,6 +840,17 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "cf0d524e32d73ea25f3a"
+    },
+    {
+      "timestamp": "2026-12-16T03:23:59.718202+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": "Bull",
+      "scenarios": {},
+      "market_implications": null,
+      "confidence": 70,
+      "data_gaps": [],
+      "fingerprint": "1661d930402a12f7c660"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."

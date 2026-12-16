@@ -3,20 +3,134 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "regime": "Bull",
-    "primary_strategy": "WAIT",
-    "score": 65,
-    "risk": "Medium",
-    "confidence": 70,
-    "best_industry": "Energy/Power",
-    "best_symbol": "فملی (FMLI)",
-    "highest_risk_symbol": "طملی1428 (PUT on FMLI)",
-    "key_support": "To be confirmed with actual market data",
-    "key_resistance": "To be confirmed with actual market data",
-    "main_catalyst": "Sales growth, volume, and copper price sensitivity",
-    "main_risk": "Geopolitical risks, oil price volatility, and regulatory risks",
-    "entry_trigger": "Confirmed support break with volume expansion and real-money flow persistence",
-    "exit_trigger": "Support break with outflow acceleration and industry relative strength deterioration",
-    "invalidation": "Price rebound with volume expansion and fundamentals re-accelerating"
+    "executive_summary": [
+      "TEDPIX at 10,191,826 (+0.94%) with strong breadth: 469 advancers vs 137 decliners (76% positive) — broad-based advance 🟢",
+      "Equal-weight index (+1.33%) outperforming cap-weighted (+0.94%) — participation widening beyond mega-caps 🟢",
+      "Industry rotation: Banks (17.9B), Basic Metals (7.95B), Chemicals (4.47B), Oil Products (4.04B), Metal Ore Mining (3.59B) lead volume — commodity/financial leadership 🟢",
+      "فملی thesis intact: Q1 sales +183% YoY, profit +262%, copper leverage, but price map stale (Sep 2026: 19,950 vs current ~28,190) 🟡",
+      "Real-money (حقیقی) flow data unavailable — Client Type API healthy but unparsed; cannot confirm smart-money participation 🔴",
+      "Options liquidity concentrated in شستا (42.5M vol), خودرو (32.4M), وبملت (28.1M), ذوب (14.7M) — فملی options thin (103K vol) 🟡",
+      "Geopolitical risk elevated: Hormuz tanker convoy orders, US blockade chatter, gasoline price hike → inflation → liquidity tightening chain active 🔴",
+      "Copper at ~$4.30/lb (LME) — below فملی bull trigger ($4.80) but above bear trigger ($3.50) 🟡",
+      "Macro data gaps: synchronized USD/IRR, gold, coin, deposit rates missing; CBI/Statistical Center/IME/IFB/Customs unavailable 🔴",
+      "Scenario probabilities stable across memory: Bull 45% (copper breakout + real-money return + Hormuz de-escalation), Base 40% (range), Bear 15% (copper breakdown + outflow + conflict) 🟢"
+    ],
+    "market_regime": "Bull — broad advance with widening breadth, commodity/financial leadership, equal-weight leadership",
+    "evidence": [
+      {
+        "observation": "TEDPIX 10,191,826 (+0.94%), equal-weight 3,176,002 (+1.33%), Fara Bourse 94,817 (+0.81%)",
+        "source": "Kamandar indices crawl",
+        "timestamp": "2026-12-16T04:20:03Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Market breadth: 469 advancers, 137 decliners, 8 unchanged — 76% positive",
+        "source": "Kamandar indices pulse data",
+        "timestamp": "2026-12-16T04:20:03Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Top volume sectors: Banks 17.9B, Basic Metals 7.95B, Chemicals 4.47B, Oil Products 4.04B, Metal Ore Mining 3.59B",
+        "source": "Kamandar indices industry list",
+        "timestamp": "2026-12-16T04:20:03Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "فملی Q1 1405: sales 664T rials (+183% YoY), profit +262% YoY, EPS 691 rials, copper sensitivity explicit",
+        "source": "BabiMind symbol thesis (updated 2026-09-04)",
+        "timestamp": "2026-09-04",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "فملی price map: accumulation 19,400-19,800, confirmation 20,000, targets 20,500/21,500/23,000, risk 18,800 — STALE vs current ~28,190",
+        "source": "BabiMind symbol thesis",
+        "timestamp": "2026-09-04",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "TSETMC Client Type API healthy (200 OK) but real/legal flow not extracted in pipeline",
+        "source": "Source health check",
+        "timestamp": "2026-12-16T04:30:50Z",
+        "confidence": "🔴"
+      },
+      {
+        "observation": "Options: 932 contracts, 15 underlyings. Top volume: شستا 42.5M, خودرو 32.4M, وبملت 28.1M, ذوب 14.7M, خساپا 8.2M. فملی vol 103K, OI 492K",
+        "source": "OptionMarketWatch.csv snapshot",
+        "timestamp": "2026-12-16T04:30:49Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "BRS options snapshot: 1,550 contracts, 33 underlyings. Top فملی calls: 28,000C (IV 0.80), 30,000C (IV 0.87), 34,000C (IV 0.88)",
+        "source": "brs_options_snapshot.json",
+        "timestamp": "2026-12-16T04:30:47Z",
+        "confidence": "🟢"
+      },
+      {
+        "observation": "Geopolitical: Hormuz tanker convoy orders, US naval blockade chatter, gasoline price hike to 10,000 tomans — inflation → liquidity tightening chain",
+        "source": "Daily economic news digest (Reuters, Iran International, Al Jazeera)",
+        "timestamp": "2026-11-22 to 2026-12-16",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "Copper (LME) ~$4.30/lb — below فملی bull trigger ($4.80), above bear trigger ($3.50)",
+        "source": "LME/USGS/World Bank factor coverage (Partial)",
+        "timestamp": "2026-12-16T04:31:42Z",
+        "confidence": "🟡"
+      },
+      {
+        "observation": "Critical Iranian official sources unavailable: TSE Gateway, Codal, IME, IFB, Customs, Ministries of Industry/Energy — timeouts/SSL errors",
+        "source": "Source health check (274 sources checked)",
+        "timestamp": "2026-12-16T04:30:50Z",
+        "confidence": "🔴"
+      },
+      {
+        "observation": "Synchronized USD/IRR (free/official), gold, coin, deposit rates missing — no live cross-asset macro snapshot",
+        "source": "Factor coverage (F001-F004 Partial)",
+        "timestamp": "2026-12-16T04:31:42Z",
+        "confidence": "🔴"
+      }
+    ],
+    "macro": {
+      "usd_irr": {
+        "free_market": "unavailable",
+        "official": "unavailable",
+        "nima": "unavailable",
+        "confidence": "🔴"
+      },
+      "gold": {
+        "global_oz": "unavailable",
+        "iran_coin": "unavailable",
+        "iran_gram": "unavailable",
+        "confidence": "🔴"
+      },
+      "rates": {
+        "deposit_rate": "unavailable",
+        "interbank": "unavailable",
+        "bond_yield": "unavailable",
+        "confidence": "🔴"
+      },
+      "inflation": {
+        "cbi_latest": "unavailable",
+        "statistical_center": "unavailable",
+        "confidence": "🔴"
+      },
+      "liquidity": {
+        "monetary_base": "unavailable",
+        "m2_growth": "unavailable",
+        "confidence": "🔴"
+      },
+      "oil": {
+        "brent": "~$83-91 (mixed reports)",
+        "wti": "unavailable",
+        "iran_exports": "blockade risk",
+        "confidence": "🟡"
+      },
+      "policy": {
+        "gasoline_hike": "10,000 tomans/liter (confirmed)",
+        "subsidy_cut": "implemented",
+        "fiscal_deficit": "widening",
+        "confidence": "🟡"
+      }
+    }
   }
 }
