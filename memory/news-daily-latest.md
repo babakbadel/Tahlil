@@ -1,10 +1,14 @@
-# Daily Economic News Digest — 2026-12-17 14:47 UTC
+# Daily Economic News Digest — 2026-12-17 16:01 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **29** · Total stored: **2500**
+> New items this run: **4** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| macro_monetary | برنامه‌های تازه بانک مرکزی برای بازار ارز؛ قرار است با قیمت دلار چکار کنند؟ - vista.ir | vista.ir | Tue, 15 Dec 2026 05:26 |
+| macro_monetary | نبرد ژاپن با تورم و سقوط ین؛ نرخ بهره در آستانه صعود به رکورد ۳۱ ساله - vista.ir | vista.ir | Wed, 16 Dec 2026 21:12 |
+| macro_monetary | بانک‌های‌ناتراز و صندوق‌های غیرمجاز تعیین تکلیف می‌شوند - صاحب خبر | صاحب خبر | Wed, 16 Dec 2026 16:10 |
+| macro_monetary | سرمقاله وطن امروز/ پشت پرده کاهش نقدینگی - آخرین خبر | آخرین خبر | Wed, 16 Dec 2026 06:30 |
 | oil | How rising crude oil prices could impact the U.S. and global economy - Marketplace.org | Marketplace.org | Thu, 22 Oct 2026 07:00 |
 | oil | Oil prices in 2026: How are WTI crude and Brent crude performing so far this year? Why does it matter for investors? - C | Chase Bank | Wed, 07 Oct 2026 07:00 |
 | oil | Major banks raise 2026 Brent crude forecast to $90.40: WSJ survey - Crypto Briefing | Crypto Briefing | Thu, 17 Dec 2026 14:09 |
@@ -41,14 +45,10 @@
 | macro_monetary | Two months into Iran war, economic strain mounts across emerging markets - Reuters | Reuters | Mon, 27 Apr 2026 07:00 |
 | macro_monetary | Fuel prices surge in Africa as Iran war hits supply - Reuters | Reuters | Wed, 01 Apr 2026 07:00 |
 | macro_monetary | Japan core inflation accelerates for 1st time in 5 months as energy worries mount amid Iran war - Anadolu Ajansı | Anadolu Ajansı | Fri, 24 Apr 2026 07:00 |
-| oil | Current price of oil as of November 19, 2026 - Fortune | Fortune | Thu, 19 Nov 2026 08:00 |
-| oil | Oil Prices Rise, Brent Crude Hits $87.99 A Barrel - Mena FN | Mena FN | Thu, 17 Dec 2026 08:00 |
-| oil | Oil prices rise as tanker attacks fuel supply concerns - سانا | سانا | Thu, 17 Dec 2026 08:36 |
-| oil | IndiGo shares fall 2% to emerge as top Nifty loser as crude oil prices extend gains - TradingView | TradingView | Thu, 17 Dec 2026 05:53 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-17 14:47 UTC | 29 new | 2500 total
+NEWS_DIGEST | 2026-12-17 16:01 UTC | 4 new | 2500 total
