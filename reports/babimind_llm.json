@@ -3,9 +3,8 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "report_id": "babimind_decision_20261219",
-    "generated_at_utc": "2026-12-19T10:29:00Z",
-    "model": "BabiMind Web Research & Decision Agent",
-    "data_freshness_note": "Last observed Iranian market session: 25 Azar 1405 (≈15 Dec 2026) per Kamandar crawl collected 2026-12-19T10:14:56–10:20:30 UTC. TSETMC, Codal, TSE official gateway, and IFB were unavailable/timed out at source-health check 2026-12-19T10:27:41 UTC. Kamandar is treated as secondary market-structure evidence; all Iranian prices/flows below are from Kamandar unless otherwise attributed."
+    "role": "BabiMind Web Research & Decision Agent",
+    "run": "2026-12-19T13:46Z repository evidence",
+    "policy": "SKIP_CURRENT_RUN_AND_RETRY_NEXT_RUN on missing critical data; MISSING_IS_NOT_ZERO"
   }
 }
