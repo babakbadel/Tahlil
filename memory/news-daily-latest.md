@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-17 16:01 UTC
+# Daily Economic News Digest — 2026-12-19 10:28 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **4** · Total stored: **2500**
+> New items this run: **139** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| macro_monetary | برنامه‌های تازه بانک مرکزی برای بازار ارز؛ قرار است با قیمت دلار چکار کنند؟ - vista.ir | vista.ir | Tue, 15 Dec 2026 05:26 |
-| macro_monetary | نبرد ژاپن با تورم و سقوط ین؛ نرخ بهره در آستانه صعود به رکورد ۳۱ ساله - vista.ir | vista.ir | Wed, 16 Dec 2026 21:12 |
-| macro_monetary | بانک‌های‌ناتراز و صندوق‌های غیرمجاز تعیین تکلیف می‌شوند - صاحب خبر | صاحب خبر | Wed, 16 Dec 2026 16:10 |
-| macro_monetary | سرمقاله وطن امروز/ پشت پرده کاهش نقدینگی - آخرین خبر | آخرین خبر | Wed, 16 Dec 2026 06:30 |
-| oil | How rising crude oil prices could impact the U.S. and global economy - Marketplace.org | Marketplace.org | Thu, 22 Oct 2026 07:00 |
-| oil | Oil prices in 2026: How are WTI crude and Brent crude performing so far this year? Why does it matter for investors? - C | Chase Bank | Wed, 07 Oct 2026 07:00 |
-| oil | Major banks raise 2026 Brent crude forecast to $90.40: WSJ survey - Crypto Briefing | Crypto Briefing | Thu, 17 Dec 2026 14:09 |
-| oil | Oil prices climb for second day as tanker attacks fuel supply fears - Euronews.com | Euronews.com | Thu, 17 Dec 2026 10:27 |
-| oil | Brent Crude Approaches $88 as Gulf Shipping Disruptions and Falling US Inventories Support Oil Prices - Yahoo Finance UK | Yahoo Finance UK | Thu, 17 Dec 2026 10:15 |
-| oil | Oil prices rise as Middle East tanker attacks revive supply concerns - CNBC | CNBC | Thu, 17 Dec 2026 02:37 |
-| oil | Oil Prices Rise as Gulf Shipping Risks Disrupt Supply Routes - FXEmpire | FXEmpire | Thu, 17 Dec 2026 14:02 |
-| oil | Oil Prices Extend Gains as Middle East Tanker Attacks and U.S. Crude Inventory Decline Renew Supply Concerns - EnergyNow | EnergyNow.com | Thu, 17 Dec 2026 11:26 |
-| oil | Current price of oil as of December 17, 2026 - Fortune | Fortune | Thu, 17 Dec 2026 12:00 |
-| oil | Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada's GDP by 7.3% - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 17 Dec 2026 01:00 |
-| geopolitics | Iran's high-stakes gamble: breaking the US naval blockade to force a swift endgame - Ynetnews | Ynetnews | Sun, 22 Nov 2026 08:00 |
-| geopolitics | Has the oil industry cracked the Hormuz chokepoint? - The Economic Times | The Economic Times | Thu, 17 Dec 2026 08:08 |
-| geopolitics | Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg.com | Bloomberg.com | Thu, 17 Dec 2026 10:39 |
-| pezeshkian | Pezeshkian defends US-Iran MoU as way out of ‘neither war nor peace’ - The Siasat Daily | The Siasat Daily | Sun, 23 Aug 2026 07:00 |
-| pezeshkian | Iran’s Top Security Official Warns of Dire Economic Crisis - The New York Times | The New York Times | Sun, 04 Oct 2026 07:00 |
-| fx | Iran’s currency collapse sparks second day of trader protests - Euronews | Euronews | Mon, 29 Dec 2025 08:00 |
-| bourse | SEO collaborating with Industry Ministry to facilitate offering cars at IME - Tehran Times | Tehran Times | Sat, 27 Aug 2022 07:00 |
-| gold | Amnesty says Rohingya crisis consequence of society 'encouraged to hate' - Tabnak | Tabnak | Thu, 22 Feb 2018 08:00 |
-| gold | Mainstream Media Suddenly Care About Syrian Civilian Casualties - Tabnak | Tabnak | Mon, 14 Oct 2019 07:00 |
-| gold | Sigmar Gabriel underscores German responsibility for Holocaust - Tabnak | Tabnak | Wed, 16 Dec 2026 13:53 |
-| gold | Tens of thousands demand civilian rule in Sudan, at least seven killed - Tabnak | Tabnak | Wed, 16 Dec 2026 11:45 |
-| oil | بسنت: نفت ایران دیگر به چین نمی‌رسد - رسانه خبری اینتیتر | رسانه خبری اینتیتر | Thu, 17 Dec 2026 05:10 |
-| oil | نگرانی از مازاد عرضه، قیمت نفت برنت را کاهش داد/کلیک - خبرپو | خبرپو | Tue, 15 Dec 2026 11:51 |
-| oil | آرامش پیش از طوفان نفتی؛ آیا نفت دوباره به بالای ۱۰۰ دلار می‌رسد؟ - فرارو | فرارو | Thu, 17 Dec 2026 12:06 |
-| oil | نفت جهانی برای دومین روز صعود کرد؛ برنت به ۸۸ دلار نزدیک شد - سرگرمی روز | سرگرمی روز | Thu, 17 Dec 2026 08:25 |
-| oil | قیمت نفت برنت از ۸۸ دلار گذشت - فرارو | فرارو | Thu, 17 Dec 2026 13:32 |
-| oil | ادامه روند صعودی قیمت نفت در بازارهای جهانی - راهبرد معاصر | راهبرد معاصر | Thu, 17 Dec 2026 06:38 |
-| oil | بازگشت نفت برنت به ۸۸ دلار؛ علت افزایش قیمت نفت چیست؟ - IranJib | IranJib | Thu, 17 Dec 2026 05:17 |
-| macro_monetary | سرمقاله وطن امروز/ پشت پرده کاهش نقدینگی / آخرین خبر - vista.ir | vista.ir | Wed, 16 Dec 2026 06:57 |
-| macro_monetary | Japan approves $24.8 billion extra budget to subsidise surging fuel costs from Iran war - The Straits Times | The Straits Times | Wed, 03 Jun 2026 07:00 |
-| macro_monetary | The Iran War: Is Southeast Asia Heading Into Its Next Crisis? - The Diplomat – Asia-Pacific Current Affairs Magazine | The Diplomat – Asia-Pacific Current Affairs Magazine | Sat, 28 Mar 2026 07:00 |
-| macro_monetary | Iranians warned that petrol prices may rise - Egypt Independent | Egypt Independent | Sun, 26 Jul 2026 07:00 |
-| macro_monetary | South Africa to Raise Gasoline Price by Most Since at Least 2008 - Bloomberg.com | Bloomberg.com | Tue, 31 Mar 2026 07:00 |
-| macro_monetary | Two months into Iran war, economic strain mounts across emerging markets - Reuters | Reuters | Mon, 27 Apr 2026 07:00 |
-| macro_monetary | Fuel prices surge in Africa as Iran war hits supply - Reuters | Reuters | Wed, 01 Apr 2026 07:00 |
-| macro_monetary | Japan core inflation accelerates for 1st time in 5 months as energy worries mount amid Iran war - Anadolu Ajansı | Anadolu Ajansı | Fri, 24 Apr 2026 07:00 |
+| macro_monetary | Governments worldwide shield households from rising energy costs - Reuters | Reuters | Thu, 11 Jun 2026 07:00 |
+| macro_monetary | Petrol restrictions spark public anger, fears of rising prices in Iran - Iran International | Iran International | Sun, 15 Nov 2026 08:00 |
+| macro_monetary | Inflation tops 4% for the first time in 3 years on spike in gasoline prices - NPR | NPR | Wed, 10 Jun 2026 07:00 |
+| macro_monetary | Iran’s gasoline price hike adds another shock to a deepening cost-of-living crisis / - mojahedin.org | mojahedin.org | Mon, 14 Sep 2026 07:00 |
+| oil | WTI Price Forecast: Consolidates near $80.50 as oversupply concerns offset Mideast jitters - Mitrade | Mitrade | Fri, 18 Dec 2026 11:09 |
+| oil | Brent crude oil price has formed a rare pattern pointing to a crash to $23 in 2027 - Invezz | Invezz | Mon, 14 Dec 2026 05:25 |
+| oil | Oil Price Today: Brent $88.83 After Tanker Attacks Near Fujairah and Basra - FinanceFeeds | FinanceFeeds | Thu, 17 Dec 2026 13:27 |
+| oil | Oil prices rise more than 2% as U.S. crude inventories decline and Middle East tanker attacks renew supply concerns - Oi | Oil & Gas 360 | Wed, 16 Dec 2026 18:25 |
+| oil | Oil climbs 4% on Dec 17 after Middle East tanker attacks - Nation Thailand | Nation Thailand | Fri, 18 Dec 2026 00:03 |
+| oil | Oil Prices Today: Brent Near $89 As Iranian Attacks On Tankers Raise Strait Of Hormuz Supply Fears - NDTV Profit | NDTV Profit | Fri, 18 Dec 2026 00:53 |
+| oil | Oil's Wildest Trading Days of 2026 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 18 Dec 2026 01:00 |
+| oil | Oil Price Today (December 18): Brent crude reclaims $90 as fresh strikes reignite supply worries. What are - The Economi | The Economic Times | Fri, 18 Dec 2026 02:21 |
+| oil | US Oil Inventory Rise Falters - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 16 Dec 2026 15:45 |
+| oil | Brent Is Suddenly Eyeing $90 Again: What Drove Crude Oil’s 5% Weekly Jump From Four-Month Low? - NDTV Profit | NDTV Profit | Fri, 18 Dec 2026 13:57 |
+| oil | At least eight tankers hit in 24 hours as Brent climbs to $89 a barrel - globaloilshock.com | globaloilshock.com | Thu, 17 Dec 2026 20:55 |
+| oil | WTI And Brent Crude Oil Price Forecast: Natixis Sees $85 Brent Average In 2027 - Exchange Rates UK | Exchange Rates UK | Thu, 17 Dec 2026 22:00 |
+| oil | Dallas Fed America's Oil Patch Is No Longer Chasing Higher Prices - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 16 Dec 2026 17:24 |
+| oil | Oil prices head higher on signs recent selloff was overdone - Transport Topics | Transport Topics | Thu, 17 Dec 2026 13:29 |
+| oil | Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report - ET EnergyWorld | ET EnergyWorld | Fri, 18 Dec 2026 19:48 |
+| oil | Oil Price Forecast 2027: JPMorgan Expects Brent to Fall Below $70 - Coinpaper | Coinpaper | Fri, 18 Dec 2026 12:58 |
+| oil | Oil News: Risk Premium Returns as WTI and Brent Eye Weekly Gains - FXEmpire | FXEmpire | Fri, 18 Dec 2026 08:31 |
+| oil | Oil Prices Rise as Iran Targets Ship-to-Ship Transfer Operations in Hormuz - WANA News Agency | WANA News Agency | Sat, 19 Dec 2026 07:06 |
+| oil | Oil Prices - 18-12-26 - Armenpress | Armenpress | Sat, 19 Dec 2026 07:16 |
+| oil | Oil prices rise on renewed tanker attacks - Oil & Gas Journal | Oil & Gas Journal | Thu, 17 Dec 2026 18:41 |
+| oil | Oil Prices Surge After Reports of Iranian Strikes on 8 Tankers - FXEmpire | FXEmpire | Fri, 18 Dec 2026 14:37 |
+| oil | Russia's Refineries Run at Half Capacity as Fuel Shortages Deepen - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 17 Dec 2026 20:00 |
+| oil | Brent rises 6.2% in week to Dec 18 after tanker attacks - Nation Thailand | Nation Thailand | Fri, 18 Dec 2026 23:53 |
+| oil | Oil slips but Middle East tanker attacks reboot risk premium - CNBC | CNBC | Fri, 18 Dec 2026 02:11 |
+| oil | Oil Prices Pull Back After Two-Day Rally but Remain on Track for Weekly Gains Amid Middle East Supply Risks - EnergyNow. | EnergyNow.com | Fri, 18 Dec 2026 11:32 |
+| oil | Iran's Escalation Threatens to Send Oil Prices Even Higher - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 18 Dec 2026 16:00 |
+| oil | Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Br | EnergyNow.com | Fri, 18 Dec 2026 21:04 |
+| oil | Oil set for weekly gain on Middle East tanker attacks - Reuters | Reuters | Fri, 18 Dec 2026 20:23 |
+| oil | Weekly Graphic: Oil Price Fluctuations - Geopolitical Futures | Geopolitical Futures | Fri, 18 Dec 2026 21:11 |
+| oil | Current price of oil as of December 18, 2026 - Fortune | Fortune | Fri, 18 Dec 2026 14:30 |
+| oil | Brent crude oil price on Dec 21, 2026 at 5:00 PM EST - Robinhood | Robinhood | Sat, 19 Dec 2026 08:46 |
+| oil | Why Oil Prices Could Remain Stubbornly High in 2027 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 18 Dec 2026 07:30 |
+| oil | Houthis Claim Attacks on Two Saudi Oil Refineries - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 18 Dec 2026 21:30 |
+| oil | Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC | CNBC | Fri, 18 Dec 2026 09:54 |
+| oil | Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters | Reuters | Thu, 17 Dec 2026 12:49 |
+| geopolitics | Why do Iran’s oil ‘intermediaries’ owe the government billions? - Al Jazeera | Al Jazeera | Mon, 12 Oct 2026 07:00 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-17 16:01 UTC | 4 new | 2500 total
+NEWS_DIGEST | 2026-12-19 10:28 UTC | 139 new | 2500 total

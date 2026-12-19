@@ -1,87 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 80,
+  "historical_runs_available": 81,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-12-02T05:07:59.305479+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {
-        "probabilities_sum": 1.0,
-        "bull": {
-          "probability": 0.35,
-          "label": "🟢",
-          "catalysts": [
-            "Hormuz/Iran escalation persists, Brent >$95",
-            "real-money net buying returns ≥3 sessions",
-            "equal-weight keeps leading cap-weighted"
-          ],
-          "confirmation": [
-            "TEDPIX holds >9,172,459 and breadth >500",
-            "cap-weighted and equal-weight both up with expanding value",
-            "FMLI holds high with volume + flow"
-          ],
-          "invalidation": [
-            "close <8,898,506 (7 آذر support)",
-            "real-money outflow accelerates"
-          ],
-          "target": "TEDPIX new highs; FMLI thesis recalibrated upward only after flow confirms"
-        },
-        "base": {
-          "probability": 0.45,
-          "label": "🟡",
-          "catalysts": [
-            "Brent choppy $88–98",
-            "managed geopolitics",
-            "continued large-cap drag / small-mid resilience"
-          ],
-          "confirmation": [
-            "TEDPIX oscillates ~9,055,743–9,194,207",
-            "equal-weight stays positive but lags",
-            "breadth 400–550"
-          ],
-          "invalidation": [
-            "break <8,898,506",
-            "breadth <300"
-          ],
-          "target": "range/transition continuation"
-        },
-        "bear": {
-          "probability": 0.2,
-          "label": "🔴",
-          "catalysts": [
-            "US-Iran de-escalation → Brent <$80",
-            "gasoline hike → inflation → liquidity tightening",
-            "real-money outflow + large-cap distribution; rial slide accelerates"
-          ],
-          "confirmation": [
-            "close <8,898,506 with rising sell queues",
-            "equal-weight turns negative",
-            "breadth <250"
-          ],
-          "invalidation": [
-            "reclaim >9,194,207 with volume + flow"
-          ],
-          "target": "TEDPIX toward 8,673,662 then 8,513,669"
-        }
-      },
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [
-        "Real/legal (Client Type) money flow — not extracted",
-        "Fund NAV / discount / portfolio-change series — not parsed",
-        "Synchronized domestic gold/coin and interest-rate quotes — missing",
-        "5-day and 20-day industry flow & relative-strength series — missing",
-        "Codal / TSE Official Gateway / IME / IFB / Statistical Center — unavailable",
-        "Options IV & Greeks synchronized source — missing (main snapshot) / incomplete quotes (BRS ask=0)",
-        "Forecasting & Decision engines — not_connected",
-        "Breadth conflict (422/184 pulse vs 558/558 daily-report) — suspected parser error",
-        "FMLI thesis price map stale (2026-09-04) vs spot ~27,810"
-      ],
-      "fingerprint": "6b3dc5e70e5ae960d2e1"
-    },
     {
       "timestamp": "2026-12-02T07:05:25.395594+00:00",
       "provider": "openrouter",
@@ -1011,6 +932,17 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "49be44d7920216b741a7"
+    },
+    {
+      "timestamp": "2026-12-17T16:06:52.370612+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": "Bull / Base / Bear with probabilities: Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500; Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation; Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600, equal-weight leads cap-weighted, Copper holds >$4.50/lb. Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200; Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime; Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY, Breadth 450-550. Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500; Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates; Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down, Breadth <300. Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0).",
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "21a256a32bee966cb281"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."

@@ -3,48 +3,9 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "executive_summary": "Maximum 10 key findings: 1) Graph regime bullish (0.75 confidence), 2) Historical scenarios consistent: Bull 0.45, Base 0.40, Bear 0.15, 3) Key data sources unavailable: TSETMC, Codal, Tehran Stock Exchange, 4) FMLI options ranked #1 with complete data and babimind_score 100, 5) Oil prices referenced in $88-98 range, 6) 274 sources checked with 178 ok, 41 unavailable, 55 error, 7) Factor coverage mixed with 'Available' and 'Partial' statuses, 8) Option market data available for FMLI with Greeks and pricing, 9) Memory context shows consistent probabilities across 80 runs, 10) Multiple news items about economic pressure and sanctions impacting Iran",
-    "market_regime": "Bull / Base / Transition / Shock",
-    "evidence": "Important observations with source, timestamp and confidence: Graph intelligence shows bullish regime with 0.75 confidence score. Historical memory runs (80 available) consistently show Bull 0.45, Base 0.40, Bear 0.15 probabilities. 274 sources checked: 178 ok, 41 unavailable, 55 error. Key unavailable sources include TSETMC, Codal, Tehran Stock Exchange, Iran Mercantile Exchange, Iran Energy Exchange, Central Bank of Iran gateway. Factor coverage: F003 fx_regime Available (3 healthy sources), F005 fiscal_stress Partial (2 healthy sources), F006 energy Available (3 healthy sources), F007 oil_china Available (5 healthy sources). FMLI options ranked #1 in options_babimind_ranked.json with babimind_score 100. Multiple news items reference Iran economic pressure, US sanctions, currency collapse to record lows. Option market watch shows FMLI options with volume, open interest, and pricing data.",
-    "macro": "Dollar, gold, rates, inflation, liquidity, oil and policy: Oil prices referenced in $88-98 range across multiple news items. Multiple reports of Iran rial collapsing to record lows against USD. US sanctions repeatedly mentioned as impacting Iranian economy. Graph intelligence shows bullish regime. Memory context shows consistent probability distributions. Factor coverage shows fx_regime Available with 3 healthy sources (Central Bank of Iran, Donya-e-Eqtesad, IRNA). Energy factor Available with 3 healthy sources (Ministry of Petroleum, JODI, EIA). Oil_china factor Available with 5 healthy sources (Ministry of Petroleum, JODI, EIA, Kpler, Vortexa).",
-    "industry_rotation": "1-day / 5-day / 20-day flow and relative-strength ranking: Not directly available due to source unavailability. Factor rotation data shows mixed statuses: energy Available, commodities Partial, geopolitics_sanctions Available, hormuz_risk Available, iran_equity_market Partial, trade Available. Key industries with partial coverage: automotive, banking, petrochemicals, metals. Factor rotation cannot be fully assessed due to unavailable TSETMC/Codal data.",
-    "symbols": "Best opportunities, risks and evidence: FMLI (فملی) options ranked #1 in options_babimind_ranked.json with babimind_score 100. FMLI underlying price ~29,444.09 according to option data. Other notable symbols: Khodro, Shesta, Shapna, Bourse products. Option data shows FMLI calls with strikes 24000-34000, premiums 2605-6490, Greeks available. Khodro options show Greeks, delta, gamma, theta, vega. Shesta options show significant volume and open interest. Shapna options show IV 0.635-0.879 range.",
-    "funds_legal_persons_smart_money_evidence": "What large participants are doing and how reliable the inference is: Not directly available due to source unavailability. Factor coverage shows fiscal_stress Partial with 2 healthy sources (Ministry of Economic Affairs and Finance, Central Bank of Iran). Option data shows institutional volume and open interest. Memory context shows consistent institutional behavior patterns across runs. Smart money inference limited by unavailable client-type data from TSETMC.",
-    "options": "Best risk/reward setups if applicable: FMLI options ranked #1: symbol ضملی1426 strike 28000 price 4517, bid 4450, ask 4518, IV 0.881, delta 0.660, gamma 4.25e-05, theta -49.37, vega 35.86, volume 10834, open interest 22713, underlying 29444.09, expiry 1405-11-07, days 40.33, intrinsic 1444.09, time 3072.91, breakeven 32517. Khodro options ranked #36: symbol ضخود1170 strike 1000 price 243, bid 240, ask 248, IV 1.01, delta 0.743, gamma 0.00084, theta -1.95, vega 1.23, volume 181119, open interest 901002, underlying 1144.48. Shesta options: symbol ضستا6054 strike 3250 price 4, bid 4, ask 5, IV unavailable, delta unavailable, gamma unavailable, theta -1.97, vega 13.28, volume 10834545, open interest 7074849, underlying 16523.78.",
-    "scenarios": "Bull / Base / Bear with probabilities: Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500; Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation; Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600, equal-weight leads cap-weighted, Copper holds >$4.50/lb. Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200; Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime; Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY, Breadth 450-550. Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500; Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates; Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down, Breadth <300. Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0).",
-    "decision": {
-      "regime": "Bull / Base / Transition / Shock",
-      "primary_strategy": "WAIT",
-      "score": 55,
-      "risk": "Medium",
-      "confidence": 68,
-      "best_industry": "Not determinable due to source unavailability",
-      "best_symbol": "FMLI (فملی) options show strongest data completeness",
-      "highest_risk_symbol": "Not determinable due to source unavailability",
-      "key_support": "Not determinable due to source unavailability",
-      "key_resistance": "Not determinable due to source unavailability",
-      "main_catalyst": "Copper breakout >$4.80/lb (LME inventory draw), real-money net buying returns ≥3 sessions, Hormuz de-escalation",
-      "main_risk": "Data gaps - key sources (TSETMC, Codal, TSE) unavailable; FX volatility; sanction escalation",
-      "entry_trigger": "FMLI closes >30,000 on expanding volume + real-money inflow; TEDPIX breadth >600 advancers; equal-weight leads cap-weighted; Copper holds >$4.50/lb",
-      "exit_trigger": "FMLI <18,800 on volume; Copper <$4.00/lb; Real-money outflow accelerates; Hormuz closure / US-Iran kinetic conflict",
-      "invalidation": "Price rebounds >30,000 with volume + flow; Fundamentals re-accelerate; Geopolitical de-escalation"
-    },
-    "if_i_were_the_investor": "Answer directly:\n1. Would you buy now or wait? Wait - insufficient current evidence despite bullish graph regime due to many key data sources being unavailable\n2. If already holding, hold, reduce or sell? Hold - maintain position pending data recovery\n3. Which industry gets priority? Not determinable due to source unavailability\n4. Which industry should be avoided for now? Not determinable due to source unavailability\n5. What is the best opportunity? FMLI options show strongest data completeness with babimind_score 100\n6. What is the most dangerous setup? Chasing FMLI without confirmed real-money flow confirmation\n7. What single event would reverse the view? FMLI <18,800 on expanding volume + confirmed real-money outflow",
-    "sources": [
-      "reports/babimind_pipeline.json",
-      "reports/babimind_graph.json",
-      "reports/babimind_memory_context.json",
-      "reports/babimind_source_health.json",
-      "reports/babimind_factor_coverage.json",
-      "reports/option_market_watch_summary.json",
-      "reports/tse_option_source_status.json",
-      "reports/options_babimind_ranked.json",
-      "reports/marketwatch_plus_summary.json",
-      "data/raw/finpy_tse_snapshot.json",
-      "data/raw/option_market_watch_snapshot.json",
-      "memory/news-daily-latest.md"
-    ],
-    "anti_bias_rule": "Challenge the user's thesis. Always list evidence FOR and AGAINST it. If the evidence contradicts the user's view, say so directly. Evidence FOR bullish view: Graph regime bullish (0.75 confidence), historical probabilities favor Bull (0.45), FMLI options have best data completeness. Evidence AGAINST bullish view: Many key data sources unavailable (TSETMC, Codal, TSE), multiple news items about economic pressure and sanctions, factor coverage mixed statuses",
-    "required_final_report": true
+    "report_id": "babimind_decision_20261219",
+    "generated_at_utc": "2026-12-19T10:29:00Z",
+    "model": "BabiMind Web Research & Decision Agent",
+    "data_freshness_note": "Last observed Iranian market session: 25 Azar 1405 (≈15 Dec 2026) per Kamandar crawl collected 2026-12-19T10:14:56–10:20:30 UTC. TSETMC, Codal, TSE official gateway, and IFB were unavailable/timed out at source-health check 2026-12-19T10:27:41 UTC. Kamandar is treated as secondary market-structure evidence; all Iranian prices/flows below are from Kamandar unless otherwise attributed."
   }
 }
