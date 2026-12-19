@@ -3,8 +3,132 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "role": "BabiMind Web Research & Decision Agent",
-    "run": "2026-12-19T13:46Z repository evidence",
-    "policy": "SKIP_CURRENT_RUN_AND_RETRY_NEXT_RUN on missing critical data; MISSING_IS_NOT_ZERO"
+    "executive_summary": [
+      "TEDPIX closed +1.83% at 10,378,505 on the last available session (25 Azar 1405 / Dec 6, 2026); equal-weight index +2.00% at 3,239,561 (Kamandar, collected 2026-12-19T15:00:16Z, 🟡 medium due to ~13-day staleness).",
+      "Market breadth strongly positive: 641 advancers vs 108 decliners, 8 unchanged (Kamandar indices pulse, 🟢 high).",
+      "Sector fund flows (Mahr 1405): فلزات اساسي +31.1B rials, محصولات شیمیایی +21.8B, بانكها و موسسات اعتباري +19.4B; outflows in استخراج کانه‌های فلزی −8.2B and مواد دارویی −4.4B (Kamandar fund-flow, 🟡 medium).",
+      "Primary Iranian sources unavailable: TSETMC, TSE Official Gateway, Codal, CBI, SECO all timed out or unreachable (source health, 🔴 low availability).",
+      "FMLI price conflict: Kamandar shows 28,520 (+1.75%) on 25 Azar; BRS options snapshot shows underlying ≈32,116 at event time 2026-12-19T15:11:30Z. Cannot reconcile without primary TSETMC (🔴 conflict).",
+      "Graph Intelligence regime: bullish (score 1.0, confidence 0.75) but derived from pipeline metadata, not fresh exchange prices (🟡 medium).",
+      "Options: BRS snapshot shows active FMLI calls (e.g., ضملی1427 strike 30,000 ITM, price 5,388, OI 14,363) but no synchronized IV/Greeks; data-quality warning applies (🟡 medium).",
+      "Global news digest: Brent oil mixed around $88–92; Iran sanctions/blockade and Pezeshkian economic-pressure themes; all items marked source_pending (🔴 low).",
+      "Macro data missing: no fresh CBI FX, gold, inflation, liquidity, or rates; factor coverage Partial for macro/inflation/liquidity (🔴 low).",
+      "Historical memory: recurring Bull/Base/Bear ≈0.45/0.40/0.15 for FMLI/TEDPIX, but price targets (FMLI 18,800–35,000) are stale relative to current ≈28,520."
+    ],
+    "market_regime": "Bull (last available session) / Transition (data stale); confidence 🟡 medium",
+    "evidence": [
+      {
+        "observation": "TEDPIX 10,378,505, +1.83%, +186,684; high 10,396,677; low 10,363,910",
+        "source": "Kamandar indices page (kamandar.ir/app/market/indices)",
+        "timestamp": "collected 2026-12-19T15:00:16Z; last trading day 25 Azar 1405",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Equal-weight index 3,239,561, +2.00%; breadth 641 positive / 108 negative / 8 unchanged",
+        "source": "Kamandar indices raw text",
+        "timestamp": "2026-12-19T15:00:16Z",
+        "confidence": "🟢 high"
+      },
+      {
+        "observation": "Fund net buying by industry (Mahr 1405): فلزات اساسي +31.1B, محصولات شیمیایی +21.8B, بانكها +19.4B; net selling: استخراج کانه فلزی −8.2B, مواد دارویی −4.4B",
+        "source": "Kamandar market report fund-flow table",
+        "timestamp": "collected 2026-12-19T14:58:29Z; report month مهر 1405",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "FMLI Kamandar price 28,520 (+1.75%) on 25 Azar; BRS options underlying ≈32,116",
+        "source": "Kamandar stocks page vs data/raw/brs_options_snapshot.json",
+        "timestamp": "Kamandar 25 Azar; BRS 2026-12-19T15:11:30Z",
+        "confidence": "🔴 low (conflict, unresolved)"
+      },
+      {
+        "observation": "TSETMC/TSE/Codal/CBI APIs all unavailable or timed out",
+        "source": "reports/babimind_source_health.json",
+        "timestamp": "2026-12-19T15:11:33Z",
+        "confidence": "🔴 high"
+      },
+      {
+        "observation": "Graph regime bullish, score 1.0, confidence 0.75",
+        "source": "reports/babimind_graph.json",
+        "timestamp": "2026-12-19T15:12:43Z",
+        "confidence": "🟡 medium"
+      }
+    ],
+    "macro": {
+      "dollar_rial": "No fresh CBI/TSETMC FX rate. News digest references rial pressure and sanctions themes but no executable number (🔴 low).",
+      "gold": "No fresh LBMA/WGC/CBI gold price (🔴 low).",
+      "rates_inflation": "No fresh CBI/SCI inflation or policy-rate data; factor coverage Partial (🔴 low).",
+      "liquidity": "No fresh monetary-base or liquidity data (🔴 low).",
+      "oil": "News digest: Brent swung between roughly $88 and $92 per barrel in late Nov/Dec 2026; supply-disruption and Hormuz themes; all items source_pending (🔴 low).",
+      "policy": "Pezeshkian-related news describes economic pressure, sanctions, and calls for unity/negotiation; no confirmed policy change (🔴 low)."
+    },
+    "industry_rotation": {
+      "1d": "Kamandar last session: فلزات اساسي +2.03%, شيميايي +1.92%, دارو +2.16%, فلزات اساسي volume 7.804B, خودرو 22.864B, بانكها 21.439B (volume leaders)",
+      "5d": "Kamandar index history shows consecutive gains from 8 Azar (+2.59%) through 15 Azar (+0.79%); no intraday 5-day series available",
+      "20d": "Fund flows (Mahr 1405): top net buyers فلزات اساسي (+31.1B), محصولات شیمیایی (+21.8B), بانكها (+19.4B); top net sellers استخراج کانه فلزی (−8.2B), مواد دارویی (−4.4B), خرده فروشی (−1.97B)",
+      "ranking": [
+        "1. فلزات اساسي (Basic Metals) — fund inflow + price strength",
+        "2. محصولات شیمیایی (Chemicals) — fund inflow +21.8B",
+        "3. بانكها و موسسات اعتباري (Banks) — fund inflow +19.4B",
+        "4. عرضه برق، گاز، بخاروآب گرم — +3.94B",
+        "5. استخراج کانه‌های فلزی — outflow −8.2B (avoid)"
+      ]
+    },
+    "symbols": {
+      "best_opportunities": [
+        {
+          "symbol": "فملی (FMLI)",
+          "evidence": "Kamandar 28,520 (+1.75%) on 25 Azar; BRS options show deep ITM call activity at 30,000 strike; pipeline thesis cites sales growth 183% YoY and profit growth 262% YoY (stale, from 1405/05). Price conflict vs BRS underlying ≈32,116 unresolved.",
+          "confidence": "🟡 medium"
+        },
+        {
+          "symbol": "میدکو",
+          "evidence": "Kamandar most-viewed: 9,020 (+2.97%) on 25 Azar",
+          "confidence": "🟡 medium"
+        },
+        {
+          "symbol": "خساپا",
+          "evidence": "Kamandar most-viewed: 911 (+2.94%) on 25 Azar; heavy options OI in ضسپا series",
+          "confidence": "🟡 medium"
+        }
+      ],
+      "risks": [
+        {
+          "symbol": "استخراج کانه‌های فلزی",
+          "evidence": "Fund outflow −8.2B rials in Mahr 1405; Kamandar sector index −0.33% (coal) / mixed",
+          "confidence": "🟡 medium"
+        },
+        {
+          "symbol": "مواد دارویی",
+          "evidence": "Fund outflow −4.4B rials; Kamandar +2.16% but fund flow negative",
+          "confidence": "🟡 medium"
+        },
+        {
+          "symbol": "فملی (chase risk)",
+          "evidence": "Already up from 19,950 (pipeline thesis price_1405_06_04) to 28,520; buying here chases an extended move without fresh volume confirmation",
+          "confidence": "🟡 medium"
+        }
+      ]
+    },
+    "funds_legal_persons": {
+      "activity": "Kamandar fund-flow (Mahr 1405) shows net buying concentrated in فلزات اساسي (+31.1B), محصولات شیمیایی (+21.8B), بانكها (+19.4B). Net selling in استخراج کانه فلزی (−8.2B), مواد دارویی (−4.4B).",
+      "reliability": "🟡 medium — secondary Kamandar source, monthly fund-report data, not real-time legal-person (Client Type) flow; TSETMC Client Type API unavailable.",
+      "smart_money_inference": "Cannot label smart money from fund flow alone; combine with volume, buyer power, and persistence once TSETMC data is restored."
+    },
+    "options": {
+      "note": "Expired options excluded. BRS snapshot (event 2026-12-19T15:11:30Z) is the only options source with Greeks/IV, but data-quality warning: no synchronized quote timestamp; completeness score is not a trade signal.",
+      "top_setups": [
+        {
+          "symbol": "ضستا6054",
+          "underlying": "شستا",
+          "type": "CALL",
+          "strike": 3250,
+          "status": "OTM",
+          "volume": 10,
+          ", ": 10,
+          ": ": 10
+        }
+      ]
+    }
   }
 }
