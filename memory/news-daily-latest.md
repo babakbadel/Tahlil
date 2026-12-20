@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-19 15:12 UTC
+# Daily Economic News Digest — 2026-12-20 10:35 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **24** · Total stored: **2500**
+> New items this run: **42** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| oil | Oil Prices Ease, Brent Drops To $89 Per Barrel - MarketForces Africa | MarketForces Africa | Fri, 18 Dec 2026 08:36 |
-| oil | Oil prices swung through 2026 as war with Iran disrupted shipping - qz.com | qz.com | Thu, 17 Dec 2026 15:56 |
-| oil | Oil Prices Diverge as Brent Ends the Week Above $90 - CEOWORLD magazine | CEOWORLD magazine | Sat, 19 Dec 2026 05:37 |
-| oil | Oil prices edge upward after biggest 2-day gain in 3 months - Transport Topics | Transport Topics | Fri, 18 Dec 2026 14:41 |
-| oil | Current price of oil as of December 16, 2026 - Yahoo Finance | Yahoo Finance | Wed, 16 Dec 2026 12:00 |
-| oil | Oil Prices Climb On Supply Risk, Brent Logs 4.8% Weekly Gain - MarketForces Africa | MarketForces Africa | Sat, 19 Dec 2026 14:48 |
-| oil | Oil prices rise after more ships are reportedly attacked in Gulf - MarketWatch | MarketWatch | Thu, 17 Dec 2026 12:39 |
-| geopolitics | U.S. blockade on Iran is straining the Navy, sources say - NBC News | NBC News | Sat, 19 Dec 2026 14:00 |
-| pezeshkian | Iran rations electricity: How deeply are US sanctions, blockade biting? - Al Jazeera | Al Jazeera | Wed, 25 Nov 2026 08:00 |
-| bourse | Rial rebounds and stocks soar, but Iranians still grapple with high prices - Al Jazeera | Al Jazeera | Thu, 18 Jun 2026 07:00 |
-| bourse | Iran reopened its stock market after 80 days of war: 72% of stocks fell, here's what it means - Moneycontrol.com | Moneycontrol.com | Tue, 19 May 2026 07:00 |
-| oil | سقوط ۶ درصدی نفت برنت - میز نفت | میز نفت | Sat, 19 Dec 2026 10:53 |
-| oil | نفت برنت دوباره صعود کرد - میز نفت | میز نفت | Sat, 19 Dec 2026 10:53 |
-| oil | قیمت نفت برنت به ۹۰ دلار رسید/دانشجو - خبرپو | خبرپو | Sat, 19 Dec 2026 06:28 |
-| oil | نفت برنت به ۸۸ دلار رسید - میز نفت | میز نفت | Sat, 19 Dec 2026 10:53 |
-| oil | نفت برنت به ۹۰ دلار رسید - میز نفت | میز نفت | Sat, 19 Dec 2026 10:53 |
-| oil | جهان نگران بازار نفت، ایران نگران تأمین گاز - naftiha.ir | naftiha.ir | Sat, 19 Dec 2026 13:58 |
-| oil | رشد هفتگی بیش از ۶ درصدی نفت برنت - انرژی پرس | انرژی پرس | Sat, 19 Dec 2026 06:03 |
-| macro_monetary | افزایش نرخ بهره در بانک‌های مرکزی مهم جهانی؛ آیا روند انقباض پولی ادامه دارد؟ - خبرپو | خبرپو | Sat, 19 Dec 2026 11:31 |
-| macro_monetary | چرا تورم ایران از روسیه و اوکراین پیشی گرفت؟؛ مهار شوک ارزی در آنجا و تعدیل نرخ ارز در اینجا - https://akhbarjahan.news/ | https://akhbarjahan.news/ | Sat, 19 Dec 2026 10:33 |
-| macro_monetary | ارزش ریال چگونه بازسازی می‌شود؟ از مهار تورم تا احیای تولید/مکتوب نامه - خبرپو | خبرپو | Sat, 19 Dec 2026 14:00 |
-| macro_monetary | مهار تورم از آدرس اشتباه - ایبِنا | ایبِنا | Thu, 17 Dec 2026 10:30 |
-| macro_monetary | تورم صفر بدون اصلاح سیاست پولی / انتقاد به اجرای سراسری طرح - صنعت مالی | صنعت مالی | Sat, 19 Dec 2026 13:30 |
-| macro_monetary | حمایت از حقوق‌بگیران با منابع غیرتورمی بانک مرکزی - ایبِنا | ایبِنا | Sat, 19 Dec 2026 12:18 |
-| oil | Oil Price Forecast: WTI and Brent Slide as Oil Supplies Increase - FXEmpire | FXEmpire | Tue, 24 Nov 2026 08:00 |
-| oil | Banks Hike Oil Price Forecasts on Prolonged Gulf Disruptions - EnergyNow.com | EnergyNow.com | Fri, 18 Dec 2026 22:38 |
-| oil | Can Elon Musk Really Launch Millions of Data Centers into Space - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 18 Dec 2026 23:00 |
-| geopolitics | Hormuz Negotiations Between Iran and US Stall as Oil Remains Above $116 - Energi.Media | Energi.Media | Sun, 25 Oct 2026 07:00 |
-| geopolitics | EXCLUSIVE: Iran ships some LPG, jet fuel despite US blockade, data shows - Reuters | Reuters | Fri, 16 Oct 2026 07:00 |
-| geopolitics | Three reasons Middle East oil supply is nearly back to pre-Iran war levels - BBC | BBC | Fri, 02 Oct 2026 07:00 |
-| geopolitics | Iran’s Main Oil Terminals Remain Empty as US Blockade Bites - gCaptain | gCaptain | Mon, 19 Oct 2026 07:00 |
-| geopolitics | Hormuz oil traffic is down 40 percent: Are Iran’s tanker attacks working? - Al Jazeera | Al Jazeera | Tue, 24 Nov 2026 08:00 |
-| geopolitics | Rezaei's threats have a history of outpacing reality - Iran International | Iran International | Wed, 16 Dec 2026 16:05 |
-| geopolitics | Examining Iran’s Import-Export Problem - Geopolitical Futures | Geopolitical Futures | Thu, 17 Dec 2026 11:00 |
-| geopolitics | US Treasury lifts Iran-related sanctions on six companies, nine tankers - The Jerusalem Post | The Jerusalem Post | Sat, 19 Dec 2026 09:39 |
-| pezeshkian | Iran’s Last 90 Million Barrels Could Mark the Start of a Bigger Cash Crisis - ascendants.in | ascendants.in | Sun, 04 Oct 2026 07:00 |
-| pezeshkian | Oil: 4% Jump after five losing sessions – Pezeshkian’s message that turned the tide - ProtoThema English | ProtoThema English | Thu, 24 Sep 2026 07:00 |
-| pezeshkian | Iran’s three branch heads meet, with Pezeshkian as host - Iran International | Iran International | Sun, 11 Oct 2026 07:00 |
-| pezeshkian | Iran, Russia eye joint oil and gas projects amid US blockade - Iran International | Iran International | Tue, 27 Oct 2026 07:00 |
-| fx | US-Israel-Iran War Latest Live News: Iranian Currency Hits Record Low at 2.4 Million Per Dollar as Inflation Surges 61.4 | The Sunday Guardian | Mon, 28 Sep 2026 07:00 |
+| macro_monetary | Pakistan hikes petrol price by Rs12.9 as US-Iran tensions push up oil prices - Arab News PK | Arab News PK | Tue, 08 Sep 2026 07:00 |
+| oil | Brent crude oil tops $116, a six-month high, as tensions swell in the Middle East - CNBC | CNBC | Fri, 23 Oct 2026 07:00 |
+| oil | Middle East Physical Crude Slides While Brent Hits Five-Month High - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 23 Oct 2026 07:00 |
+| oil | Crude oil prices and refinery margins generally increased throughout the third quarter - U.S. Energy Information Adminis | U.S. Energy Information Administration (EIA) (.gov) | Mon, 05 Oct 2026 07:00 |
+| oil | Brent crude climbs as Iran escalates ship attacks, but a crash is still possible - Invezz | Invezz | Sun, 20 Dec 2026 09:38 |
+| oil | Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027 - Coinpaper | Coinpaper | Sat, 19 Dec 2026 17:39 |
+| oil | Brent Crude Rises 0.40% to $90.02 as Murban Gains More Than 4% - Sada Elbalad English | Sada Elbalad English | Sun, 20 Dec 2026 00:43 |
+| oil | Brent And WTI Crude Oil Price Forecast: $7 Oil Price Gap In 2027 - Goldman - Exchange Rates UK | Exchange Rates UK | Sun, 20 Dec 2026 10:15 |
+| geopolitics | Mideast Oil Exports Rebound Even as Prices Remain Elevated - The New York Times | The New York Times | Tue, 29 Sep 2026 07:00 |
+| geopolitics | Ship strikes in Hormuz leave both sides with economic pain - Transport Topics | Transport Topics | Tue, 03 Nov 2026 08:00 |
+| geopolitics | Iranian Oil Moved Between Tankers as US Widens Blockade - Bloomberg.com | Bloomberg.com | Fri, 20 Nov 2026 08:00 |
+| geopolitics | The US got oil flowing through Hormuz again. Then Iran changed tactics - Ynetnews | Ynetnews | Sat, 19 Dec 2026 14:15 |
+| geopolitics | Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On - Bloomberg | Bloomberg | Thu, 17 Dec 2026 10:03 |
+| geopolitics | 'Will Deliver Crushing Blows': Iran Threatens US Over Naval Blockade In Hormuz - The Times of India | The Times of India | Sat, 19 Dec 2026 10:50 |
+| geopolitics | Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 18 Dec 2026 05:50 |
+| geopolitics | Iran's parliament approves new oil minister amid push to restore output - The Jerusalem Post | The Jerusalem Post | Sun, 20 Dec 2026 09:16 |
+| geopolitics | Iran sees no serious US negotiations as tanker strikes intensify - The Arab Weekly | The Arab Weekly | Fri, 18 Dec 2026 06:58 |
+| geopolitics | Iran Keeps Grappling Under the U.S. Blockade. Its Economy Contracted Over 10% in The First Six Months of its Calendar. - | International Business Times | Thu, 17 Dec 2026 14:18 |
+| geopolitics | Ending war and sanctions alone won’t revive Iran’s economy, experts warn - Iran International | Iran International | Sat, 19 Dec 2026 04:33 |
+| geopolitics | With little progress breaking U.S. blockade, Iran escalates attacks - The Washington Post | The Washington Post | Sat, 19 Dec 2026 18:00 |
+| geopolitics | Live: Deadly Israeli attacks on Gaza Strip as escalation continues - Al Jazeera | Al Jazeera | Sun, 20 Dec 2026 09:12 |
+| pezeshkian | Iran’s economic problems worsened due to falling oil revenues, factory destruction: President - A News | A News | Sat, 15 Aug 2026 07:00 |
+| pezeshkian | Pezeshkian: Trade route restrictions will not stop Iran’s economic activity - Roya News English | Roya News English | Sun, 20 Dec 2026 01:25 |
+| pezeshkian | Ex-Iran oil minister says his resignation had nothing to do with Trump’s claims - نورنیوز | نورنیوز | Wed, 07 Oct 2026 07:00 |
+| pezeshkian | Pezeshkian says economic war ‘more dangerous, more complex’ than military conflict - Yeni Safak English | Yeni Safak English | Fri, 18 Dec 2026 10:31 |
+| bourse | Iran's stock market surges despite war, currency crisis, worsening economy - The Jerusalem Post | The Jerusalem Post | Wed, 14 Oct 2026 07:00 |
+| gold | Coronavirus: How China has achieved a dramatic fall in new Covid-19 infections, from a strict lockdown to… - Tabnak | Tabnak | Sat, 14 Mar 2020 07:00 |
+| oil | رویترز: نفت خاورمیانه به سطح صادرات پیش از جنگ نزدیک شد - vista.ir | vista.ir | Fri, 18 Dec 2026 08:30 |
+| oil | امید به پایان جنگ، نفت را ارزان کرد - میز نفت | میز نفت | Sat, 19 Dec 2026 22:57 |
+| oil | نگرانی‌های انرژی: نفت در کانون توجه جهانی و گاز در اولویت ایران/ مرور یک هفته پربار در حوزه انرژی - ساعت 24 | ساعت 24 | Fri, 18 Dec 2026 17:05 |
+| oil | جهان بدون نفت ایران؛ تعادلی موقت یا نظمی تازه؟ - vista.ir | vista.ir | Sat, 19 Dec 2026 20:39 |
+| oil | هفته پرخبر بازار انرژی؛ نفت ۹۰ دلاری و بحران گاز ایران - پترو قلم | پترو قلم | Sat, 19 Dec 2026 10:35 |
+| oil | نفت ۹۰ دلاری و محدودیت تردد در هرمز؛ چرا واشنگتن برای توافق با ایران عجله ندارد؟ - چارسو اقتصاد | چارسو اقتصاد | Sun, 20 Dec 2026 07:17 |
+| oil | جهان بدون نفت ایران؛ تعادلی موقت یا نظمی تازه؟ - روزنامه دنیای اقتصاد | روزنامه دنیای اقتصاد | Sat, 19 Dec 2026 20:30 |
+| macro_monetary | آخرین اخبار - تامین مالی بانکی - vista.ir | vista.ir | Sat, 19 Dec 2026 11:39 |
+| macro_monetary | هشدار بانک مرکزی اروپا درباره ماندگاری تورم تا سال ۲۰۲۹ / نرخ بهره فعلی برای مهار تورم منطقه یورو کافی نیست - شهر خبر | شهر خبر | Sun, 20 Dec 2026 09:08 |
+| macro_monetary | افزایش نرخ بهره در بانک‌های مرکزی مهم جهانی؛ آیا روند انقباض پولی ادامه دارد؟ - شهر خبر | شهر خبر | Sat, 19 Dec 2026 11:31 |
+| macro_monetary | بانک مرکزی به استقبال مهار یا افزایش تورم می‌رود؟ - سیاست روز | سیاست روز | Sat, 19 Dec 2026 17:02 |
+| macro_monetary | تورم ایران بالاتر از روسیه و اوکراین در شرایط جنگی شد - trendha.ir | trendha.ir | Sat, 19 Dec 2026 11:51 |
+| macro_monetary | موج افزایش نرخ بهره در سال ۲۰۲۷ هم ادامه خواهد یافت - ایبِنا | ایبِنا | Sun, 20 Dec 2026 10:19 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-19 15:12 UTC | 24 new | 2500 total
+NEWS_DIGEST | 2026-12-20 10:35 UTC | 42 new | 2500 total
