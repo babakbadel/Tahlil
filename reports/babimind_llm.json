@@ -3,9 +3,11 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "report_type": "babiMind_market_report",
-    "generated_at": "2026-12-20T13:56:29Z",
-    "market_session": "28 Azar 1405 (last trading day per Kamandar); market closed on report date",
-    "primary_sources_status": "TSETMC, Codal, TSE, IFB unavailable (timeouts). Kamandar used as secondary market-structure evidence. Cross-checked where possible."
+    "model": "BabiMind",
+    "report_type": "full_market_decision",
+    "generated_at_utc": "2026-12-20T15:27:57Z",
+    "evidence_base": "repository_snapshot_2026-12-20",
+    "primary_data_status": "TSETMC_Codal_unavailable",
+    "confidence_note": "Missing primary exchange data; Kamandar used as secondary structure evidence only. Missing is not zero."
   }
 }
