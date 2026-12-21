@@ -6,10 +6,12 @@ Confidence is operational trust, not truth probability.
 |---|---|---:|---|---|
 | IMF Data API | ok | 0.600 | C | no |
 | World Bank API | ok | 0.600 | C | no |
+| FRED | ok | 0.600 | C | no |
 | EIA | ok | 0.600 | C | no |
 | JODI | ok | 0.600 | C | no |
 | World Gold Council | ok | 0.600 | C | no |
 | CFTC | ok | 0.600 | C | no |
+| UNCTADstat | ok | 0.600 | C | no |
 | FAOSTAT | ok | 0.600 | C | no |
 | WHO Data | ok | 0.600 | C | no |
 | World Bank Iran | ok | 0.600 | C | no |
@@ -36,7 +38,6 @@ Confidence is operational trust, not truth probability.
 | Statistics Canada | ok | 0.600 | C | no |
 | Australian Bureau of Statistics | ok | 0.600 | C | no |
 | Swiss National Bank | ok | 0.600 | C | no |
-| Deutsche Bundesbank | ok | 0.600 | C | no |
 | Banque de France | ok | 0.600 | C | no |
 | Argus Media | ok | 0.600 | C | no |
 | OPIS | ok | 0.600 | C | no |
@@ -45,7 +46,7 @@ Confidence is operational trust, not truth probability.
 | Fitch Ratings | ok | 0.600 | C | no |
 | MSCI | ok | 0.600 | C | no |
 | NYSE | ok | 0.600 | C | no |
-| Cboe | ok | 0.600 | C | no |
+| DTCC | ok | 0.600 | C | no |
 | FINRA | ok | 0.600 | C | no |
 | LSEG | ok | 0.600 | C | no |
 | FactSet | ok | 0.600 | C | no |
@@ -56,7 +57,6 @@ Confidence is operational trust, not truth probability.
 | Stimson Center | ok | 0.600 | C | no |
 | Middle East Institute | ok | 0.600 | C | no |
 | ACLED | ok | 0.600 | C | no |
-| UN Security Council | ok | 0.600 | C | no |
 | European Commission | ok | 0.600 | C | no |
 | UK FCDO | ok | 0.600 | C | no |
 | OPCW | ok | 0.600 | C | no |
@@ -80,11 +80,11 @@ Confidence is operational trust, not truth probability.
 | Atlantic Council | ok | 0.600 | C | no |
 | CSIS | ok | 0.600 | C | no |
 | RUSI | ok | 0.600 | C | no |
+| IRNA | ok | 0.600 | C | no |
+| ISNA | ok | 0.600 | C | no |
 | Mehr News | ok | 0.600 | C | no |
-| EcoIran | ok | 0.600 | C | no |
-| Tejarat News | ok | 0.600 | C | no |
+| Donya-e-Eqtesad | ok | 0.600 | C | no |
 | Fararu | ok | 0.600 | C | no |
-| Alef | ok | 0.600 | C | no |
 | CNN | ok | 0.600 | C | no |
 | France 24 | ok | 0.600 | C | no |
 | DW | ok | 0.600 | C | no |
@@ -99,7 +99,6 @@ Confidence is operational trust, not truth probability.
 | The Guardian | ok | 0.600 | C | no |
 | The Telegraph | ok | 0.600 | C | no |
 | The Times UK | ok | 0.600 | C | no |
-| Der Spiegel | ok | 0.600 | C | no |
 | Le Monde | ok | 0.600 | C | no |
 | La Tribune | ok | 0.600 | C | no |
 | The Moscow Times | ok | 0.600 | C | no |
@@ -122,15 +121,14 @@ Confidence is operational trust, not truth probability.
 | News24 | ok | 0.600 | C | no |
 | Daily Maverick | ok | 0.600 | C | no |
 | Brazil Journal | ok | 0.600 | C | no |
-| Folha de S.Paulo | ok | 0.600 | C | no |
 | Clarin | ok | 0.600 | C | no |
 | La Nacion Argentina | ok | 0.600 | C | no |
 | El Comercio Peru | ok | 0.600 | C | no |
 | El Universal Mexico | ok | 0.600 | C | no |
 | BIS Statistics | ok | 0.540 | C | no |
-| FRED | ok | 0.540 | C | no |
+| USGS Minerals | ok | 0.540 | C | no |
 | LBMA | ok | 0.540 | C | no |
-| UNCTADstat | ok | 0.540 | C | no |
+| Central Bank of Iran | ok | 0.540 | C | no |
 | Ministry of Petroleum | ok | 0.540 | C | no |
 | SHANA | ok | 0.540 | C | no |
 | Iran Open Data | ok | 0.540 | C | no |
@@ -139,49 +137,51 @@ Confidence is operational trust, not truth probability.
 | Kamandar Market Report | ok | 0.540 | C | no |
 | Ministry of Economic Affairs and Finance | ok | 0.540 | C | no |
 | National Iranian Oil Company | ok | 0.540 | C | no |
+| China National Bureau of Statistics | ok | 0.540 | C | no |
+| China Customs | ok | 0.540 | C | no |
 | India RBI | ok | 0.540 | C | no |
 | India MOSPI | ok | 0.540 | C | no |
+| Deutsche Bundesbank | ok | 0.540 | C | no |
 | SAMA | ok | 0.540 | C | no |
 | UAE Central Bank | ok | 0.540 | C | no |
 | Central Bank of Russia | ok | 0.540 | C | no |
 | EEX | ok | 0.540 | C | no |
 | ACER | ok | 0.540 | C | no |
+| Cboe | ok | 0.540 | C | no |
+| UN Security Council | ok | 0.540 | C | no |
 | NATO | ok | 0.540 | C | no |
 | Nikkei Asia | ok | 0.540 | C | no |
 | Kamandar | ok | 0.540 | C | no |
-| IRNA | ok | 0.540 | C | no |
-| ISNA | ok | 0.540 | C | no |
 | PANA | ok | 0.540 | C | no |
 | IMNA | ok | 0.540 | C | no |
-| Donya-e-Eqtesad | ok | 0.540 | C | no |
+| EcoIran | ok | 0.540 | C | no |
 | Eghtesad News | ok | 0.540 | C | no |
 | Bourse24 | ok | 0.540 | C | no |
+| Sedaye Bourse | ok | 0.540 | C | no |
 | Khabar Online | ok | 0.540 | C | no |
 | Tabnak | ok | 0.540 | C | no |
+| Alef | ok | 0.540 | C | no |
 | Mashregh News | ok | 0.540 | C | no |
 | Raja News | ok | 0.540 | C | no |
 | Aftab News | ok | 0.540 | C | no |
 | Hamshahri Online | ok | 0.540 | C | no |
-| RIA Novosti | ok | 0.540 | C | no |
+| Der Spiegel | ok | 0.540 | C | no |
+| TASS | ok | 0.540 | C | no |
 | Interfax | ok | 0.540 | C | no |
 | Global Times | ok | 0.540 | C | no |
-| USGS Minerals | ok | 0.450 | D | no |
-| Central Bank of Iran | ok | 0.450 | D | no |
-| China National Bureau of Statistics | ok | 0.450 | D | no |
-| China Customs | ok | 0.450 | D | no |
+| Folha de S.Paulo | ok | 0.540 | C | no |
+| ECB Data API | ok | 0.450 | D | no |
 | Central Bank of Turkey | ok | 0.450 | D | no |
 | US Treasury OFAC | ok | 0.450 | D | no |
-| Sedaye Bourse | ok | 0.450 | D | no |
-| TASS | ok | 0.450 | D | no |
+| RIA Novosti | ok | 0.450 | D | no |
 | RT | ok | 0.450 | D | no |
-| Statistical Center of Iran | unavailable | 0.150 | D | no |
 | Iran Chamber of Commerce | unavailable | 0.150 | D | no |
 | Iran Chamber Research Center | unavailable | 0.150 | D | no |
 | Tasnim | unavailable | 0.150 | D | no |
-| Fars | unavailable | 0.150 | D | no |
+| Statistical Center of Iran | unavailable | 0.135 | D | no |
 | Iran Energy Exchange | unavailable | 0.135 | D | no |
 | Rosstat | unavailable | 0.135 | D | no |
-| ECB Data API | unavailable | 0.113 | D | no |
+| Fars | unavailable | 0.135 | D | no |
 | TSE Official Gateway | unavailable | 0.113 | D | no |
 | TSETMC CDN Market Watch | unavailable | 0.113 | D | no |
 | TSETMC Instrument Search | unavailable | 0.113 | D | no |
@@ -215,6 +215,7 @@ Confidence is operational trust, not truth probability.
 | Shabestan | unavailable | 0.113 | D | no |
 | SNN | unavailable | 0.113 | D | no |
 | Eghtesad Online | unavailable | 0.113 | D | no |
+| Tejarat News | unavailable | 0.113 | D | no |
 | Bourse News | unavailable | 0.113 | D | no |
 | Iran Economist | unavailable | 0.113 | D | no |
 | Entekhab | unavailable | 0.113 | D | no |
@@ -239,7 +240,6 @@ Confidence is operational trust, not truth probability.
 | Platts | error | 0.060 | D | no |
 | Genscape | error | 0.060 | D | no |
 | Morningstar | error | 0.060 | D | no |
-| DTCC | error | 0.060 | D | no |
 | SEC EDGAR | error | 0.060 | D | no |
 | IISS | error | 0.060 | D | no |
 | RAND | error | 0.060 | D | no |
@@ -282,15 +282,15 @@ Confidence is operational trust, not truth probability.
 ## Routing
 
 Primary selection uses the highest-confidence healthy source in each topic/type group; lower-confidence sources remain fallbacks.
-- **macro** → primary: `IMF Data API`; fallback: World Bank API, UNData, Trading Economics
+- **macro** → primary: `IMF Data API`; fallback: World Bank API, FRED, UNData
 - **monetary** → primary: `Federal Reserve`; fallback: Bank of England, Bank of Japan, Swiss National Bank
 - **rates_fx** → primary: `Global Rates`; fallback: ECB Data API
 - **energy** → primary: `EIA`; fallback: Argus Media, OPIS, EEX
 - **oil** → primary: `JODI`; fallback: OilPrice, Rigzone, OPEC
-- **commodities** → primary: `Shanghai Futures Exchange`; fallback: USGS Minerals, S&P Global Commodity Insights, Platts
+- **commodities** → primary: `USGS Minerals`; fallback: Shanghai Futures Exchange, S&P Global Commodity Insights, Platts
 - **gold** → primary: `World Gold Council`; fallback: Kitco, LBMA
 - **positioning** → primary: `CFTC`; fallback: -
-- **trade** → primary: `WTO`; fallback: US Census Bureau, UNCTADstat, China Customs
+- **trade** → primary: `UNCTADstat`; fallback: WTO, US Census Bureau, China Customs
 - **agriculture** → primary: `FAOSTAT`; fallback: FAO Iran
 - **labor** → primary: `ILOStat`; fallback: BLS
 - **health** → primary: `WHO Data`; fallback: -
@@ -302,7 +302,7 @@ Primary selection uses the highest-confidence healthy source in each topic/type 
 - **ownership** → primary: `TSETMC Shareholders`; fallback: -
 - **market_breadth** → primary: `TSETMC Trade Top`; fallback: -
 - **price_history** → primary: `TSETMC Price History`; fallback: -
-- **iran_macro** → primary: `World Bank Iran`; fallback: IMF Iran, CEIC Iran, Iran Open Data
+- **iran_macro** → primary: `World Bank Iran`; fallback: IMF Iran, CEIC Iran, Central Bank of Iran
 - **iran_commodities** → primary: `Iran Mercantile Exchange`; fallback: -
 - **iran_energy** → primary: `Ministry of Petroleum`; fallback: SHANA, Iran Energy Exchange, Iran Power Grid Management
 - **iran_trade** → primary: `Iran Customs`; fallback: Iran Ports and Maritime Organization
@@ -327,7 +327,7 @@ Primary selection uses the highest-confidence healthy source in each topic/type 
 - **filings** → primary: `SEC EDGAR`; fallback: -
 - **markets** → primary: `FINRA`; fallback: Reuters Markets, Bloomberg Markets
 - **global_markets** → primary: `LSEG`; fallback: FactSet
-- **geopolitics** → primary: `Wilson Center`; fallback: Stimson Center, UN Security Council, Foreign Affairs
+- **geopolitics** → primary: `Wilson Center`; fallback: Stimson Center, Foreign Affairs, Foreign Policy
 - **policy** → primary: `Brookings Institution`; fallback: -
 - **europe_policy** → primary: `ECFR`; fallback: European Commission
 - **europe_economy** → primary: `Bruegel`; fallback: -
@@ -342,4 +342,4 @@ Primary selection uses the highest-confidence healthy source in each topic/type 
 - **china** → primary: `South China Morning Post`; fallback: -
 - **asia** → primary: `Nikkei Asia`; fallback: -
 - **crypto** → primary: `CoinDesk`; fallback: -
-- **news_events** → primary: `Mehr News`; fallback: EcoIran, Tejarat News, Fararu
+- **news_events** → primary: `IRNA`; fallback: ISNA, Mehr News, Donya-e-Eqtesad
