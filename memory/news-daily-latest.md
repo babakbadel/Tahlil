@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-21 12:23 UTC
+# Daily Economic News Digest — 2026-12-21 17:21 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **85** · Total stored: **2500**
+> New items this run: **50** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| macro_monetary | Gas pump price hits 8-month low to ease inflation worries - Transport Topics | Transport Topics | Tue, 17 Nov 2026 08:00 |
-| macro_monetary | Inflation jumps to its highest level since 2023. Here are 3 things costing a lot more - NPR | NPR | Tue, 12 May 2026 07:00 |
-| oil | Oil Prices Extend Declines as Rising Supply Pressures Brent and WTI Despite Hormuz Tensions - Yahoo Finance | Yahoo Finance | Wed, 25 Nov 2026 08:00 |
-| oil | Oil settles up $2 as traders weigh continued Hormuz ship attacks - Reuters | Reuters | Tue, 24 Nov 2026 08:00 |
-| oil | Current price of oil as of November 25, 2026 - Fortune | Fortune | Wed, 25 Nov 2026 08:00 |
-| oil | Oil Prices Today: Brent Hovers Near $93 Despite Hormuz Attacks, Why Supply Glut Is Keeping Bulls In Check - NDTV Profit | NDTV Profit | Wed, 18 Nov 2026 08:00 |
-| oil | Brent crude oil prices are nearing $91 per barrel following Iran's military actions. - Vietnam.vn | Vietnam.vn | Mon, 21 Dec 2026 01:52 |
-| oil | Brent crude oil prices are approaching the $91/barrel mark. - Vietnam.vn | Vietnam.vn | Mon, 21 Dec 2026 01:44 |
-| oil | Brent Crude Climbs Above $90 as Red Sea and Gulf Tanker Attacks Widen - Garowe Online | Garowe Online | Mon, 21 Dec 2026 07:39 |
-| oil | Brent Trapped Between Geopolitical Risks and Rising Supply. Forecast as of 21.12.2026 - LiteFinance | LiteFinance | Mon, 21 Dec 2026 10:08 |
-| oil | Oil Price 21 December 2026: Brent Back Above $90 a Barrel - Admirals | Admirals | Mon, 21 Dec 2026 09:39 |
-| oil | Iran intensifies attacks on Middle East shipping, oil prices rise - Crypto Briefing | Crypto Briefing | Sun, 20 Dec 2026 23:32 |
-| oil | Oil Price in UAE Today: Brent Holds Above $90 as Supply Concerns Return - Markets.com | Markets.com | Sun, 20 Dec 2026 16:01 |
-| oil | Crude oil continues to rally as attacks on tankers raise supply disruption concerns - The Times of India | The Times of India | Mon, 21 Dec 2026 01:50 |
-| oil | Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media | APAC Media | Mon, 21 Dec 2026 10:34 |
-| oil | Brent crude at $90.53/barrel: Mid-East tensions fuel oil market rally, tanker attacks raise concerns - Gulf News | Gulf News | Mon, 21 Dec 2026 04:33 |
-| oil | Oil prices rise amid tanker and infrastructure attacks by Iran, Houthis - Crypto Briefing | Crypto Briefing | Mon, 21 Dec 2026 05:05 |
-| oil | Crude Oil Jumps as Iran Widens Attacks, but Goldman, JPMorgan and BofA See Prices Falling in 2027 - Benzinga | Benzinga | Sun, 20 Dec 2026 17:30 |
-| oil | Oil Prices Today: Brent Hovers Near $90 As Iranian Tanker Attacks Keep Supply Fears Alive - NDTV Profit | NDTV Profit | Mon, 21 Dec 2026 00:26 |
-| oil | Fuel prices unchanged for 14th consecutive week - Taipei Times | Taipei Times | Sun, 20 Dec 2026 16:00 |
-| oil | Houthi drone hits Jeddah gas firm; Brent settled at $90 - globaloilshock.com | globaloilshock.com | Sun, 20 Dec 2026 21:25 |
-| oil | Oil prices climb as renewed Middle East attacks reignite supply concerns - Middle East Online | Middle East Online | Mon, 21 Dec 2026 09:45 |
-| oil | Oil price today: Brent retreats below $90 as Middle East shipping risks mount - Invezz | Invezz | Mon, 21 Dec 2026 10:55 |
-| oil | Crude oil prices gain amid rising security threat in Strait of Hormuz - BusinessLine | BusinessLine | Mon, 21 Dec 2026 04:14 |
-| oil | Crude Oil Prices Ease Globally, 21 Dec 2026 - CMB News | CMB News | Mon, 21 Dec 2026 07:48 |
-| oil | Houthis Hit Saudi Red Sea Port as Attacks Intensify - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 21 Dec 2026 12:06 |
-| oil | Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks - Nation Thailand | Nation Thailand | Mon, 21 Dec 2026 00:50 |
-| oil | Crude Oil Weekly Outlook: WTI and Brent Test Short-Term Resistance - Forex.com | Forex.com | Sun, 20 Dec 2026 15:33 |
-| oil | Brent crude tops $90 amid Middle East supply concerns - grafa.com | grafa.com | Mon, 21 Dec 2026 08:28 |
-| oil | Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports - FXEmpire | FXEmpire | Mon, 21 Dec 2026 02:01 |
-| oil | Brent crude tops $90 per barrel amid Middle East supply risks and 2027 outlook - UkrMedia News | UkrMedia News | Mon, 21 Dec 2026 09:06 |
-| oil | Oil Price Today (December 21): Brent crude rises to $91 as fresh strikes raises supply worries again. Wher - The Economi | The Economic Times | Mon, 21 Dec 2026 02:33 |
-| oil | Current price of oil as of Dec. 21, 2026 - Fortune | Fortune | Mon, 21 Dec 2026 08:03 |
-| oil | Iran War Deepens China's Dependence on U.S. Ethane - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 21 Dec 2026 08:30 |
-| oil | Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 21 Dec 2026 00:00 |
-| oil | How the Hormuz Crisis Is Redrawing India's Energy Map - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 20 Dec 2026 22:00 |
-| geopolitics | Iran Eyes $130 Oil While at Least 50 Tankers Sit Stuck in the Gulf - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 28 Oct 2026 07:00 |
-| geopolitics | Iran transfers crude oil between tankers as Aragchi urges break to US blockade - Türkiye Today | Türkiye Today | Fri, 20 Nov 2026 08:00 |
-| geopolitics | Iran warns countries aiding US blockade as Hormuz attacks intensify, Trump dismisses deal - Rudaw | Rudaw | Wed, 02 Dec 2026 08:00 |
-| geopolitics | Iran Seeks New Oil Export Routes Amid US Naval Blockade - International Business Times | International Business Times | Mon, 21 Dec 2026 12:03 |
+| macro_monetary | Rapid inflation, rising poverty: What a ‘worst-case’ fuel scenario looks like in the Philippines - Philstar.com | Philstar.com | Tue, 24 Mar 2026 07:00 |
+| macro_monetary | Can Malaysia afford to keep subsidising fuel amid energy crunch caused by Iran war? - CNA | CNA | Tue, 31 Mar 2026 07:00 |
+| macro_monetary | Which leading economies will pay the biggest price for the Iran war? - Financial Times | Financial Times | Mon, 09 Mar 2026 07:00 |
+| macro_monetary | Brazil to Subsidize Gasoline as Lula Ramps Up Election Stimulus - Bloomberg.com | Bloomberg.com | Wed, 13 May 2026 07:00 |
+| oil | Crude Oil Futures Fall on Muted Demand - Rediff Money | Rediff Money | Mon, 21 Dec 2026 06:29 |
+| oil | Iran Expands Attacks on Middle East Shipping; Brent Crude Tops $90, Up 49% This Year - BigGo Finance | BigGo Finance | Mon, 21 Dec 2026 01:05 |
+| oil | Crude Oil Prices Rise as Middle East Tensions Escalate - HDFC Sky | HDFC Sky | Mon, 21 Dec 2026 07:42 |
+| oil | Brent Crude Price: $114 on Seven-Tanker Claim, $117 or $108 - FinanceFeeds | FinanceFeeds | Tue, 15 Dec 2026 06:53 |
+| oil | Oil price today: Brent retreats below $90 as Middle East shipping risks mount - Invezz | Invezz | Mon, 21 Dec 2026 10:23 |
+| oil | Oil Prices Rise as Houthis Target Saudi Refineries Again - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 21 Dec 2026 05:45 |
+| oil | Oil Prices Hold Steady as Middle East Supply Risks Offset Global Oversupply Concerns - EnergyNow.com | EnergyNow.com | Mon, 21 Dec 2026 12:29 |
+| oil | Brent Climbs Above $90 as Hormuz Risks Keep Oil Markets Tight - FXEmpire | FXEmpire | Mon, 21 Dec 2026 13:37 |
+| oil | Oil prices on the rise as Mideast attacks threaten supply - Transport Topics | Transport Topics | Mon, 21 Dec 2026 13:47 |
+| oil | Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 21 Dec 2026 10:45 |
+| oil | Current price of oil as of December 21, 2026 - Fortune | Fortune | Mon, 21 Dec 2026 12:00 |
+| oil | Oil prices advance as Middle East attacks outweigh supply expectations - Reuters | Reuters | Mon, 21 Dec 2026 14:31 |
+| oil | Crude oil price today: Brent trades near $85 per barrel; what's the outlook - The Times of India | The Times of India | Mon, 14 Dec 2026 01:44 |
+| geopolitics | Iran’s IRGC says two oil tankers hit naval mines in Strait of Hormuz - Rudaw | Rudaw | Tue, 24 Nov 2026 08:00 |
+| geopolitics | US Blockade Has Succeeded In Stalling Iranian Oil Exports For The Past Seven Weeks - i24NEWS | i24NEWS | Tue, 01 Sep 2026 07:00 |
+| geopolitics | Iran, Qatar hold Hormuz talks as US blockade squeezes Iran oil exports - France 24 | France 24 | Thu, 27 Aug 2026 07:00 |
+| geopolitics | Iran’s efforts to offset US naval blockade fall short, economists warn - Iran International | Iran International | Thu, 26 Nov 2026 08:00 |
+| geopolitics | U.S. Navy blockade slashes Iran oil exports as Trump administration shifts to economic warfare - CNBC | CNBC | Fri, 28 Aug 2026 07:00 |
+| geopolitics | Blockade succeeds where sanctions failed as Iran oil exports stall - Reuters | Reuters | Tue, 01 Sep 2026 07:00 |
+| geopolitics | Iran Oil Export Routes: 7 Conditions Defy a Crippling US Blockade - Radio Rebelde - | Radio Rebelde - | Sun, 20 Dec 2026 08:00 |
+| geopolitics | Iran’s security establishment is taking over rationing and losing cover - Al Jazeera | Al Jazeera | Mon, 21 Dec 2026 08:05 |
+| pezeshkian | Iran’s president defends US talks as he lays bare economic strain - Iran International | Iran International | Mon, 18 May 2026 07:00 |
+| pezeshkian | Pezeshkian says Iranians must accept inflation as country is in war - Iran International | Iran International | Mon, 18 May 2026 07:00 |
+| pezeshkian | President's economic reality check fuels Iran's US deal debate - Iran International | Iran International | Thu, 25 Jun 2026 07:00 |
+| pezeshkian | Iran's Ghalibaf welcomes China’s rejection of new US sanctions, Pezeshkian says US economic pressure would 'fail' - Gulf | Gulf News | Thu, 27 Aug 2026 07:00 |
+| pezeshkian | Pezeshkian says Iran’s economic problems multiply as oil revenues fall - Saudi Gazette | Saudi Gazette | Sat, 15 Aug 2026 07:00 |
+| pezeshkian | Shafaq News..Pezeshkian: Iran will raise gasoline prices - شفق نيوز | شفق نيوز | Fri, 28 Aug 2026 07:00 |
+| pezeshkian | Iran’s president admits country faces ‘many problems,’ insists deal is best way forward - The Times of Israel | The Times of Israel | Sun, 23 Aug 2026 07:00 |
+| pezeshkian | Can Iran retaliate against countries that join US ‘economic war’? - Al Jazeera | Al Jazeera | Sun, 23 Aug 2026 07:00 |
+| pezeshkian | Iran's Pezeshkian admits US sanctions are hurting economy - Middle East Eye | Middle East Eye | Sat, 29 Aug 2026 07:00 |
+| pezeshkian | Bessent says Iran’s rulers will turn on each other, Pezeshkian warns of hard winter - Iran International | Iran International | Sat, 21 Nov 2026 08:00 |
+| pezeshkian | Iran President Pezeshkian calls for unity as US ramps up economic pressure - Al Jazeera | Al Jazeera | Sat, 05 Sep 2026 07:00 |
+| pezeshkian | Iran trade falls as Supreme Leader Khamenei urges less reliance on the U.S. dollar - CNBC | CNBC | Sat, 29 Aug 2026 07:00 |
+| pezeshkian | Iran’s economic problems worsened as Israel-US war damaged factories, cut oil sales: Pezeshkian - TRT World | TRT World | Sat, 15 Aug 2026 10:32 |
+| pezeshkian | Oil prices are little changed after Iran's president indicates Tehran wants war to end soon - CNBC | CNBC | Fri, 21 Aug 2026 07:00 |
+| bourse | TEDPIX gains 43,000 points on Tuesday - Tehran Times | Tehran Times | Tue, 18 Jul 2023 07:00 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-21 12:23 UTC | 85 new | 2500 total
+NEWS_DIGEST | 2026-12-21 17:21 UTC | 50 new | 2500 total

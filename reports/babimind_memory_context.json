@@ -1,86 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 81,
+  "historical_runs_available": 82,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-12-02T07:05:25.395594+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {
-        "bull": {
-          "probability": 0.42,
-          "label": "🟢 Bull",
-          "catalysts": [
-            "Copper breakout >$4.80/lb (LME inventory draw)",
-            "Real-money net buying returns ≥3 sessions",
-            "Hormuz de-escalation / Qatar mediation",
-            "Fiscal relief: gasoline subsidy maintained"
-          ],
-          "confirmation": [
-            "فملی closes >28,500 on expanding volume + real-money inflow",
-            "TEDPIX breadth >600 advancers",
-            "Equal-weight leads cap-weighted",
-            "Copper holds >$4.50/lb"
-          ],
-          "invalidation": [
-            "فملی <26,000 on volume",
-            "Copper <$4.00/lb",
-            "Real-money outflow accelerates",
-            "Hormuz closure / US-Iran kinetic conflict"
-          ],
-          "target": "TEDPIX >9,500,000 | فملی 30,000-33,000"
-        },
-        "base": {
-          "probability": 0.43,
-          "label": "🟡 Base",
-          "catalysts": [
-            "Steady sales growth 100%+ YoY for فملی",
-            "Stable copper $4.00-4.50",
-            "Managed FX regime (NIMA ~2.0-2.2M)",
-            "No new sanctions escalation"
-          ],
-          "confirmation": [
-            "فملی trades 26,000-29,000 moderate volume",
-            "Fundamental growth >100% YoY",
-            "Breadth 450-550"
-          ],
-          "invalidation": [
-            "Sales growth <50% YoY for 2 quarters",
-            "Copper -20%",
-            "USD/IRR >2.3M"
-          ],
-          "target": "TEDPIX 9,000,000-9,300,000 | فملی 27,000-29,000"
-        },
-        "bear": {
-          "probability": 0.15,
-          "label": "🔴 Bear",
-          "catalysts": [
-            "Copper breakdown <$3.50/lb",
-            "Volume collapse + breadth <300",
-            "Real-money outflow accelerates",
-            "US-Iran conflict / Hormuz closure",
-            "Gasoline hike → inflation spiral → rate hike"
-          ],
-          "confirmation": [
-            "فملی breaks <26,000 on expanding volume",
-            "Equal-weight leads down",
-            "Breadth <300"
-          ],
-          "invalidation": [
-            "Price rebounds >28,500 with volume",
-            "Fundamentals re-accelerate",
-            "Geopolitical de-escalation"
-          ],
-          "target": "TEDPIX <8,700,000 | فملی <25,000"
-        }
-      },
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [],
-      "fingerprint": "813e46d7f3afbd33797b"
-    },
     {
       "timestamp": "2026-12-03T04:21:12.472700+00:00",
       "provider": "openrouter",
@@ -943,6 +865,17 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "21a256a32bee966cb281"
+    },
+    {
+      "timestamp": "2026-12-21T12:27:13.342916+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": "Bull / Base / Bear with probabilities:\n- Bull: probability 0.45 (consistent across memory runs)\n- Base: probability 0.40\n- Bear: probability 0.15\n- Probabilities sum to 1.0 across all runs\n- Bull catalysts: copper breakout >$4.80/lb, real-money net buying ≥3 sessions, Hormuz de-escalation\n- Base catalysts: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime\n- Bear catalysts: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates\n- Invalidation signals defined for each scenario",
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "d858e1cc02d94e5f1268"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."
