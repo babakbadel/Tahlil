@@ -10,12 +10,15 @@ Confidence is operational trust, not truth probability.
 | FRED | ok | 0.600 | C | no |
 | EIA | ok | 0.600 | C | no |
 | JODI | ok | 0.600 | C | no |
+| USGS Minerals | ok | 0.600 | C | no |
 | World Gold Council | ok | 0.600 | C | no |
 | LBMA | ok | 0.600 | C | no |
 | CFTC | ok | 0.600 | C | no |
 | UNCTADstat | ok | 0.600 | C | no |
 | FAOSTAT | ok | 0.600 | C | no |
 | WHO Data | ok | 0.600 | C | no |
+| Ministry of Petroleum | ok | 0.600 | C | no |
+| SHANA | ok | 0.600 | C | no |
 | Iran Open Data | ok | 0.600 | C | no |
 | World Bank Iran | ok | 0.600 | C | no |
 | IMF Iran | ok | 0.600 | C | no |
@@ -24,12 +27,12 @@ Confidence is operational trust, not truth probability.
 | ICE Markets | ok | 0.600 | C | no |
 | Trading Economics | ok | 0.600 | C | no |
 | CEIC Iran | ok | 0.600 | C | no |
+| Global Rates | ok | 0.600 | C | no |
 | Kpler | ok | 0.600 | C | no |
 | Vortexa | ok | 0.600 | C | no |
 | MarineTraffic | ok | 0.600 | C | no |
 | Windy | ok | 0.600 | C | no |
-| Kamandar Market Report | ok | 0.600 | C | no |
-| National Iranian Oil Company | ok | 0.600 | C | no |
+| Ministry of Economic Affairs and Finance | ok | 0.600 | C | no |
 | WTO | ok | 0.600 | C | no |
 | Federal Reserve | ok | 0.600 | C | no |
 | US Treasury | ok | 0.600 | C | no |
@@ -40,11 +43,13 @@ Confidence is operational trust, not truth probability.
 | ONS UK | ok | 0.600 | C | no |
 | Bank of Japan | ok | 0.600 | C | no |
 | Japan Statistics Bureau | ok | 0.600 | C | no |
+| India RBI | ok | 0.600 | C | no |
 | Statistics Canada | ok | 0.600 | C | no |
 | Australian Bureau of Statistics | ok | 0.600 | C | no |
 | Swiss National Bank | ok | 0.600 | C | no |
 | Deutsche Bundesbank | ok | 0.600 | C | no |
 | Banque de France | ok | 0.600 | C | no |
+| Central Bank of Russia | ok | 0.600 | C | no |
 | Argus Media | ok | 0.600 | C | no |
 | OPIS | ok | 0.600 | C | no |
 | World Platinum Investment Council | ok | 0.600 | C | no |
@@ -52,7 +57,6 @@ Confidence is operational trust, not truth probability.
 | Fitch Ratings | ok | 0.600 | C | no |
 | MSCI | ok | 0.600 | C | no |
 | NYSE | ok | 0.600 | C | no |
-| Cboe | ok | 0.600 | C | no |
 | DTCC | ok | 0.600 | C | no |
 | FINRA | ok | 0.600 | C | no |
 | LSEG | ok | 0.600 | C | no |
@@ -89,6 +93,7 @@ Confidence is operational trust, not truth probability.
 | Atlantic Council | ok | 0.600 | C | no |
 | CSIS | ok | 0.600 | C | no |
 | RUSI | ok | 0.600 | C | no |
+| Kamandar | ok | 0.600 | C | no |
 | IRNA | ok | 0.600 | C | no |
 | ISNA | ok | 0.600 | C | no |
 | Mehr News | ok | 0.600 | C | no |
@@ -97,6 +102,7 @@ Confidence is operational trust, not truth probability.
 | Tejarat News | ok | 0.600 | C | no |
 | Fararu | ok | 0.600 | C | no |
 | Alef | ok | 0.600 | C | no |
+| Raja News | ok | 0.600 | C | no |
 | Aftab News | ok | 0.600 | C | no |
 | CNN | ok | 0.600 | C | no |
 | France 24 | ok | 0.600 | C | no |
@@ -110,6 +116,7 @@ Confidence is operational trust, not truth probability.
 | NPR | ok | 0.600 | C | no |
 | PBS NewsHour | ok | 0.600 | C | no |
 | The Guardian | ok | 0.600 | C | no |
+| The Telegraph | ok | 0.600 | C | no |
 | The Times UK | ok | 0.600 | C | no |
 | Der Spiegel | ok | 0.600 | C | no |
 | Le Monde | ok | 0.600 | C | no |
@@ -129,6 +136,7 @@ Confidence is operational trust, not truth probability.
 | Hindustan Times | ok | 0.600 | C | no |
 | Channel NewsAsia | ok | 0.600 | C | no |
 | Straits Times | ok | 0.600 | C | no |
+| Yonhap | ok | 0.600 | C | no |
 | Africanews | ok | 0.600 | C | no |
 | News24 | ok | 0.600 | C | no |
 | Daily Maverick | ok | 0.600 | C | no |
@@ -139,23 +147,18 @@ Confidence is operational trust, not truth probability.
 | El Comercio Peru | ok | 0.600 | C | no |
 | El Universal Mexico | ok | 0.600 | C | no |
 | The Block | ok | 0.600 | C | no |
-| ECB Data API | ok | 0.540 | C | no |
-| USGS Minerals | ok | 0.540 | C | no |
-| Central Bank of Iran | ok | 0.540 | C | no |
-| Ministry of Petroleum | ok | 0.540 | C | no |
-| SHANA | ok | 0.540 | C | no |
 | Shanghai Futures Exchange | ok | 0.540 | C | no |
-| Global Rates | ok | 0.540 | C | no |
-| Ministry of Economic Affairs and Finance | ok | 0.540 | C | no |
+| Kamandar Market Report | ok | 0.540 | C | no |
+| National Iranian Oil Company | ok | 0.540 | C | no |
+| China National Bureau of Statistics | ok | 0.540 | C | no |
 | China Customs | ok | 0.540 | C | no |
-| India RBI | ok | 0.540 | C | no |
 | India MOSPI | ok | 0.540 | C | no |
 | SAMA | ok | 0.540 | C | no |
 | UAE Central Bank | ok | 0.540 | C | no |
-| Central Bank of Russia | ok | 0.540 | C | no |
 | EEX | ok | 0.540 | C | no |
 | ACER | ok | 0.540 | C | no |
-| Kamandar | ok | 0.540 | C | no |
+| Cboe | ok | 0.540 | C | no |
+| Nikkei Asia | ok | 0.540 | C | no |
 | PANA | ok | 0.540 | C | no |
 | IMNA | ok | 0.540 | C | no |
 | Eghtesad News | ok | 0.540 | C | no |
@@ -164,24 +167,21 @@ Confidence is operational trust, not truth probability.
 | Khabar Online | ok | 0.540 | C | no |
 | Tabnak | ok | 0.540 | C | no |
 | Mashregh News | ok | 0.540 | C | no |
-| Raja News | ok | 0.540 | C | no |
 | Hamshahri Online | ok | 0.540 | C | no |
-| The Telegraph | ok | 0.540 | C | no |
 | RIA Novosti | ok | 0.540 | C | no |
 | RT | ok | 0.540 | C | no |
 | Global Times | ok | 0.540 | C | no |
 | Korea Herald | ok | 0.540 | C | no |
-| Yonhap | ok | 0.540 | C | no |
-| China National Bureau of Statistics | ok | 0.450 | D | no |
+| ECB Data API | ok | 0.450 | D | no |
+| Central Bank of Iran | ok | 0.450 | D | no |
 | Central Bank of Turkey | ok | 0.450 | D | no |
 | US Treasury OFAC | ok | 0.450 | D | no |
-| Nikkei Asia | ok | 0.450 | D | no |
 | Statistical Center of Iran | unavailable | 0.150 | D | no |
-| Iran Chamber of Commerce | unavailable | 0.150 | D | no |
 | Iran Chamber Research Center | unavailable | 0.150 | D | no |
 | Tasnim | unavailable | 0.150 | D | no |
 | Fars | unavailable | 0.150 | D | no |
 | Iran Energy Exchange | unavailable | 0.135 | D | no |
+| Iran Chamber of Commerce | unavailable | 0.135 | D | no |
 | Rosstat | unavailable | 0.135 | D | no |
 | TSE Official Gateway | unavailable | 0.113 | D | no |
 | TSETMC CDN Market Watch | unavailable | 0.113 | D | no |
@@ -262,6 +262,7 @@ Confidence is operational trust, not truth probability.
 | Bloomberg | error | 0.060 | D | no |
 | Financial Times | error | 0.060 | D | no |
 | Wall Street Journal | error | 0.060 | D | no |
+| MarketWatch | error | 0.060 | D | no |
 | Barron's | error | 0.060 | D | no |
 | The Economist | error | 0.060 | D | no |
 | Forbes | error | 0.060 | D | no |
@@ -276,7 +277,6 @@ Confidence is operational trust, not truth probability.
 | Indian Express | error | 0.060 | D | no |
 | Economic Times India | error | 0.060 | D | no |
 | The EastAfrican | error | 0.060 | D | no |
-| MarketWatch | error | 0.054 | D | no |
 | PBOC | error | 0.045 | D | no |
 
 ## Routing
@@ -284,7 +284,7 @@ Confidence is operational trust, not truth probability.
 Primary selection uses the highest-confidence healthy source in each topic/type group; lower-confidence sources remain fallbacks.
 - **macro** → primary: `IMF Data API`; fallback: World Bank API, FRED, UNData
 - **monetary** → primary: `BIS Statistics`; fallback: Federal Reserve, Bank of England, Bank of Japan
-- **rates_fx** → primary: `ECB Data API`; fallback: Global Rates
+- **rates_fx** → primary: `Global Rates`; fallback: ECB Data API
 - **energy** → primary: `EIA`; fallback: Argus Media, OPIS, EEX
 - **oil** → primary: `JODI`; fallback: OilPrice, Rigzone, OPEC
 - **commodities** → primary: `USGS Minerals`; fallback: Shanghai Futures Exchange, S&P Global Commodity Insights, Platts
