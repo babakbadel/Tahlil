@@ -1,19 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 86,
+  "historical_runs_available": 87,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-12-05T18:11:40.328717+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": "Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500; Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation; Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600; Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates; Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200; Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50; Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY; Invalidation: Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M; Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500; Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300; Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down; Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate; Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0)",
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [],
-      "fingerprint": "33f61550b3ec322449ee"
-    },
     {
       "timestamp": "2026-12-06T18:09:19.979278+00:00",
       "provider": "openrouter",
@@ -878,6 +867,17 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "19422f4a99b473d781cc"
+    },
+    {
+      "timestamp": "2026-12-24T15:22:06.467662+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": "Bull / Base / Bear with probabilities:\n- 🟢 Bull: probability 0.45\n  * Catalysts: copper breakout >$4.80/lb (LME inventory draw), real-money net buying returns ≥3 sessions, Hormuz de-escalation / Qatar mediation\n  * Confirmation: FMLI closes >30,000 on expanding volume + real-money inflow, TEDPIX breadth >600 advancers, Equal-weight leads cap-weighted, Copper holds >$4.50/lb\n  * Invalidation: FMLI <26,000 on volume, Copper <$4.00/lb, Real-money outflow accelerates, Hormuz closure / US-Iran kinetic conflict\n- 🟡 Base: probability 0.40\n  * Catalysts: steady sales growth 100%+ YoY for FMLI, stable copper $4.00-4.50, managed FX regime (NIMA ~2.0-2.2M), No new sanctions escalation\n  * Confirmation: FMLI trades 27,000-30,000 moderate volume, Fundamental growth >100% YoY, Breadth 450-550\n  * Invalidation: Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M\n- 🔴 Bear: probability 0.15\n  * Catalysts: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates, US-Iran conflict / Hormuz closure, gasoline hike → inflation → rate hike\n  * Confirmation: FMLI breaks <25,000 on expanding volume, Equal-weight leads down, Breadth <300\n  * Invalidation: Price rebounds >28,000 with volume, Fundamentals re-accelerate, Geopolitical de-escalation\n- Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0)",
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "2b9c999c5ba8ef2b5c4d"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."

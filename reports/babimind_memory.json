@@ -4959,7 +4959,85 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "2b9c999c5ba8ef2b5c4d"
+    },
+    {
+      "timestamp": "2026-12-24T16:43:23.855477+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.4,
+          "label": "🟢 Bull",
+          "target": "TEDPIX >10.5M / فملی >20,000 (stale thesis confirmation level)",
+          "catalysts": [
+            "Copper breakout >$4.80/lb",
+            "Real-money net buying returns ≥3 sessions",
+            "Hormuz de-escalation / sanctions relief",
+            "TSETMC data restoration with volume confirmation"
+          ],
+          "confirmation": [
+            "TEDPIX closes above 10,419,889 with breadth >600 advancers",
+            "فملی closes above confirmation level on expanding volume + real-money inflow",
+            "Copper holds >$4.50/lb"
+          ],
+          "invalidation": [
+            "فملی breaks below 18,800 (stale thesis risk line) on volume",
+            "Copper <$4.00/lb",
+            "Real-money outflow accelerates",
+            "Hormuz closure / US-Iran kinetic conflict"
+          ]
+        },
+        "base": {
+          "probability": 0.45,
+          "label": "🟡 Base",
+          "target": "TEDPIX 9.5–10.5M / فملی range-bound",
+          "catalysts": [
+            "Steady sales growth 100%+ YoY",
+            "Stable copper $4.00–4.50",
+            "Managed FX regime",
+            "No new sanctions escalation"
+          ],
+          "confirmation": [
+            "TEDPIX trades 9,500,000–10,500,000 with moderate volume",
+            "Breadth 450–550",
+            "Fundamental growth >100% YoY"
+          ],
+          "invalidation": [
+            "Sales growth <50% YoY for 2 quarters",
+            "Copper −20%",
+            "USD/IRR >2.3M"
+          ]
+        },
+        "bear": {
+          "probability": 0.15,
+          "label": "🔴 Bear",
+          "target": "TEDPIX <9.0M / فملی <18,800 (stale thesis)",
+          "catalysts": [
+            "Copper breakdown <$3.50/lb",
+            "Volume collapse + breadth <300",
+            "Real-money outflow accelerates",
+            "US-Iran conflict / Hormuz closure",
+            "Gasoline hike → inflation → rate hike"
+          ],
+          "confirmation": [
+            "فملی breaks below risk line on expanding volume",
+            "Equal-weight leads down",
+            "Breadth <300"
+          ],
+          "invalidation": [
+            "Price rebounds above confirmation with volume",
+            "Fundamentals re-accelerate",
+            "Geopolitical de-escalation"
+          ]
+        },
+        "probabilities_sum": 1.0
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "d33c5a41cb534f7aa2b4"
     }
   ],
-  "updated_at": "2026-12-24T15:22:06.473429+00:00"
+  "updated_at": "2026-12-24T16:43:23.860725+00:00"
 }
