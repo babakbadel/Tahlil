@@ -1,10 +1,25 @@
-# Daily Economic News Digest — 2026-12-24 12:05 UTC
+# Daily Economic News Digest — 2026-12-24 15:16 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **79** · Total stored: **2500**
+> New items this run: **15** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| geopolitics | Iran attacks threaten Gulf oil exports as shipping strikes escalate - Lloyd's List | Lloyd's List | Wed, 23 Dec 2026 13:28 |
+| geopolitics | Iran’s tanker war threatens its neighbors’ energy lifelines - Iran International | Iran International | Thu, 24 Dec 2026 00:08 |
+| geopolitics | Four oil tankers hit mines and catch fire in Strait of Hormuz: Iran - Euronews.com | Euronews.com | Thu, 24 Dec 2026 09:28 |
+| geopolitics | Oil steadies as Trump eases Iran fears amid tanker attacks - CNBC | CNBC | Thu, 24 Dec 2026 04:29 |
+| geopolitics | US blockade slashes Iran's crude exports to almost zero - Israel Hayom | Israel Hayom | Thu, 24 Dec 2026 05:39 |
+| geopolitics | The U.S. Wants to Keep Choking Off Iran's Oil Exports. It's Now Targeting Smuggling Through Iraq. - Yahoo | Yahoo | Thu, 24 Dec 2026 13:00 |
+| bourse | Iran's Tehran Stock Exchange reopens after 80 days since the beginning of war with US - CNBC TV18 | CNBC TV18 | Tue, 19 May 2026 07:00 |
+| bourse | 10-month stock market return tops 62% - Tehran Times | Tehran Times | Tue, 27 Jan 2026 08:00 |
+| gold | 'No Young Men Left' Women in Syria Are Marrying Men Online - Tabnak | Tabnak | Sun, 07 Jan 2018 08:00 |
+| oil | نفت در انتظار تحولات ایران؛ چرا قیمت‌ها عقب نشستند؟ - صفحه اقتصاد | صفحه اقتصاد | Thu, 24 Dec 2026 08:30 |
+| oil | قیمت نفت در پی کاهش نگرانی‌ها از تنش ایران و آمریکا کاهش یافت - صفحه اقتصاد | صفحه اقتصاد | Thu, 24 Dec 2026 06:54 |
+| oil | قیمت نفت برنت پس از سقوط سنگین آرام گرفت │ آخرین نرخ بازار جهانی چه تأثیری بر درآمد نفتی و هزینه انرژی دارد؟ - نبض قیمت | نبض قیمت | Thu, 24 Dec 2026 12:42 |
+| macro_monetary | مدیریت تقاضای احتیاطی؛ پیش‌شرط کنترل نوسانات ارزی - vista.ir | vista.ir | Thu, 24 Dec 2026 05:41 |
+| macro_monetary | تورم جنگ علیه ایران و مصائب بانک های مرکزی - مردم سالاری آنلاین | مردم سالاری آنلاین | Tue, 22 Dec 2026 13:06 |
+| macro_monetary | بودجه در محاصره؛ ایران در بن‌بست تأمین هزینه‌های سال ۱۴۰۶ - سایت ملیون ایران | سایت ملیون ایران | Wed, 23 Dec 2026 19:47 |
 | macro_monetary | US Average Gasoline Price Breaches $4 for First Time in a Month as Middle East Conflict and Peak Season Demand Fuel Infl | finance.biggo.com | Mon, 20 Jul 2026 07:00 |
 | macro_monetary | The Trump admin said energy costs were a small price to pay in Iran war, but U.S. consumers are paying nearly 8x more th | Fortune | Tue, 27 Oct 2026 07:00 |
 | oil | Brent crude oil stands at US$ 84.78 per barrel in December - Data Portuaria | Data Portuaria | Wed, 23 Dec 2026 18:22 |
@@ -30,25 +45,10 @@
 | oil | Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire - BusinessLine | BusinessLine | Thu, 24 Dec 2026 04:16 |
 | oil | Brent crude oil forecast: Goldman Sachs and Morgan Stanley see lower prices in 2027 - Invezz | Invezz | Thu, 24 Dec 2026 09:52 |
 | oil | Oil Price Today (December 24): Brent crude dips to $90 as Trump’s latest comments ease fears. Here’s what - The Economic | The Economic Times | Thu, 24 Dec 2026 02:16 |
-| oil | Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027? - Coinpaper | Coinpaper | Wed, 23 Dec 2026 18:47 |
-| oil | Futures Crude Oil Brent Chart daily - Finviz | Finviz | Mon, 21 Dec 2026 15:11 |
-| oil | Oil News: WTI and Brent Slip as War Premium Eases Despite Fresh Tanker Attack - FXEmpire | FXEmpire | Thu, 24 Dec 2026 11:08 |
-| oil | Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters | Reuters | Thu, 24 Dec 2026 11:08 |
-| oil | THE DAY BEFORE CHRISTMAS – Oil Prices Stabilize in Christmas Eve Trading After Sharp Selloff as Middle East Supply Risks | EnergyNow.com | Thu, 24 Dec 2026 11:28 |
-| oil | Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC | CNBC | Thu, 10 Dec 2026 08:00 |
-| oil | Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027? - CryptoRank | CryptoRank | Thu, 24 Dec 2026 03:44 |
-| oil | Brent Crude Price: $90.65 Close as Tankers Are Hit Off Iraq - globaloilshock.com | globaloilshock.com | Wed, 23 Dec 2026 20:48 |
-| oil | Brent crude oil price on Dec 24, 2026 at 5:00 PM EST - Robinhood | Robinhood | Wed, 23 Dec 2026 11:40 |
-| oil | Oil Price Forecast: WTI and Brent Slide as Trump Eases Iran Fears - FXEmpire | FXEmpire | Thu, 24 Dec 2026 06:50 |
-| oil | Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ | WSJ | Wed, 23 Dec 2026 20:13 |
-| oil | Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters | Reuters | Wed, 23 Dec 2026 20:20 |
-| geopolitics | Iran is running out of economic escape routes - Iran International | Iran International | Fri, 23 Oct 2026 07:00 |
-| geopolitics | Iran’s evasion network survives, but the crude feeding it has run dry - Iran International | Iran International | Fri, 23 Oct 2026 07:00 |
-| geopolitics | Iran crude exports fall near zero amid US naval blockade - Chosunbiz | Chosunbiz | Thu, 24 Dec 2026 02:28 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-24 12:05 UTC | 79 new | 2500 total
+NEWS_DIGEST | 2026-12-24 15:16 UTC | 15 new | 2500 total
