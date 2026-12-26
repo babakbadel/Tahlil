@@ -1,10 +1,15 @@
-# Daily Economic News Digest — 2026-12-26 14:42 UTC
+# Daily Economic News Digest — 2026-12-26 15:55 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **12** · Total stored: **2500**
+> New items this run: **5** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| geopolitics | Ghalibaf courts China as Iran's oil exports to its biggest buyer dry up - Iran International | Iran International | Sat, 26 Dec 2026 10:21 |
+| oil | نفت در آستانه ثبت رکورد سالانه / برنت به ۹۰ دلار رسید - مردم سالاری آنلاین - vista.ir | vista.ir | Fri, 25 Dec 2026 07:35 |
+| macro_monetary | عقب‌نشینی نرخ سود بین‌بانکی به ۳۳.۲۰ درصد؛ آیا چرخش سیاست انقباضی بانک مرکزی آغاز شد؟ - پلازا | پلازا | Sat, 26 Dec 2026 15:30 |
+| macro_monetary | آیا نظام بانکی جهان تا سال ۲۰۳۰ فرو می‌پاشد؟ از پیش‌بینی سال ۲۰۲۷ تا هک بانک‌ها و هشدار صندوق بین‌المللی پول - آسیانیوز  | آسیانیوز ایران | Fri, 25 Dec 2026 23:46 |
+| macro_monetary | چطور می‌توان ترمز تورم انتظاری را کشید؟ - خبرگزاری آنا | خبرگزاری آنا | Sat, 26 Dec 2026 06:39 |
 | macro_monetary | Dow CEO: “The die is cast” from Iran war for high petrochemical prices through the end of 2026 - Fortune | Fortune | Fri, 27 Mar 2026 07:00 |
 | oil | Oil Futures End Mixed Ahead of Holiday Weekend - WSJ | WSJ | Thu, 24 Dec 2026 19:21 |
 | oil | U.S. crude oil posts biggest monthly loss since March 2020 - CNBC | CNBC | Mon, 30 Nov 2026 08:00 |
@@ -40,15 +45,10 @@
 | geopolitics | Hormuz blockade brings Iran's oil exports to a near standstill - NoticiaCla | NoticiaCla | Thu, 24 Dec 2026 16:22 |
 | geopolitics | How is Iran exporting oil despite the US naval blockade? - Al Jazeera | Al Jazeera | Fri, 25 Dec 2026 18:24 |
 | geopolitics | Iran war live: Iranian naval forces says 3 tankers ablaze around Hormuz - Al Jazeera | Al Jazeera | Sat, 26 Dec 2026 10:55 |
-| geopolitics | From diplomatic gains to economic ruin: The winners and losers of the Hormuz crisis - Middle East Eye | Middle East Eye | Fri, 25 Dec 2026 11:20 |
-| geopolitics | Iran says facilitated Chinese ships’ passage through Hormuz - Arab News | Arab News | Fri, 25 Dec 2026 11:56 |
-| pezeshkian | Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn | Business Upturn | Fri, 25 Dec 2026 13:40 |
-| pezeshkian | Iran’s central bank warns economy may take 12 years to rebuild after war - Iran International | Iran International | Tue, 14 Apr 2026 07:00 |
-| pezeshkian | US-Iran war enters 6th month: Trade falls 35%, oil exports hit as sanctions reshape Tehran’s economy - The Financial Exp | The Financial Express | Sun, 30 Aug 2026 07:00 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-26 14:42 UTC | 12 new | 2500 total
+NEWS_DIGEST | 2026-12-26 15:55 UTC | 5 new | 2500 total
