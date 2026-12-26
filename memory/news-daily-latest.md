@@ -1,10 +1,22 @@
-# Daily Economic News Digest — 2026-12-26 11:25 UTC
+# Daily Economic News Digest — 2026-12-26 14:42 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **64** · Total stored: **2500**
+> New items this run: **12** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| macro_monetary | Dow CEO: “The die is cast” from Iran war for high petrochemical prices through the end of 2026 - Fortune | Fortune | Fri, 27 Mar 2026 07:00 |
+| oil | Oil Futures End Mixed Ahead of Holiday Weekend - WSJ | WSJ | Thu, 24 Dec 2026 19:21 |
+| oil | U.S. crude oil posts biggest monthly loss since March 2020 - CNBC | CNBC | Mon, 30 Nov 2026 08:00 |
+| geopolitics | Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil -  | Gulf News | Fri, 25 Dec 2026 00:56 |
+| geopolitics | Iran war live: Kataib Hezbollah issues warning over US embassy in Baghdad - Al Jazeera | Al Jazeera | Sat, 26 Dec 2026 12:25 |
+| geopolitics | Iran threatens to target US AI facilities in region if attacked again - The Express Tribune | The Express Tribune | Fri, 25 Dec 2026 22:05 |
+| geopolitics | Live - Iran says no serious ceasefire talks underway with US as war passes 300 days - Iran International | Iran International | Sat, 26 Dec 2026 12:06 |
+| bourse | Iran’s Economy Facing New Trouble With the Fall of the Stock Market - Iran Focus | Iran Focus | Mon, 17 Aug 2020 07:00 |
+| macro_monetary | پرسشی درباره نرخ دلار - vista.ir | vista.ir | Fri, 25 Dec 2026 20:41 |
+| macro_monetary | چرا تورم کالا از تورم خدمات پیشی گرفت؟ / بهبود پایدار وضعیت تورمی در گرو کاهش نااطمینانی‌های سیاسی و اقتصادی - vista.ir | vista.ir | Sat, 26 Dec 2026 13:01 |
+| macro_monetary | اینفوگرافی / کاهش نرخ سود بین‌بانکی؛ عقب‌نشینی بانک مرکزی از سیاست پولی سخت‌گیرانه؟ - صفحه اقتصاد | صفحه اقتصاد | Sat, 26 Dec 2026 11:28 |
+| macro_monetary | صندوق‌های ارزی، ابزار جدید تقاضای ارز - تهران پرس | تهران پرس | Thu, 24 Dec 2026 05:48 |
 | macro_monetary | Global economy takes gut punch from war in Iran, with nobody untouched the longer it goes on - Fortune | Fortune | Sun, 29 Mar 2026 07:00 |
 | oil | Momentum behind WTI and Brent crude oil price gains is waning - Moomoo | Moomoo | Wed, 21 Oct 2026 07:00 |
 | oil | Oil prices fall as Trump rules out further military action against Iran - Anadolu Ajansı | Anadolu Ajansı | Wed, 23 Dec 2026 07:34 |
@@ -33,22 +45,10 @@
 | pezeshkian | Iran’s oil dilemma: IRGC promises an economy beyond crude exports as sanctions bite - Business Upturn | Business Upturn | Fri, 25 Dec 2026 13:40 |
 | pezeshkian | Iran’s central bank warns economy may take 12 years to rebuild after war - Iran International | Iran International | Tue, 14 Apr 2026 07:00 |
 | pezeshkian | US-Iran war enters 6th month: Trade falls 35%, oil exports hit as sanctions reshape Tehran’s economy - The Financial Exp | The Financial Express | Sun, 30 Aug 2026 07:00 |
-| fx | Iran’s rial sinks close to three million per US dollar on open market - London Daily News | London Daily News | Mon, 30 Nov 2026 08:00 |
-| fx | The Devaluation of Iran’s Rial Has Accelerated - Iran Focus | Iran Focus | Mon, 10 Feb 2025 08:00 |
-| fx | Iran’s rial plunges to record low of more than 2.2 million per dollar amid renewed US-Iran strikes - Moneycontrol.com | Moneycontrol.com | Thu, 03 Sep 2026 07:00 |
-| fx | Iran’s rial falls past 2.45 million against US dollar - Iran International | Iran International | Mon, 28 Sep 2026 07:00 |
-| fx | Iranian rial hits fresh record low as US dollar tops 2.5M in free market - Anadolu Ajansı | Anadolu Ajansı | Tue, 29 Sep 2026 07:00 |
-| bourse | Iran's stock rally attracts new traders - BBC | BBC | Mon, 09 Dec 2002 08:00 |
-| bourse | Iran Parliament's Economic Committee Chair Says Tehran Stock Exchange Is "Manipulated" - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Sat, 05 Sep 2020 07:00 |
-| bourse | Tehran Stock Market Index Surpasses 9 Million Points as Dollar Tops 300,000 Toman: 8 outlets compared - NewsCord | NewsCord | Mon, 30 Nov 2026 08:00 |
-| oil | شوک به بازار جهانی نفت؛ برنت به ۹۰ دلار رسید و رکورد سالانه در راه است! - vista.ir | vista.ir | Fri, 25 Dec 2026 07:40 |
-| oil | قیمت نفت برنت نزدیک ۹۱ دلار ماند؛ WTI کاهش یافت/ایران فوری - خبرپو | خبرپو | Fri, 25 Dec 2026 10:21 |
-| oil | قیمت نفت برنت در مسیر افزایش سالانه ۴۸ درصدی - ساعت 24 | ساعت 24 | Fri, 25 Dec 2026 05:40 |
-| oil | نفت برنت در آستانه رشد سالانه ۴۸ درصدی / بازار زیر سایه تنش‌های خاورمیانه - vista.ir | vista.ir | Fri, 25 Dec 2026 05:55 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-26 11:25 UTC | 64 new | 2500 total
+NEWS_DIGEST | 2026-12-26 14:42 UTC | 12 new | 2500 total
