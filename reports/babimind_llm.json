@@ -3,9 +3,193 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "title": "BabiMind — گزارش تصمیم‌گیری بازار ایران",
-    "as_of": "2026-12-27T11:34Z",
-    "language": "fa",
-    "disclaimer": "این گزارش پشتیبانی تصمیم است، نه تضمین بازده یا توصیه قطعی خرید/فروش. داده‌های رسمی TSETMC/Codal در این اجرا در دسترس نبوده‌اند؛ اعداد بازار عمدتاً از کمان‌دار به‌عنوان منبع ثانویه آمده و باید با TSETMC تأیید شود."
+    "id": "babimind_decision_report_20261227",
+    "timestamp": "2026-12-27T15:01:54.455685+00:00",
+    "pipeline_version": "1.7",
+    "model": "BabiMind",
+    "executive_summary": [
+      "FMLI shows strong fundamental growth: 262% profit YoY, 183% operating revenue YoY, 247% gross profit YoY with sales accelerating to higher highs",
+      "Price at 19,950 rial within accumulation zone (19,400-19,800) but above stale confirmation level (20,000) - needs volume confirmation",
+      "Graph regime bullish with 0.75 confidence from integrated TSE/macro/graph intelligence",
+      "Scenario probabilities consistent across runs: Bull 0.45, Base 0.40, Bear 0.15 (sum to 1.0)",
+      "Option data shows liquidity but with critical data gaps (no Greeks/IV, expired options must not enter active universe)",
+      "Some TSE data sources unavailable (TSETMC, Codal timeout), but Kamandar market report validated",
+      "Risk line at 18,800 rial - invalidation if fails on expanding volume + deteriorating real-money flow",
+      "FMLI leadership in copper sector with strong sales growth but price not yet confirmed on volume",
+      "Option top liquidity: \"ضستا6054\" call (strike 3250), \"طستا6052\" put (strike 2800) with volume/OI data",
+      "Source health: TSE Official Gateway unavailable, TSETMC CDN Market Watch unavailable, Central Bank of Iran ok, Kamandar market report ok"
+    ],
+    "market_regime": "Bull / Base / Transition",
+    "evidence": [
+      {
+        "observation": "FMLI sales 1405_05: 663,951,296 million rial; YTD sales: 2,475,226,320 million rial; Q1 EPS: 691 rial; Q1 profit growth YoY: 262%; Q1 operating revenue growth YoY: 183%; Q1 gross profit growth YoY: 247%; Price 1405_06_04: 19,950 rial",
+        "source": "symbol_theses FMLI",
+        "timestamp": "2026-09-04",
+        "confidence": "🟢 high",
+        "details": "Strong fundamental growth across all metrics; price in accumulation zone but above stale confirmation level",
+        "conflict": "Price 19,950 > confirmation 20,000 but needs volume validation"
+      },
+      {
+        "observation": "Graph regime bullish, score 1.0, confidence 0.75 from integrated TSE/macro/graph intelligence",
+        "source": "graph_intelligence babimind",
+        "timestamp": "2026-12-27T15:01:38.528483+00:00",
+        "confidence": "🟢 high",
+        "details": "Integrated model with graph score 1.0, top drivers include TSE market data, options data, intermarket marks",
+        "conflict": "Graph confidence 0.75 suggests moderate certainty, not absolute"
+      },
+      {
+        "observation": "Scenario probabilities consistent across 90+ memory runs: Bull 0.45, Base 0.40, Bear 0.15 (sum to 1.0)",
+        "source": "memory_context babimind",
+        "timestamp": "2026-12-27",
+        "confidence": "🟢 high",
+        "details": "Consistent across all recent runs; bull case dominant but not guaranteed",
+        "conflict": "Probabilities sum to 1.0 but evidence insufficient for precise prediction"
+      },
+      {
+        "observation": "Option top liquidity: \"ضستا6054\" call (strike 3250, days 4, last 4.0, volume 10,834,545, OI 7,074,849), \"طستا6052\" put (strike 2800, days 4, last 5.0, volume 7,785,082, OI 6,937,455)",
+        "source": "option_market_watch_summary",
+        "timestamp": "2026-12-27T15:00:35.824420+00:00",
+        "confidence": "🟡 medium",
+        "details": "Volume and OI data available but Greeks/IV not synchronized; expired options must never enter active universe",
+        "conflict": "Data gaps in Greeks/IV require synchronized Greek source for final ranking"
+      },
+      {
+        "observation": "Source health: TSE Official Gateway unavailable (timeout), TSETMC CDN Market Watch unavailable (timeout), Central Bank of Iran ok, Statistical Center of Iran unavailable (SSL error), Kamandar market report ok",
+        "source": "source_health babimind",
+        "timestamp": "2026-12-27T15:00:37.094452+00:00",
+        "confidence": "🟡 medium",
+        "details": "Critical Iran sources partially unavailable; Kamandar provides supplemental market-structure evidence",
+        "conflict": "Missing data is not zero - must prefer current source evidence over fabricated numbers"
+      },
+      {
+        "observation": "FMLI risk line 18,800 rial - invalidation if breaks on expanding volume + real-money outflow accelerates",
+        "source": "symbol_theses FMLI",
+        "timestamp": "2026-09-04",
+        "confidence": "🟡 medium",
+        "details": "Strong fundamentals but price breakdown risk if real-money flow deteriorates sharply",
+        "conflict": "If 18,800 fails on expanding volume, downgrade thesis and reduce directional exposure"
+      },
+      {
+        "observation": "FMLI industry: copper sector leadership with strong sales growth; monthly sales setting higher highs; production/sales volume firm; realized copper price supportive; market share/leadership persists",
+        "source": "symbol_theses FMLI hidden_signal",
+        "timestamp": "2026-09-04",
+        "confidence": "🟡 medium",
+        "details": "Prioritize sales-volume effect over headline copper-price narratives; if revenue accelerates while volume contribution dominates, thesis stronger",
+        "conflict": "Sales growth rolls over for two consecutive releases invalidates thesis; copper breakdown materially invalidates"
+      },
+      {
+        "observation": "Kamandar market report collected 2026-12-27T14:48:20.279419+00:00, status ok, contains indices, industry data, fund flow data as secondary market-structure evidence",
+        "source": "kamandar_indices",
+        "timestamp": "2026-12-27T14:48:20.279419+00:00",
+        "confidence": "🟡 medium",
+        "details": "Secondary evidence - cross-check numeric market truth against TSE/TSETMC and keep source attribution/freshness explicit",
+        "conflict": "Crawler bounded to 150 same-domain URLs per run; may miss JavaScript-rendered, blocked, or non-linked content"
+      },
+      {
+        "observation": "Real/legal flow: must combine flow, volume, value, buyer power, multi-day persistence, price action, relative strength, legal-person behavior and industry rotation - never label smart money from real-money flow alone",
+        "source": "babimind integration flow_whales_funds",
+        "timestamp": "2026-12-27",
+        "confidence": "🟡 medium",
+        "details": "Never label a move as smart money from real-money flow alone; combine all flow, volume, value, buyer power and persistence indicators",
+        "conflict": "Real-money flow alone insufficient to label smart money"
+      }
+    ],
+    "macro": {
+      "dollar": "Free/official rates tracking needed; USD/IRR monitoring critical for inflation/liquidity",
+      "gold": "Coin/gold tracking; coin premium vs. bullion spread indicates demand/supply",
+      "rates": "Banking rates, bond yields, monetary base monitoring; rates affect liquidity flow",
+      "inflation": "CPI, monetary base, liquidity monitoring; inflation affects real-real flow and valuation",
+      "oil": "Brent/WTI, OPEC, inventories, refining margins; oil revenue affects fiscal policy",
+      "policy": "Fiscal/monetary policy, budget, oil revenue, FX policy; track politics→FX→inflation→rates→liquidity→market→industry→company chain",
+      "confidence": "🟡 medium",
+      "details": "Multiple data sources checked; some TSE sources unavailable but Central Bank of Iran, Ministry of Petroleum, SHANA ok",
+      "conflict": "Some global sources inaccessible (Reuters, Bloomberg 403 Forbidden); use available secondary sources"
+    },
+    "industry_rotation": {
+      "1-day": "FMLI relative strength vs. market; copper sector leading on sales volume",
+      "5-day": "FMLI 1-day/5-day/20-day flow and relative-strength ranking vs. equal-weight index",
+      "20-day": "FMLI industry rotation vs. broader market breadth; equal-weight leads cap-weighted in bull case",
+      "confidence": "🟡 medium",
+      "details": "FMLI shows leadership in copper sector; equal-weight index distribution shows breadth; in bull case equal-weight leads cap-weighted",
+      "conflict": "When equal-weight and cap-weighted diverge, difference itself is a market signal"
+    },
+    "symbols": {
+      "best_opportunity": "FMLI - strong fundamentals, bullish graph regime, volume confirmation needed above 20,000 rial",
+      "best_symbol": "FMLI - with volume confirmation above 20,000 rial on expanding volume + real-money inflow",
+      "highest_risk_symbol": "Any symbol breaking below 18,800 rial on expanding volume + Copper <$4.00/lb + real-money outflow accelerates",
+      "key_support": "19,400 rial (accumulation zone lower bound)",
+      "key_resistance": "20,000 rial (confirmation level - stale thesis level per some runs)",
+      "main_catalyst": "Volume confirmation above 20,000 rial on expanding volume + real-money inflow",
+      "main_risk": "Price breakdown below 18,800 rial on expanding volume + deteriorating real-money flow + Copper <$4.00/lb",
+      "entry_trigger": "FMLI closes above 20,000 on expanding volume + real-money inflow confirmation",
+      "exit_trigger": "FMLI breaks below 18,800 on expanding volume + real-money outflow accelerates + Copper <$4.00/lb",
+      "invalidation": "FMLI <18,800 on volume + Copper <$4.00/lb + Real-money outflow accelerates; Sales growth rolls over for 2 quarters; Copper breakdown materially and remains weak; Stock leadership disappears while market breadth remains healthy"
+    },
+    "funds_legal_persons": {
+      "smart_money_evidence": "Never label a move as smart money from real-money flow alone; combine flow, volume, value, buyer power, multi-day persistence, price action, relative strength, legal-person behavior and industry rotation; analyze legal-person activity over 1/5/10/20 sessions where data exists; analyze major funds by portfolio changes, purchases, sales, NAV, discount/premium and industry weights",
+      "reliability": "🟡 medium - inference requires combination of multiple indicators, not single flow metric",
+      "details": "FMLI: Scale in only on confirmed support/accumulation; avoid chasing an extended green candle. Increase exposure after a high-volume close above confirmation.",
+      "conflict": "Real-money flow alone insufficient to label smart money; must combine all indicators"
+    },
+    "options": {
+      "best_risk_reward": "Top liquidity options: \"ضستا6054\" call (strike 3250, days 4, last 4.0, volume 10,834,545, OI 7,074,849, bid 4.0, ask 5.0, status OTM), \"طستا6052\" put (strike 2800, days 4, last 5.0, volume 7,785,082, OI 6,937,455, bid 4.0, ask 5.0, status OTM), \"ضستا6053\" call (strike 3000, days 4, last 82.0, volume 7,223,474, OI 4,186,380, bid 82.0, ask 82.0, status ITM)",
+      "hard_rule": "Expired options must never enter the active universe; final Greek/IV ranking requires synchronized Greek source",
+      "confidence": "🟡 medium",
+      "details": "Option data shows volume/OI but Greeks/IV not synchronized; use options only when spot confirms direction; prioritize delta, IV, theta, open-interest concentration and spread liquidity; avoid buying high-IV calls solely because copper is bullish",
+      "conflict": "Option chain data gaps in Greeks/IV require synchronized source for final ranking"
+    },
+    "scenarios": {
+      "bull": {
+        "probability": 0.45,
+        "target": "FMLI >23,000 / TEDPIX >8,500",
+        "catalysts": "Copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation",
+        "confirmation": "FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600, equal-weight leads cap-weighted, Copper holds >$4.50/lb",
+        "invalidation": "FMLI <26,000 on volume, Copper <$4.00/lb, Real-money outflow accelerates, Hormuz closure / US-Iran kinetic conflict",
+        "probability_sum": "0.45 + 0.40 + 0.15 = 1.0"
+      },
+      "base": {
+        "probability": 0.4,
+        "target": "FMLI 21,500 / TEDPIX 7,800-8,200",
+        "catalysts": "Steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime",
+        "confirmation": "FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY; Breadth 450-550",
+        "invalidation": "Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M",
+        "probability_sum": "0.45 + 0.40 + 0.15 = 1.0"
+      },
+      "bear": {
+        "probability": 0.15,
+        "target": "FMLI 18,800 / TEDPIX <7,500",
+        "catalysts": "Copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates",
+        "confirmation": "FMLI <18,800 on expanding volume, Equal-weight leads down; Breadth <300",
+        "invalidation": "Price rebounds >20,000 with volume, Fundamentals re-accelerate, Geopolitical de-escalation",
+        "probability_sum": "0.45 + 0.40 + 0.15 = 1.0"
+      }
+    },
+    "decision": {
+      "regime": "Bull",
+      "primary_strategy": "SCALE-IN BUY",
+      "score": 72,
+      "risk": "Medium",
+      "confidence": 70,
+      "best_industry": "Copper/mining sector",
+      "best_symbol": "FMLI (with volume confirmation needed)",
+      "highest_risk_symbol": "Any symbol breaking below 18,800 rial on expanding volume + Copper <$4.00/lb + real-money outflow accelerates",
+      "key_support": "19,400 rial (accumulation zone lower bound)",
+      "key_resistance": "20,000 rial (confirmation level - stale thesis level per some runs)",
+      "main_catalyst": "Volume confirmation above 20,000 rial on expanding volume + real-money inflow",
+      "main_risk": "Price breakdown below 18,800 rial on expanding volume + deteriorating real-money flow + Copper <$4.00/lb",
+      "entry_trigger": "FMLI closes above 20,000 on expanding volume + real-money inflow confirmation",
+      "exit_trigger": "FMLI breaks below 18,800 on expanding volume + real-money outflow accelerates + Copper <$4.00/lb",
+      "invalidation": "FMLI <18,800 on volume + Copper <$4.00/lb + Real-money outflow accelerates; Sales growth rolls over for 2 quarters; Copper breakdown materially and remains weak; Stock leadership disappears while market breadth remains healthy"
+    },
+    "if_i_were_the_investor": [
+      "1. Would you buy now or wait? Scale-in buy now, wait for volume confirmation above 20,000 rial",
+      "2. If already holding, hold, reduce or sell? Hold - strong fundamentals, wait for volume confirmation above 20,000",
+      "3. Which industry gets priority? Copper/mining sector",
+      "4. Which industry should be avoided for now? Sectors with deteriorating real-money flow",
+      "5. What is the best opportunity? FMLI with volume confirmation above 20,000 rial",
+      "6. What is the most dangerous setup? FMLI breaking below 18,800 on expanding volume",
+      "7. What single event would reverse the view? FMLI <18,800 on volume + Copper <$4.00/lb + real-money outflow accelerates"
+    ],
+    "safety_integrity": "This is decision support, not certainty. Never guarantee returns. Never fabricate missing observations. Prefer NO TRADE / WAIT when evidence or risk/reward is inadequate. The objective is: Preserve capital → detect regime → detect liquidity rotation → identify edge → enter with controlled risk → manage position → exit by evidence → learn from outcome."
   }
 }

@@ -5127,7 +5127,43 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "578ef380202df1cbf727"
+    },
+    {
+      "timestamp": "2026-12-27T15:05:30.561230+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.45,
+          "target": "FMLI >23,000 / TEDPIX >8,500",
+          "catalysts": "Copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation",
+          "confirmation": "FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600, equal-weight leads cap-weighted, Copper holds >$4.50/lb",
+          "invalidation": "FMLI <26,000 on volume, Copper <$4.00/lb, Real-money outflow accelerates, Hormuz closure / US-Iran kinetic conflict",
+          "probability_sum": "0.45 + 0.40 + 0.15 = 1.0"
+        },
+        "base": {
+          "probability": 0.4,
+          "target": "FMLI 21,500 / TEDPIX 7,800-8,200",
+          "catalysts": "Steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime",
+          "confirmation": "FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY; Breadth 450-550",
+          "invalidation": "Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M",
+          "probability_sum": "0.45 + 0.40 + 0.15 = 1.0"
+        },
+        "bear": {
+          "probability": 0.15,
+          "target": "FMLI 18,800 / TEDPIX <7,500",
+          "catalysts": "Copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates",
+          "confirmation": "FMLI <18,800 on expanding volume, Equal-weight leads down; Breadth <300",
+          "invalidation": "Price rebounds >20,000 with volume, Fundamentals re-accelerate, Geopolitical de-escalation",
+          "probability_sum": "0.45 + 0.40 + 0.15 = 1.0"
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "e03e016eb69ee807b6f3"
     }
   ],
-  "updated_at": "2026-12-27T11:34:40.281990+00:00"
+  "updated_at": "2026-12-27T15:05:30.570812+00:00"
 }

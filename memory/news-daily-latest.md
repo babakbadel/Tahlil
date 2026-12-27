@@ -1,10 +1,17 @@
-# Daily Economic News Digest — 2026-12-27 11:34 UTC
+# Daily Economic News Digest — 2026-12-27 15:01 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **38** · Total stored: **2500**
+> New items this run: **7** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| macro_monetary | لایحه بودجه 1406 زیر ذره‌بین؛ بزرگتر شدن دولت، پولی کردن کسری بودجه و فشار بر معیشت دهک‌های متوسط و پایین / درآمدهای شکن | vista.ir | Sun, 27 Dec 2026 09:13 |
+| macro_monetary | نرخ سود بانکی نمی‌تواند مانع ورود نقدینگی به بازار سهام شود/ ارزش دلاری بازار با سقف سال ۹۹ فاصله دارد - vista.ir | vista.ir | Sun, 27 Dec 2026 14:18 |
+| macro_monetary | بودجه ۱۴۰۶ بدون نفت، با ۹۰۰ همت استقراض از بانک مرکزی / آیا موج تازه تورم در راه است؟ - رکنا | رکنا | Sun, 27 Dec 2026 11:05 |
+| macro_monetary | چرخش غیرمنتظره سیاست پولی؛ بازارها در ۲۰۲۷ هم غافلگیر می‌شوند؟ - اکوایران / تصویر اقتصاد ایران | اکوایران | تصویر اقتصاد ایران | Sun, 27 Dec 2026 10:27 |
+| macro_monetary | فایننشال تایمز: رئیس جدید بانک مرکزی اروپا با بحران بدهی روبه‌روست - Tasnim | Tasnim | Sun, 27 Dec 2026 06:20 |
+| macro_monetary | بودجه ۱۴۰۶ ایران؛ حذف درآمد نفتی و استقراض ۹۰۰ همت از بانک مرکزی - DW.com | DW.com | Sun, 27 Dec 2026 12:27 |
+| macro_monetary | پنج پیامد رهاسازی نرخ ارز؛ از تضعیف تولید تا تشدید تورم و سوداگری - خبرگزاری دانشجو / SNN.IR | خبرگزاری دانشجو | SNN.IR | Sun, 27 Dec 2026 13:08 |
 | macro_monetary | Implications of the Iran war for U.S. inflation - Federal Reserve Bank of Dallas | Federal Reserve Bank of Dallas | Fri, 17 Apr 2026 07:00 |
 | macro_monetary | Fact Sheet: Costs of the Iran War - Center for American Progress | Center for American Progress | Fri, 23 Oct 2026 07:00 |
 | oil | Brent Hits $114 as Houthi Attacks Threaten Saudi Energy Infrastructure - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 23 Oct 2026 07:00 |
@@ -38,17 +45,10 @@
 | macro_monetary | پزشکیان علیه پزشکیان؛ دولت با استقراض ۹۰۰ همتی به استقبال تورم می‌رود؟ - vista.ir | vista.ir | Sun, 27 Dec 2026 10:18 |
 | macro_monetary | افت نرخ سود بین‌بانکی چه پیامی برای سیاست پولی بانک مرکزی دارد؟ - خبرپو | خبرپو | Sat, 26 Dec 2026 10:15 |
 | macro_monetary | نرخ سود بین‌بانکی عقب نشست؛ سیاست بانک مرکزی تغییر می کند؟ - اقتصاد معاصر | اقتصاد معاصر | Sat, 26 Dec 2026 11:11 |
-| macro_monetary | «عدم کسری بودجه»؛ نیازمند توضیح روشن - روزنامه آرمان امروز | روزنامه آرمان امروز | Fri, 25 Dec 2026 20:47 |
-| macro_monetary | سرمایه جهانی به کدام سو می‌رود؟ - vista.ir | vista.ir | Sat, 26 Dec 2026 21:38 |
-| macro_monetary | بودجه ۱۴۰۶ بدون نفت، با ۹۰۰ همت استقراض از بانک مرکزی / آیا /رکنا - خبرپو | خبرپو | Sun, 27 Dec 2026 11:05 |
-| macro_monetary | لایحه بودجه 1406 زیر ذره‌بین؛ بزرگتر شدن دولت، پولی کردن کسری بودجه و فشار بر معیشت دهک‌های متوسط و پایین / درآمدهای شکن | اقتصادنیوز سایت مرجع اقتصاد ایران | Sun, 27 Dec 2026 09:06 |
-| macro_monetary | صف تسهیلات و رانت، بانک‌ها را به اضافه‌برداشت سوق می‌دهد - خبرگزاری مهر | خبرگزاری مهر | Sun, 27 Dec 2026 04:40 |
-| geopolitics | Ghalibaf courts China as Iran's oil exports to its biggest buyer dry up - Iran International | Iran International | Sat, 26 Dec 2026 10:21 |
-| oil | نفت در آستانه ثبت رکورد سالانه / برنت به ۹۰ دلار رسید - مردم سالاری آنلاین - vista.ir | vista.ir | Fri, 25 Dec 2026 07:35 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-27 11:34 UTC | 38 new | 2500 total
+NEWS_DIGEST | 2026-12-27 15:01 UTC | 7 new | 2500 total
