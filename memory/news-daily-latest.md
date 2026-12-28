@@ -1,54 +1,54 @@
-# Daily Economic News Digest — 2026-12-27 16:16 UTC
+# Daily Economic News Digest — 2026-12-28 13:50 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **15** · Total stored: **2500**
+> New items this run: **76** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
-| oil | Inside The U.S. Oil Play Unlocking Iraq's 12 Million Bpd Megafield Reset - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 27 Dec 2026 00:00 |
-| oil | Refiners keep fuel prices unchanged for 15th week - Taipei Times | Taipei Times | Sun, 27 Dec 2026 16:00 |
-| geopolitics | The U.S. naval blockade is strangling Iran’s economy, and even Tehran’s budget official is assuming zero oil revenue wil | Yahoo | Sun, 27 Dec 2026 00:04 |
-| pezeshkian | Iran wants missiles and drones rolling out 24/7 as Pezeshkian presents 2027 budget - Business Upturn | Business Upturn | Sun, 27 Dec 2026 07:10 |
-| pezeshkian | Iran allocates nearly 13% of budget to military as war strains economy - Business Upturn | Business Upturn | Sun, 27 Dec 2026 12:31 |
-| fx | Iranian Rial Hits Record Low as Dollar Nears 2.7 Million Rials - dailyindependent.com.pk | dailyindependent.com.pk | Wed, 07 Oct 2026 07:00 |
-| gold | US House votes to condemn Trump's 'racist comments' - Tabnak | Tabnak | Wed, 17 Jul 2019 07:00 |
-| oil | تغییر مسیر قیمت نفت در بازار جهانی / برنت در خاتمه هفته عقب /روزگار اقتصاد - خبرپو | خبرپو | Sun, 27 Dec 2026 15:58 |
-| oil | جهان در التهاب انرژی، ایران در آزمون بازسازی نفت و گاز/روایت یک هفته پرخبر انرژی - ایسنا | ایسنا | Fri, 25 Dec 2026 02:30 |
-| macro_monetary | نرخ سود بین‌بانکی عقب نشست؛ سیاست بانک مرکزی تغییر می کند؟/تسنیم - خبرپو | خبرپو | Sat, 26 Dec 2026 10:11 |
-| macro_monetary | برنده و بازنده چرخش پولی ۲۰۲۶؛ بازارها در ۲۰۲۷ هم غافلگیر می‌شوند؟ / پنج بانک مرکزی، پنج مسیر متفاوت / پیام تغییر مسیر ف | vista.ir | Sun, 27 Dec 2026 12:48 |
-| macro_monetary | رهاسازی نرخ ارز چگونه تورم و فعالیت‌های سوداگرانه را تشدید می‌کند؟ - پلیکان مدیا | پلیکان مدیا | Sun, 27 Dec 2026 15:24 |
-| macro_monetary | بودجه ۱۴۰۶ بدون نفت، با ۹۰۰ همت استقراض از بانک مرکزی / آیا موج تازه تورم در راه است؟ - خبرپو | خبرپو | Sun, 27 Dec 2026 11:05 |
-| macro_monetary | بحران بدهی در کمین یورو؛ چالش سنگین رئیس آینده بانک مرکزی اروپا - نورنیوز | نورنیوز | Sun, 27 Dec 2026 15:10 |
-| macro_monetary | ریزش تاریخی صف خرید دلار همزمان با تولد پول دیجیتال ملی؛ بانک مرکزی چه خوابی برای بازار دیده است؟ - نورنیوز | نورنیوز | Sun, 27 Dec 2026 15:45 |
-| macro_monetary | لایحه بودجه 1406 زیر ذره‌بین؛ بزرگتر شدن دولت، پولی کردن کسری بودجه و فشار بر معیشت دهک‌های متوسط و پایین / درآمدهای شکن | vista.ir | Sun, 27 Dec 2026 09:13 |
-| macro_monetary | نرخ سود بانکی نمی‌تواند مانع ورود نقدینگی به بازار سهام شود/ ارزش دلاری بازار با سقف سال ۹۹ فاصله دارد - vista.ir | vista.ir | Sun, 27 Dec 2026 14:18 |
-| macro_monetary | بودجه ۱۴۰۶ بدون نفت، با ۹۰۰ همت استقراض از بانک مرکزی / آیا موج تازه تورم در راه است؟ - رکنا | رکنا | Sun, 27 Dec 2026 11:05 |
-| macro_monetary | چرخش غیرمنتظره سیاست پولی؛ بازارها در ۲۰۲۷ هم غافلگیر می‌شوند؟ - اکوایران / تصویر اقتصاد ایران | اکوایران | تصویر اقتصاد ایران | Sun, 27 Dec 2026 10:27 |
-| macro_monetary | فایننشال تایمز: رئیس جدید بانک مرکزی اروپا با بحران بدهی روبه‌روست - Tasnim | Tasnim | Sun, 27 Dec 2026 06:20 |
-| macro_monetary | بودجه ۱۴۰۶ ایران؛ حذف درآمد نفتی و استقراض ۹۰۰ همت از بانک مرکزی - DW.com | DW.com | Sun, 27 Dec 2026 12:27 |
-| macro_monetary | پنج پیامد رهاسازی نرخ ارز؛ از تضعیف تولید تا تشدید تورم و سوداگری - خبرگزاری دانشجو / SNN.IR | خبرگزاری دانشجو | SNN.IR | Sun, 27 Dec 2026 13:08 |
-| macro_monetary | Implications of the Iran war for U.S. inflation - Federal Reserve Bank of Dallas | Federal Reserve Bank of Dallas | Fri, 17 Apr 2026 07:00 |
-| macro_monetary | Fact Sheet: Costs of the Iran War - Center for American Progress | Center for American Progress | Fri, 23 Oct 2026 07:00 |
-| oil | Brent Hits $114 as Houthi Attacks Threaten Saudi Energy Infrastructure - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Fri, 23 Oct 2026 07:00 |
-| oil | WTI Outpaces Brent as U.S. Crude Draw Ignites Fresh Buying - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Thu, 15 Oct 2026 07:00 |
-| oil | Brent Tops $110 as Tanker Attacks Threaten Persian Gulf Supply - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 19 Oct 2026 07:00 |
-| oil | Oil Prices Fall as Democrats Seize Control of U.S. Congress and Uncertainty Grows Over Iran Conflict – WTI Below $95, Br | EnergyNow.com | Wed, 04 Nov 2026 08:00 |
-| oil | Brent crude oil tops $101 to close at highest level since May as fighting escalates in Persian Gulf - CNBC | CNBC | Tue, 08 Sep 2026 07:00 |
-| oil | Deutsche Bank Expects Brent Crude to Fall as Global Oil Supply Surplus Returns in 2027 - Yahoo Finance | Yahoo Finance | Sun, 29 Nov 2026 08:00 |
-| oil | CHRISTMAS OIL UPDATE – Oil Markets Closed for Christmas as WTI Holds Above US$81, Brent Holds Above US$90 and Canadian H | EnergyNow.com | Fri, 25 Dec 2026 11:35 |
-| oil | Brent crude oil price on Dec 28, 2026 at 5:00 PM EST - Robinhood | Robinhood | Sat, 26 Dec 2026 09:04 |
-| geopolitics | Iran's Economy is Grappling Under the U.S. Blockade. But it Still Reportedly Managed to Export Some Fuel. - Yahoo Financ | Yahoo Finance | Fri, 16 Oct 2026 07:00 |
-| geopolitics | Trump blockade threatens to wipe out Iran’s oil revenue, lawmaker warns - New York Post | New York Post | Sat, 26 Dec 2026 17:30 |
-| geopolitics | Qatar to buy millions of tons of US LNG as Hormuz blockade, war cuts exports - The Jerusalem Post | The Jerusalem Post | Sun, 27 Dec 2026 10:55 |
-| geopolitics | Hormuz attacks cause ‘catastrophic’ oil spills - Financial Times | Financial Times | Sun, 27 Dec 2026 05:01 |
-| geopolitics | The US naval blockade is strangling Iran's economy, and Tehran's budget assumes zero oil revenue - Fortune | Fortune | Sun, 27 Dec 2026 00:04 |
-| geopolitics | Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr | Le Monde.fr | Fri, 25 Dec 2026 13:00 |
-| pezeshkian | Iran’s Economy in Doldrums as Army Commander Offers $30,000 Bounty for per US Troops - Arab Times Kuwait News | Arab Times Kuwait News | Sun, 16 Aug 2026 07:00 |
-| pezeshkian | Pezeshkian submits 1406 budget to parliament, promising 60% salary hikes and energy self-sufficiency - PressTV | PressTV | Sun, 27 Dec 2026 10:04 |
+| macro_monetary | The Iran war is hitting home as gasoline prices fuel inflation surge of 3.8% in the US - AP News | AP News | Tue, 12 May 2026 07:00 |
+| oil | WTI and Brent Crude Prices Slip, 2027 Oil Outlook Turns Bearish on Supply-Demand and Geopolitics Improving - FXLeaders | FXLeaders | Mon, 28 Dec 2026 13:44 |
+| oil | US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions - News18 | News18 | Mon, 28 Dec 2026 09:45 |
+| oil | Oil Price Forecast: WTI and Brent Risk Deeper Losses as Exports Rise - FXEmpire | FXEmpire | Tue, 01 Dec 2026 08:00 |
+| oil | Brent crude surges 105% to take the top spot, while silver plunges 42% to hit rock bottom! A dramatic reshuffling of maj | 富途牛牛 | Sun, 27 Dec 2026 15:29 |
+| oil | Oil (WTI) Price Today - Business Insider | Business Insider | Mon, 07 Dec 2026 14:32 |
+| oil | Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran - CNBC TV18 | CNBC TV18 | Mon, 28 Dec 2026 01:09 |
+| oil | Oil Price Today: Brent Tops $90, WTI Edges Up - Markets.com | Markets.com | Sun, 27 Dec 2026 16:01 |
+| oil | Crude Oil Prices Today: Brent Rises to $91.1 a Barrel - HDFC Sky | HDFC Sky | Mon, 28 Dec 2026 03:51 |
+| oil | Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors - Livemint | Livemint | Mon, 28 Dec 2026 08:26 |
+| oil | Oil Prices Rebound on Middle East Shipping Threats After WTI and Brent Suffer Steep November Losses - EnergyNow.com | EnergyNow.com | Tue, 01 Dec 2026 08:00 |
+| oil | Brent crude prices fall as investors await Iran's response - IDNFinancials | IDNFinancials | Mon, 28 Dec 2026 08:00 |
+| oil | Oil prices ease; natural gas plunges nearly 6% - Gulf News | Gulf News | Mon, 28 Dec 2026 03:57 |
+| oil | Brent Crude Falls Below $90 as U.S.-Iran Talks Stall and Supply Glut Outlook Weighs - BigGo Finance | BigGo Finance | Mon, 28 Dec 2026 01:35 |
+| oil | Brent Crude Crowned With 105% Annual Surge, Silver Plunges 42% at the Bottom, 2027 Allocation Shifts Toward "Rebalancing | BigGo Finance | Mon, 28 Dec 2026 13:05 |
+| oil | Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz | Rediff MoneyWiz | Mon, 28 Dec 2026 07:42 |
+| oil | Brent oil holds near $91, set for biggest gain since 2021 - Daily Voice Of Asia | Daily Voice Of Asia | Mon, 28 Dec 2026 11:16 |
+| oil | Brent Crude Rises 1% Intraday to $91.44 a Barrel - bloomingbit | bloomingbit | Mon, 28 Dec 2026 07:56 |
+| oil | The 5 Most-Read Oilprice Stories of 2026, and the Politics Behind Them - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 28 Dec 2026 00:00 |
+| oil | Oil Falls Despite Rising Middle East Tensions; Brent Drops Below $90 - bloomingbit | bloomingbit | Mon, 28 Dec 2026 01:15 |
+| oil | Brent Crude Price: $90.80 Last Close; Iran Claims Mine Hits - globaloilshock.com | globaloilshock.com | Sat, 26 Dec 2026 20:05 |
+| oil | 10 months of Middle East conflict: How much Brent Crude, WTI cost today - The Times of India | The Times of India | Mon, 28 Dec 2026 02:32 |
+| oil | Oil prices rise: Brent crude surpasses $90 - TodayPress.tv | TodayPress.tv | Mon, 28 Dec 2026 05:06 |
+| oil | Brent Crude could stay at $80 to $90 in 2027 if Iran stalemate holds, Vanda Insights founder says - PrimeXBT | PrimeXBT | Mon, 28 Dec 2026 10:02 |
+| oil | Oil Price Today (December 28): Brent below $90 as Trump focuses on economic pressure on Iran. What are exp - The Economi | The Economic Times | Mon, 28 Dec 2026 02:40 |
+| oil | Brent Crude Price: $90.80 Last Close; New Gulf Tanker Hit - globaloilshock.com | globaloilshock.com | Sun, 27 Dec 2026 20:10 |
+| oil | Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 28 Dec 2026 05:55 |
+| oil | US Crude Exports Fall to 3.961M Bpd as WTI Holds Near $81 - FXEmpire | FXEmpire | Mon, 28 Dec 2026 13:25 |
+| oil | 12 Predictions for Global Energy Markets in 2027 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Sun, 27 Dec 2026 22:00 |
+| oil | Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks - EnergyNow. | EnergyNow.com | Mon, 28 Dec 2026 11:26 |
+| oil | Natural Gas and Oil Forecast: Brent Holds $87.51 on Kpler Blockade Call, Gas Breaks $3.35 - FXEmpire | FXEmpire | Mon, 28 Dec 2026 05:55 |
+| oil | Brent Crude Oil Price Receives Some Support – Analysis –28-12-2026 - Economies.com | Economies.com | Mon, 28 Dec 2026 03:04 |
+| oil | Oil Prices Today: Brent Crude Falls Below $90, But Tanker Attacks Keep Middle East Supply Fears Alive - NDTV Profit | NDTV Profit | Mon, 28 Dec 2026 00:28 |
+| oil | Oil Buyers Get a $3 Lower Entry Price Amid US-Iran Talk Hopes - Crux Investor | Crux Investor | Mon, 28 Dec 2026 09:01 |
+| oil | Current price of oil as of Dec. 28, 2026 - Fortune | Fortune | Mon, 28 Dec 2026 02:31 |
+| oil | Brent Crude Starts the Last Week of 2026 Near $91 as Iran Talks Hang Over Supply - FinanceFeeds | FinanceFeeds | Mon, 28 Dec 2026 11:03 |
+| oil | $80 Oil Could Be the New Normal in 2027 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 28 Dec 2026 10:00 |
+| oil | Oil futures stabilize after spike following U.S. strike on Cuba - CNBC | CNBC | Mon, 28 Dec 2026 11:17 |
+| oil | U.S. crude oil posts biggest monthly loss since March 2020 - CNBC | CNBC | Mon, 30 Nov 2026 08:00 |
+| oil | Brent crude oil price on Dec 29, 2026 at 5:00 PM EST - Robinhood | Robinhood | Mon, 28 Dec 2026 10:22 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-27 16:16 UTC | 15 new | 2500 total
+NEWS_DIGEST | 2026-12-28 13:50 UTC | 76 new | 2500 total
