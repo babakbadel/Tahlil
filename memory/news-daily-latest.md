@@ -1,10 +1,19 @@
-# Daily Economic News Digest — 2026-12-28 18:20 UTC
+# Daily Economic News Digest — 2026-12-28 20:16 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **35** · Total stored: **2500**
+> New items this run: **9** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| macro_monetary | China factory prices return to growth after 3 years, beating expectations on surging oil prices - CNBC | CNBC | Thu, 09 Apr 2026 07:00 |
+| oil | Brent crude oil prices fall - Operativ Media | Operativ Media | Mon, 28 Dec 2026 05:09 |
+| oil | Oil plunges following Trump's words on Iran: Brent crude falls to December lows - El Constitucional | El Constitucional | Mon, 28 Dec 2026 17:26 |
+| oil | U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 28 Dec 2026 15:30 |
+| oil | Oil News: WTI Slips Toward 200-Day Average as Cuba Rally Fails - FXEmpire | FXEmpire | Mon, 28 Dec 2026 19:46 |
+| geopolitics | Iran says no talks with US unless sanctions lifted, naval blockade ended - The Express Tribune | The Express Tribune | Mon, 28 Dec 2026 15:06 |
+| geopolitics | US Ready for ‘Direct Talks’ as Iran Remains Silent, Four Tankers Hit Mines near Hormuz - Palestine Chronicle | Palestine Chronicle | Sun, 27 Dec 2026 21:09 |
+| geopolitics | Hormuz shapes oil prices as the U.S. seeks talks with Iran - qz.com | qz.com | Mon, 28 Dec 2026 14:53 |
+| macro_monetary | پزشکیان علیه پزشکیان؛ دولت با استقراض ۹۰۰ همتی به استقبال تورم می‌رود؟ / آخرین خبر - vista.ir | vista.ir | Sun, 27 Dec 2026 19:50 |
 | macro_monetary | Subsidy for gas trebles in Iran war fallout - The Daily Star | The Daily Star | Mon, 15 Jun 2026 07:10 |
 | macro_monetary | US consumer inflation hot in March amid record surge in gasoline prices - Reuters | Reuters | Fri, 10 Apr 2026 07:00 |
 | macro_monetary | Iran’s gasoline price hike may add to revenues, but can it ease fuel shortage? - Iran International | Iran International | Tue, 08 Sep 2026 07:00 |
@@ -36,19 +45,10 @@
 | bourse | Iran stock market to reopen on 19 May after 80-day war shutdown: What investors need to know - Livemint | Livemint | Tue, 19 May 2026 07:00 |
 | oil | واردات نزدیک به ۱۲ هزار تن نفت ایران توسط دانمارک در اکتبر ۲۰۲۶ - انرژی پرس | انرژی پرس | Mon, 28 Dec 2026 11:22 |
 | macro_monetary | رهاسازی نرخ ارز چگونه تورم و فعالیت‌های سوداگرانه را تشدید م/صفحه اقتصاد - خبرپو | خبرپو | Sun, 27 Dec 2026 15:24 |
-| macro_monetary | کسری تراز عملیاتی بودجه به ۱۴۵۱ همت رسید - تیتر کوتاه | تیتر کوتاه | Mon, 28 Dec 2026 16:30 |
-| macro_monetary | چرخش غیرمنتظره سیاست پولی؛ بازارها در ۲۰۲۷ هم غافلگیر می‌شوند؟ - vista.ir | vista.ir | Sun, 27 Dec 2026 22:38 |
-| macro_monetary | وعده افزایش ۶۰ درصدی حقوق‌ها بدون چاپ پول و تورم - روزنامه تعادل | روزنامه تعادل | Mon, 28 Dec 2026 11:56 |
-| macro_monetary | ماجرای استقراض ۹۰۰ همتی از بانک مرکزی در بودجه ۱۴۰۶ / خلق پول جدید و تورم در کار نیست - شهر خبر | شهر خبر | Mon, 28 Dec 2026 12:00 |
-| macro_monetary | The Iran war is hitting home as gasoline prices fuel inflation surge of 3.8% in the US - AP News | AP News | Tue, 12 May 2026 07:00 |
-| oil | WTI and Brent Crude Prices Slip, 2027 Oil Outlook Turns Bearish on Supply-Demand and Geopolitics Improving - FXLeaders | FXLeaders | Mon, 28 Dec 2026 13:44 |
-| oil | US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions - News18 | News18 | Mon, 28 Dec 2026 09:45 |
-| oil | Oil Price Forecast: WTI and Brent Risk Deeper Losses as Exports Rise - FXEmpire | FXEmpire | Tue, 01 Dec 2026 08:00 |
-| oil | Brent crude surges 105% to take the top spot, while silver plunges 42% to hit rock bottom! A dramatic reshuffling of maj | 富途牛牛 | Sun, 27 Dec 2026 15:29 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-28 18:20 UTC | 35 new | 2500 total
+NEWS_DIGEST | 2026-12-28 20:16 UTC | 9 new | 2500 total

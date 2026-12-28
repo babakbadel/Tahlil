@@ -3,10 +3,223 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "report_id": "babimind_market_report_20261228T1821Z",
-    "generated_at": "2026-12-28T18:21:08.322227+00:00",
-    "model": "BabiMind",
-    "pipeline_version": "1.7",
-    "data_freshness": "Kamandar stocks snapshot collected 2026-12-28T18:08:49Z (market date: 6 Dey 1405 / approx. 27 Dec 2026); BRS options snapshot 2026-12-28T18:19:49Z; Kamandar indices 2026-12-28T18:07:21Z. Primary Iranian exchange sources (TSETMC, Codal, TSE, IFB) were unavailable/timed out at source-health check 2026-12-28T18:19:53Z."
+    "analysis": "BabiMind Web Research & Decision Agent report generated from repository evidence. Primary Iranian sources (TSETMC, Codal, TSE) are unavailable/timed out; Kamandar is the main available market evidence (secondary). Breadth is negative despite cap-weighted index gains. FMLI thesis in memory is stale. Options lack IV/Greeks. Global oil ~$95-96 with Hormuz tensions. Decision: WAIT due to data gaps and contradictory signals.",
+    "key_findings": [
+      "TSETMC, Codal, TSE official gateways unavailable/timed out (source health 2026-12-28T20:15:13Z). Kamandar is primary available market evidence (secondary, confidence 🟡 medium).",
+      "TSE index 11,197,131 (+2.36%, +257,796) but breadth negative: 583 advancers vs 746 decliners, 3 unchanged (Kamandar indices, collected 2026-12-28T20:01:46Z). Cap-weighted up, broad market weak.",
+      "FMLI (فملی) at 31,930 (-420, -1.30%) per Kamandar stocks (collected 2026-12-28T20:03:28Z). Memory thesis price 19,950 is stale (1405-06-04, updated 2026-09-04).",
+      "Fund flows (آبان 1405, Kamandar raw text): Basic metals +9.067B, Chemicals +8.518B, Diversified industrials +8.046B, Banks +5.552B; Petrochemicals -16.6B, Electrical machinery -1.407B, Transport -1.143B.",
+      "Options liquidity concentrated in Shasta, Khodro, Zob, Bank Mellat short-dated calls (BRS snapshot event_time 2026-12-28T20:15:08Z). No IV, Greeks, or quote timestamps available (data_quality warning).",
+      "Global oil ~$95-96 with Hormuz blockade tensions (news digest, Dec 2-3 2026, confidence 🔴 low/pending extraction). Iran seaborne crude exports reportedly hit zero (Vortexa, Oct 2026 - stale).",
+      "Iran gasoline price hike implemented Sep 2026; inflation/monetary data partial (CBI available, Statistical Center unavailable).",
+      "Graph intelligence regime: bullish (score 1.0, confidence 0.75) but driven by technical/config nodes, not live price confirmation.",
+      "Memory scenarios consistently Bull 0.45 / Base 0.40 / Bear 0.15 across 20 runs, but FMLI price targets (23k-35k) conflict with current Kamandar price 31,930.",
+      "Data quality: options lack IV/Greeks/timestamps; MarketWatch Plus Excel has empty headers; Finpy/TSETMC symbol requests all timed out (20s)."
+    ],
+    "market_regime": "Transition",
+    "evidence": [
+      {
+        "observation": "TSE index 11,197,131 (+2.36%), high 11,242,558, low 11,075,169",
+        "source": "Kamandar indices (kamandar.ir/app/market/indices)",
+        "timestamp": "2026-12-28T20:01:46Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Market breadth: 746 negative, 583 positive, 3 unchanged; net excitement negative",
+        "source": "Kamandar indices raw text",
+        "timestamp": "2026-12-28T20:01:46Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "FMLI last 31,930 (-1.30%)",
+        "source": "Kamandar stocks (kamandar.ir/app/market/فملی)",
+        "timestamp": "2026-12-28T20:03:28Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Fund flow آبان 1405: Basic metals +9.067B; Petrochemicals -16.6B; Chemicals +8.518B; Banks +5.552B",
+        "source": "Kamandar market report raw text",
+        "timestamp": "2026-12-28T19:59:33Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "TSETMC, Codal, TSE, IFB all unavailable/timed out in source health check",
+        "source": "reports/babimind_source_health.json",
+        "timestamp": "2026-12-28T20:15:13Z",
+        "confidence": "🟢 high"
+      },
+      {
+        "observation": "BRS options: FMLI call strike 30,000 price 4,640, underlying 32,915 (ITM), volume 46,259, OI 90,469; expiry 1405-11-07",
+        "source": "reports/options_babimind_ranked.json / data/raw/brs_options_snapshot.json",
+        "timestamp": "2026-12-28T20:15:08Z",
+        "confidence": "🔴 low (underlying price inconsistent with Kamandar 31,930; no IV/Greeks)"
+      },
+      {
+        "observation": "Oil ~$95-96; Hormuz tanker strikes; Iran exports reportedly near zero",
+        "source": "artifacts/babimind_daily_economic_news.json (OilPrice, Reuters, Vortexa)",
+        "timestamp": "Dec 2-3 2026",
+        "confidence": "🔴 low (pending extraction, some stale)"
+      }
+    ],
+    "macro": {
+      "oil": "~$95-96 per news (OilPrice, Reuters, FXEmpire), confidence 🔴 low; Hormuz blockade/tanker strike risk elevated.",
+      "gold": "No live price extracted; World Gold Council/LBMA sources healthy but no values in repository.",
+      "rates": "US monetary sources healthy (Fed, Treasury) but no rate values extracted; Iran banking rates unavailable (CBI site OK, no data parsed).",
+      "inflation": "Iran inflation partial (CBI healthy, SCI unavailable); news mentions gasoline price hike Sep 2026 and monetary expansion, confidence 🔴 low.",
+      "liquidity": "Iran liquidity partial (CBI only), confidence 🔴 low.",
+      "policy": "Fiscal stress partial (Ministry of Economic Affairs healthy); no budget/oil revenue figures extracted."
+    },
+    "industry_rotation": {
+      "1_day": "Kamandar indices: Communications +4.99%, Leather +4.98%, Coal +4.98%, Technical services +4.96%, Hotels +4.94%, Metal products +4.92%, Utilities +4.86%, Petrochemicals +4.41% (price index list).",
+      "5_day": "Not directly available; Kamandar historical index links exist but daily detail not crawled.",
+      "20_day": "Fund flow آبان 1405: Basic metals +9.067B, Chemicals +8.518B, Diversified +8.046B, Banks +5.552B; Petrochemicals -16.6B (largest outflow).",
+      "relative_strength": "Cap-weighted TSE +2.36% vs breadth negative (583 vs 746) -> large-cap leadership, weak participation. Basic metals and chemicals show fund inflow strength; petrochemicals weak."
+    },
+    "symbols": [
+      {
+        "symbol": "فملی (FMLI)",
+        "opportunity": "Memory thesis (operating-leverage + copper) is stale; price 19,950 vs current 31,930. Option chain shows ITM call activity at 30,000 strike but underlying price inconsistent across sources.",
+        "risk": "Price down -1.30% on Kamandar; real-money flow unconfirmed (TSETMC client-type unavailable).",
+        "evidence": "Kamandar stocks 31,930 (-420); BRS option ضملی1427 strike 30,000 last 4,640, underlying 32,915; memory thesis risk line 18,800 (stale).",
+        "confidence": "🔴 low"
+      },
+      {
+        "symbol": "خساپا (Khosapa)",
+        "opportunity": "+2.71% on Kamandar; active option chain (ضسپا1054 etc.) with high volume/OI.",
+        "risk": "No fundamental or flow confirmation; options lack Greeks.",
+        "evidence": "Kamandar stocks 911 (+24, +2.71%); BRS options high volume on ضسپا1054 (6.66M vol, 16.68M OI).",
+        "confidence": "🟡 medium"
+      },
+      {
+        "symbol": "شستا (Shasta)",
+        "opportunity": "Highest option liquidity in BRS top list (ضستا6054 vol 10.83M, OI 7.07M).",
+        "risk": "Underlying price not cross-checked; near-term expiry (4 DTE).",
+        "evidence": "reports/option_market_watch_summary.json top liquidity.",
+        "confidence": "🟡 medium"
+      },
+      {
+        "symbol": "وبملت (Bank Mellat)",
+        "opportunity": "Fund inflow +5.552B; active option chain.",
+        "risk": "Banking sector macro exposure; FX/rate risk unquantified.",
+        "evidence": "Kamandar fund flow; BRS options ضملت1409 etc.",
+        "confidence": "🟡 medium"
+      },
+      {
+        "symbol": "Petrochemical sector",
+        "opportunity": "None.",
+        "risk": "Largest fund outflow -16.6B (آبان 1405); geopolitical oil/Hormuz risk.",
+        "evidence": "Kamandar market report raw text.",
+        "confidence": "🟡 medium"
+      }
+    ],
+    "funds_flow": {
+      "legal_persons": "TSETMC client-type and fund ownership unavailable (timed out).",
+      "smart_money_inference": "Cannot label smart money; fund flow by industry from Kamandar is the only large-participant evidence.",
+      "reliability": "🔴 low (secondary source, monthly lag, no real/legal split at symbol level)."
+    },
+    "options": {
+      "best_setups": "No actionable Greek/IV ranking possible (data_quality: iv_available false, greeks_available false). BRS top liquidity: ضستا6054 (Shasta call 3,250 strike, 4 DTE, vol 10.83M), ضخود7138 (Khodro call 900 strike, 32 DTE, vol 7.19M), ضملت1409 (Bank Mellat call 1,900 strike, 43 DTE, vol 385K).",
+      "warning": "Expired options must not enter active universe; several BRS records show near-term expiries (1-2 DTE) requiring same-day verification. Do not trade on option chain structure alone."
+    },
+    "scenarios": {
+      "bull": {
+        "probability": 0.35,
+        "label": "🟢 Bull",
+        "target": "TSE >11.5M / FMLI >33,000",
+        "catalysts": [
+          "TSETMC/Codal restoration with volume confirmation",
+          "Copper breakout >$4.80/lb",
+          "Real-money net buying ≥3 sessions",
+          "Hormuz de-escalation"
+        ],
+        "confirmation": [
+          "TSE closes >11,300,000 with breadth >600 advancers",
+          "FMLI >32,500 on expanding volume + real inflow",
+          "Basic metals and chemicals fund inflow persists"
+        ],
+        "invalidation": [
+          "FMLI <30,000 on volume",
+          "Copper <$4.00/lb",
+          "Breadth <300",
+          "Hormuz closure / kinetic conflict"
+        ]
+      },
+      "base": {
+        "probability": 0.45,
+        "label": "🟡 Base",
+        "target": "TSE 10.8M-11.5M / FMLI 30,000-33,000",
+        "catalysts": [
+          "Steady sales growth 100%+ YoY (stale thesis)",
+          "Stable copper $4.00-4.50",
+          "Managed FX regime",
+          "No new sanctions escalation"
+        ],
+        "confirmation": [
+          "FMLI trades 30,000-33,000 moderate volume",
+          "Breadth 450-550",
+          "Fund inflows in metals/chemicals continue"
+        ],
+        "invalidation": [
+          "Sales growth <50% YoY for 2 quarters",
+          "Copper -20%",
+          "USD/IRR >2.3M (unverified)"
+        ]
+      },
+      "bear": {
+        "probability": 0.2,
+        "label": "🔴 Bear",
+        "target": "TSE <10.0M / FMLI <28,000",
+        "catalysts": [
+          "Copper breakdown <$3.50/lb",
+          "Volume collapse + breadth <300",
+          "Real-money outflow accelerates",
+          "US-Iran conflict / Hormuz closure",
+          "Gasoline hike -> inflation spiral"
+        ],
+        "confirmation": [
+          "FMLI breaks <28,000 on expanding volume",
+          "Equal-weight leads down",
+          "Breadth <300"
+        ],
+        "invalidation": [
+          "Price rebounds >33,000 with volume",
+          "Fundamentals re-accelerate",
+          "Geopolitical de-escalation"
+        ]
+      },
+      "probabilities_sum": 1.0
+    },
+    "decision": {
+      "regime": "Transition",
+      "primary_strategy": "🟡 WAIT",
+      "score": 42,
+      "risk": "High",
+      "confidence": 45,
+      "best_industry": "Basic metals (fund inflow +9.067B, Kamandar index +4.92%)",
+      "best_symbol": "No high-conviction symbol; Khosapa (+2.71%) and Shasta (option liquidity) are watchlist only",
+      "highest_risk_symbol": "Petrochemical sector leaders (fund outflow -16.6B; geopolitical exposure)",
+      "key_support": "TSE low 11,075,169 (Kamandar indices session low)",
+      "key_resistance": "TSE high 11,242,558 (Kamandar indices session high)",
+      "main_catalyst": "TSETMC/Codal data restoration + breadth confirmation + copper direction",
+      "main_risk": "Primary source outage + negative breadth + Hormuz/oil geopolitical shock",
+      "entry_trigger": "IF TSE closes >11,300,000 AND breadth >600 AND real-money inflow confirmed THEN consider staged entry.",
+      "exit_trigger": "IF FMLI <30,000 on volume OR breadth <300 THEN exit/reduce.",
+      "invalidation": "FMLI <28,000 on expanding volume OR copper <$4.00/lb OR Hormuz closure."
+    },
+    "if_i_were_the_investor": {
+      "buy_now_or_wait": "Wait. Primary exchange data is offline, breadth is negative, and the FMLI thesis is stale. No entry justification exists.",
+      "if_holding": "No positions supplied. If holding FMLI or petrochemicals, reduce into strength; do not add without live flow confirmation.",
+      "industry_priority": "Basic metals and chemicals (observed fund inflows +9.067B and +8.518B in آبان 1405).",
+      "industry_avoid": "Petrochemicals (largest fund outflow -16.6B; Hormuz/sanctions exposure).",
+      "best_opportunity": "None with high confidence. Watchlist: Khosapa, Shasta, Bank Mellat — require live TSETMC confirmation.",
+      "most_dangerous_setup": "Buying near-term OTM options on FMLI/Khodro without IV/Greeks and with primary price source offline.",
+      "single_reversing_event": "TSETMC/Codal restoration showing real-money net buying ≥3 sessions with breadth >600 and copper >$4.50/lb."
+    },
+    "limitations": [
+      "TSETMC, Codal, TSE, IFB, SCI, IME, Customs unavailable; Kamandar used as secondary evidence only.",
+      "FMLI memory thesis price (19,950) conflicts with Kamandar (31,930); source freshness and symbol mapping unverified.",
+      "Options lack IV, Greeks, and quote timestamps; scenario P&L is model output, not a trade signal.",
+      "Global oil prices from news digest are pending extraction and not ground truth."
+    ]
   }
 }
