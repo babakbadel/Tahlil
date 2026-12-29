@@ -1,10 +1,21 @@
-# Daily Economic News Digest — 2026-12-29 16:12 UTC
+# Daily Economic News Digest — 2026-12-29 17:26 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **23** · Total stored: **2500**
+> New items this run: **11** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Crude oil prices to decline 20–30% from current levels to $63–72 over next 2-3 quarters: Report - ANI News | ANI News | Tue, 29 Dec 2026 11:08 |
+| oil | Hormuz drone strikes keep Brent crude above $90 near year-end - Crypto Briefing | Crypto Briefing | Tue, 29 Dec 2026 16:43 |
+| oil | Oil prices on track for biggest annual gain since 2021 - Transport Topics | Transport Topics | Tue, 29 Dec 2026 13:20 |
+| oil | Hormuz Tensions Keep Brent Above $90 Into Year-End - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 29 Dec 2026 16:15 |
+| geopolitics | Trump says U.S. has ‘total control’ of Hormuz as Iran questions Washington’s commitment to talks - Forex Factory | Forex Factory | Tue, 29 Dec 2026 05:48 |
+| geopolitics | Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record - investingLive | investingLive | Tue, 29 Dec 2026 02:00 |
+| geopolitics | Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters | Reuters | Tue, 29 Dec 2026 13:54 |
+| geopolitics | Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz - HuffPost | HuffPost | Tue, 29 Dec 2026 12:51 |
+| geopolitics | At least 53 tankers carrying Iranian oil remain off Iran’s coast, UANI says - Iran International | Iran International | Tue, 29 Dec 2026 01:41 |
+| fx | Iran's currency slides to record low as savers buy dollars - Reuters | Reuters | Sat, 25 Feb 2023 08:00 |
+| oil | جای خالی بشکه‌های ایران / آخرین خبر - vista.ir | vista.ir | Mon, 28 Dec 2026 21:13 |
 | oil | Oil Supply Surge May Pull Brent Crude Down To $63-72: Report - BW Businessworld | BW Businessworld | Tue, 29 Dec 2026 10:30 |
 | oil | Crude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories - BigGo Finance | BigGo Finance | Tue, 29 Dec 2026 02:55 |
 | oil | Two More Ships Struck Near Hormuz as Brent Holds Near $90 and Diesel Stays Above $4.90 - Energy News Beat | Energy News Beat | Tue, 29 Dec 2026 13:56 |
@@ -34,21 +45,10 @@
 | oil | The 10 Biggest Energy Stories of 2026 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 28 Dec 2026 15:00 |
 | oil | Oil holds above $90 on US-Iran deadlock: What the escalating tanker war means for India - The Financial Express | The Financial Express | Tue, 29 Dec 2026 10:55 |
 | oil | Rupee Slides to 93.60 Against US Dollar Amid Oil Price Hike - Rediff MoneyWiz | Rediff MoneyWiz | Tue, 29 Dec 2026 10:32 |
-| oil | Brent crude rose toward $91 after two oil tankers were hit near Oman - Informat.ro | Informat.ro | Tue, 29 Dec 2026 08:49 |
-| oil | Brent Crude Oil Advances Alongside US Crude as December Volatility Persists - Kalkine | Kalkine | Tue, 29 Dec 2026 06:32 |
-| oil | Crude Oil Futures Rise Tracking Positive Global Trends - Rediff MoneyWiz | Rediff MoneyWiz | Tue, 29 Dec 2026 08:22 |
-| oil | Oil Prices Slip Despite Wider Conflict Fears After US Strike on Cuba / - Business Post Nigeria | Business Post Nigeria | Tue, 29 Dec 2026 06:46 |
-| oil | Why Iraq Won't Leave OPEC in 2027 - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Mon, 28 Dec 2026 23:00 |
-| oil | Crude Oil Prices Rise on Hormuz Risk in Gulf, 28 Dec 2026 - CMB News | CMB News | Mon, 28 Dec 2026 22:04 |
-| oil | Brent crude may fall up to 30 pc to $63 in near term: Report - DT Next | DT Next | Tue, 29 Dec 2026 08:20 |
-| oil | Oil prices rise up to 1.5% as tanker attacks in Strait of Hormuz fuel global supply concerns / Hindustan Times - Hindust | Hindustan Times | Tue, 29 Dec 2026 10:29 |
-| oil | Oil prices edge higher as Hormuz shipping attacks stoke supply concern - Business Standard | Business Standard | Tue, 29 Dec 2026 02:05 |
-| oil | Crude oil prices rebound after Monday’s fall - Qazinform | Qazinform | Tue, 29 Dec 2026 05:24 |
-| oil | Indian Shares Hold Steady As Oil Prices Rise - Finimize | Finimize | Tue, 29 Dec 2026 04:37 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-29 16:12 UTC | 23 new | 2500 total
+NEWS_DIGEST | 2026-12-29 17:26 UTC | 11 new | 2500 total
