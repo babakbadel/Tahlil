@@ -1,19 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 92,
+  "historical_runs_available": 93,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-12-13T01:21:21.532485+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": {},
-      "market_implications": null,
-      "confidence": 0.95,
-      "data_gaps": [],
-      "fingerprint": "526ae61ba703300d1cf6"
-    },
     {
       "timestamp": "2026-12-15T04:17:41.501806+00:00",
       "provider": "openrouter",
@@ -848,6 +837,84 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "c1c233ceb4162eec5b02"
+    },
+    {
+      "timestamp": "2026-12-28T20:19:12.277338+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.35,
+          "label": "🟢 Bull",
+          "target": "TSE >11.5M / FMLI >33,000",
+          "catalysts": [
+            "TSETMC/Codal restoration with volume confirmation",
+            "Copper breakout >$4.80/lb",
+            "Real-money net buying ≥3 sessions",
+            "Hormuz de-escalation"
+          ],
+          "confirmation": [
+            "TSE closes >11,300,000 with breadth >600 advancers",
+            "FMLI >32,500 on expanding volume + real inflow",
+            "Basic metals and chemicals fund inflow persists"
+          ],
+          "invalidation": [
+            "FMLI <30,000 on volume",
+            "Copper <$4.00/lb",
+            "Breadth <300",
+            "Hormuz closure / kinetic conflict"
+          ]
+        },
+        "base": {
+          "probability": 0.45,
+          "label": "🟡 Base",
+          "target": "TSE 10.8M-11.5M / FMLI 30,000-33,000",
+          "catalysts": [
+            "Steady sales growth 100%+ YoY (stale thesis)",
+            "Stable copper $4.00-4.50",
+            "Managed FX regime",
+            "No new sanctions escalation"
+          ],
+          "confirmation": [
+            "FMLI trades 30,000-33,000 moderate volume",
+            "Breadth 450-550",
+            "Fund inflows in metals/chemicals continue"
+          ],
+          "invalidation": [
+            "Sales growth <50% YoY for 2 quarters",
+            "Copper -20%",
+            "USD/IRR >2.3M (unverified)"
+          ]
+        },
+        "bear": {
+          "probability": 0.2,
+          "label": "🔴 Bear",
+          "target": "TSE <10.0M / FMLI <28,000",
+          "catalysts": [
+            "Copper breakdown <$3.50/lb",
+            "Volume collapse + breadth <300",
+            "Real-money outflow accelerates",
+            "US-Iran conflict / Hormuz closure",
+            "Gasoline hike -> inflation spiral"
+          ],
+          "confirmation": [
+            "FMLI breaks <28,000 on expanding volume",
+            "Equal-weight leads down",
+            "Breadth <300"
+          ],
+          "invalidation": [
+            "Price rebounds >33,000 with volume",
+            "Fundamentals re-accelerate",
+            "Geopolitical de-escalation"
+          ]
+        },
+        "probabilities_sum": 1.0
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "f6e10991fd4917138652"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."
