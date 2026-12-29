@@ -1,10 +1,32 @@
-# Daily Economic News Digest — 2026-12-29 13:12 UTC
+# Daily Economic News Digest — 2026-12-29 16:12 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **72** · Total stored: **2500**
+> New items this run: **23** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Oil Supply Surge May Pull Brent Crude Down To $63-72: Report - BW Businessworld | BW Businessworld | Tue, 29 Dec 2026 10:30 |
+| oil | Crude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories - BigGo Finance | BigGo Finance | Tue, 29 Dec 2026 02:55 |
+| oil | Two More Ships Struck Near Hormuz as Brent Holds Near $90 and Diesel Stays Above $4.90 - Energy News Beat | Energy News Beat | Tue, 29 Dec 2026 13:56 |
+| oil | Why oil prices are rising despite forecasts of cheaper crude in 2027 - TradingView | TradingView | Tue, 29 Dec 2026 10:02 |
+| oil | Oil Market Hesitates as Cushing Crude Inventories Rebound - FXEmpire | FXEmpire | Tue, 29 Dec 2026 13:17 |
+| oil | Oil prices rise as Hormuz tanker attacks revive supply concern - Arab News | Arab News | Tue, 29 Dec 2026 06:56 |
+| oil | Oil prices steady, though Hormuz tanker attacks revive supply concerns - Yahoo Finance | Yahoo Finance | Tue, 29 Dec 2026 13:53 |
+| oil | Current price of oil as of December 29, 2026 - Fortune | Fortune | Tue, 29 Dec 2026 14:00 |
+| geopolitics | US challenges Iran over Hormuz blockade: ‘I like to see them try’ - Gulf News | Gulf News | Thu, 03 Dec 2026 08:00 |
+| geopolitics | Iran oil and gas exports nearly zero, Malaysia EOPL reserves dry up - Seatrade Maritime News | Seatrade Maritime News | Mon, 09 Nov 2026 08:00 |
+| geopolitics | Reports Claim Iran Is Preparing Oil Convoy to Test U.S. Blockade - The Maritime Executive | The Maritime Executive | Fri, 20 Nov 2026 08:00 |
+| geopolitics | Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship Swaps - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 02 Dec 2026 08:00 |
+| geopolitics | Iran slips $1B in fuel, oil products past US naval blockade - Middle East Monitor | Middle East Monitor | Wed, 02 Dec 2026 08:00 |
+| geopolitics | Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg.com | Bloomberg.com | Tue, 29 Dec 2026 15:18 |
+| geopolitics | Oil edges up as Hormuz attacks stoke supply concern - Yahoo! Finance Canada | Yahoo! Finance Canada | Tue, 29 Dec 2026 01:55 |
+| geopolitics | Oil prices steady, though Hormuz tanker attacks revive some supply concerns - CNBC | CNBC | Tue, 29 Dec 2026 04:06 |
+| geopolitics | Iran says enemies to be ‘disappointed again’; Indian sailor dies in Hormuz - Al Jazeera | Al Jazeera | Tue, 29 Dec 2026 15:25 |
+| geopolitics | Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes - WSJ | WSJ | Tue, 29 Dec 2026 15:22 |
+| macro_monetary | بودجه ۱۴۰۶ در تله رکود تورمی - پلیکان مدیا | پلیکان مدیا | Tue, 29 Dec 2026 01:00 |
+| macro_monetary | مسیر بانک مرکزی برای صفر کردن اضافه‌برداشت از بازار بین‌بانک/اقتصاد معاصر - خبرپو | خبرپو | Tue, 29 Dec 2026 13:16 |
+| macro_monetary | آخرین اخبار - چاپ پول و تورم - vista.ir | vista.ir | Tue, 29 Dec 2026 06:30 |
+| macro_monetary | چراغ سبز بانک مرکزی برای افزایش سود بانکی؛ نرخ‌های جدید در راه است؟ - سایت طلا | سایت طلا | Tue, 29 Dec 2026 15:09 |
 | oil | Oil prices climb, with Brent at $91.19 amid Strait of Hormuz supply concerns - Investify | Investify | Tue, 29 Dec 2026 06:45 |
 | oil | Oil prices steady, though Hormuz tanker attacks revive some supply concerns - The Edge Malaysia | The Edge Malaysia | Tue, 29 Dec 2026 01:53 |
 | oil | Brent crude oil price on Dec 31, 2026 at 5:00 PM EST - Robinhood | Robinhood | Tue, 01 Dec 2026 13:11 |
@@ -23,32 +45,10 @@
 | oil | Oil prices edge higher as Hormuz shipping attacks stoke supply concern - Business Standard | Business Standard | Tue, 29 Dec 2026 02:05 |
 | oil | Crude oil prices rebound after Monday’s fall - Qazinform | Qazinform | Tue, 29 Dec 2026 05:24 |
 | oil | Indian Shares Hold Steady As Oil Prices Rise - Finimize | Finimize | Tue, 29 Dec 2026 04:37 |
-| oil | Brent Crude Oil Receives a Positive Boost – Analysis –29-12-2026 - Economies.com | Economies.com | Tue, 29 Dec 2026 03:04 |
-| oil | Oil Prices Up - 28-12-26 - Armenpress | Armenpress | Tue, 29 Dec 2026 04:56 |
-| oil | Why oil prices are rising despite forecasts of cheaper crude in 2027 - Invezz | Invezz | Tue, 29 Dec 2026 10:58 |
-| oil | Brent crude at $90.56 on attacks - Oil & Gas Middle East | Oil & Gas Middle East | Tue, 29 Dec 2026 08:01 |
-| oil | Crude's price tag could shrink by 30% over the next few quarters to $63-72 - The Economic Times | The Economic Times | Tue, 29 Dec 2026 11:41 |
-| oil | Brent crude oil price consolidates near session highs as buyer support emerges - Traders Union | Traders Union | Tue, 29 Dec 2026 09:53 |
-| oil | Indian Shares Face A Muted Open As Oil Prices Rise - Finimize | Finimize | Tue, 29 Dec 2026 02:22 |
-| oil | Brent crude climbs to $91.29 as global oil prices rise - AzerNews | AzerNews | Tue, 29 Dec 2026 07:16 |
-| oil | Gold, XAU/USD, WTI and Brent Crude Oil, US indices outlook for 2027 [Video] - FXStreet | FXStreet | Tue, 29 Dec 2026 11:00 |
-| oil | Oil prices fall after US strike on Havana sparks brief rally - Nation Thailand | Nation Thailand | Tue, 29 Dec 2026 00:09 |
-| oil | Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 29 Dec 2026 06:30 |
-| oil | Oil Prices Today: Brent Holds Near $90 As Middle East Supply Risks Keep Traders On Edge - NDTV Profit | NDTV Profit | Tue, 29 Dec 2026 00:17 |
-| oil | Oil prices settle lower, shaking off US strike on Cuba - Reuters | Reuters | Mon, 28 Dec 2026 20:40 |
-| oil | Oil Prices Rebound as Strait of Hormuz Tanker Attacks Renew Global Supply Concerns - EnergyNow.com | EnergyNow.com | Tue, 29 Dec 2026 11:29 |
-| oil | Oil Price Today (December 29): Brent above $91 as attacks rise amid no breakthrough on talks. What are exp - The Economi | The Economic Times | Tue, 29 Dec 2026 02:19 |
-| oil | Oil Price Forecast: Crude Rebounds as Hormuz Attacks Fuel Supply Fears - FXEmpire | FXEmpire | Tue, 29 Dec 2026 07:16 |
-| oil | Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters | Reuters | Tue, 29 Dec 2026 11:55 |
-| oil | Brent crude oil price on Dec 30, 2026 at 5:00 PM EST - Robinhood | Robinhood | Tue, 29 Dec 2026 10:21 |
-| oil | 'Barrels Beat Bullets': Crude Oil Prices May Crash 30% To $63 In 2027, PL Capital Says - NDTV Profit | NDTV Profit | Tue, 29 Dec 2026 09:40 |
-| oil | Oil prices edge lower, shaking off U.S. strike on Cuba - CNBC | CNBC | Mon, 28 Dec 2026 11:17 |
-| geopolitics | Seven circles of blockade: Iran’s economy will not survive another year of siege - https://theins.press/en | https://theins.press/en | Wed, 09 Dec 2026 08:00 |
-| geopolitics | Oil mixed as Brent rebounds above $91, supply surplus concerns persist - Investing.com | Investing.com | Tue, 29 Dec 2026 06:42 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-29 13:12 UTC | 72 new | 2500 total
+NEWS_DIGEST | 2026-12-29 16:12 UTC | 23 new | 2500 total
