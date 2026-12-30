@@ -1,10 +1,36 @@
-# Daily Economic News Digest — 2026-12-30 12:22 UTC
+# Daily Economic News Digest — 2026-12-30 15:45 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **81** · Total stored: **2500**
+> New items this run: **26** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | US oil stockpiles rise, pushing global oil prices lower - Pajhwok Afghan News | Pajhwok Afghan News | Wed, 30 Dec 2026 10:02 |
+| oil | Brent's Outlook Hinges on China's Oil Demand. Forecast as of 30.12.2026 - LiteFinance | LiteFinance | Wed, 30 Dec 2026 12:13 |
+| oil | Dangote Refinery Increasingly Relies on Domestic Nigerian Crude - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 29 Dec 2026 16:30 |
+| oil | Why India Just Joined Trump's Secretive 100-Year Venezuela Oil Power Play - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 29 Dec 2026 23:00 |
+| oil | Wars Cost Energy Importers $680 Billion in Extra Fuel Costs - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 29 Dec 2026 21:00 |
+| oil | Oil prices fall over 1% as US crude stocks rise 8.5 million barrels, traders assess Middle East risks / Hindustan Times  | Hindustan Times | Wed, 30 Dec 2026 12:38 |
+| oil | WTI Price Forecast: Trendline Failure Puts Bulls on Defense - FXEmpire | FXEmpire | Wed, 30 Dec 2026 06:00 |
+| oil | Analysts Question Cuba's Threat to U.S. Oil and LNG Exports - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 29 Dec 2026 22:00 |
+| oil | Energy Stocks Slip As Oil Prices Fall - Finimize | Finimize | Wed, 30 Dec 2026 14:32 |
+| oil | Oil Faces Fresh Pressure Ahead of EIA Inventory Report - FXEmpire | FXEmpire | Wed, 30 Dec 2026 13:30 |
+| oil | Oil Prices Fall More Than 2% as US Crude Inventories Surge, Despite 44% Brent Rally in 2026 - Share Talk | Share Talk | Wed, 30 Dec 2026 14:22 |
+| oil | Current price of oil as of December 30, 2026 - Fortune | Fortune | Wed, 30 Dec 2026 13:15 |
+| oil | Oil prices fall as stockpile helps counter Mideast tensions - Transport Topics | Transport Topics | Wed, 30 Dec 2026 13:26 |
+| oil | Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Middle Eastern Supply Risks - EnergyNow.com | EnergyNow.com | Wed, 30 Dec 2026 11:27 |
+| geopolitics | Trump's 'Ironclad' Blockade Has Cost Iran Over $33 Billion, U.S. Says. Washington Believes Tehran Is 'Running Out Of Tim | International Business Times | Thu, 03 Dec 2026 08:00 |
+| geopolitics | Year in a word: Chokepoint - Financial Times | Financial Times | Wed, 30 Dec 2026 05:00 |
+| geopolitics | The Iran War Didn’t Break Global Oil Markets - The Dispatch | The Dispatch | Tue, 29 Dec 2026 18:50 |
+| geopolitics | Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks - CNBC | CNBC | Tue, 29 Dec 2026 03:59 |
+| pezeshkian | Iran's president calls for immediate end to war with US - Washington Examiner | Washington Examiner | Fri, 21 Aug 2026 07:00 |
+| oil | قیمت نفت در جنگ ایران و آمریکا؛ چرا نفت ۲۰۰ دلاری محقق نشد؟ - اکوایران / تصویر اقتصاد ایران | اکوایران | تصویر اقتصاد ایران | Wed, 30 Dec 2026 12:36 |
+| macro_monetary | لایحه عجیب انقباضی؛ هشدار روزنامه نزدیک به قالیباف درباره کسری بودجه و استقراض از بانک مرکزی - vista.ir | vista.ir | Mon, 28 Dec 2026 04:43 |
+| macro_monetary | بازخوانی تورم از دیدگاه نظریه مالی سطح قیمت‌ها - vista.ir | vista.ir | Tue, 29 Dec 2026 20:43 |
+| macro_monetary | همتی: رشد نقدینگی به کانال ۴۰ درصد بازگشت - vista.ir | vista.ir | Wed, 30 Dec 2026 10:51 |
+| macro_monetary | پشت پرده فشار‌های تورمی در اقتصاد / توضیح تازه رئیس کل بانک مرکزی - مردم سالاری آنلاین | مردم سالاری آنلاین | Wed, 30 Dec 2026 13:11 |
+| macro_monetary | رئیس‌کل بانک مرکزی: رشد نقدینگی به کانال ۴۰درصد بازگشت - بانک مردم | بانک مردم | Wed, 30 Dec 2026 11:13 |
+| macro_monetary | نقدینگی به کانال ۴۰ درصدی بازگشت؛ بانک مرکزی از فشار تورمی هشدار داد - www.tgju.org | www.tgju.org | Wed, 30 Dec 2026 13:14 |
 | macro_monetary | UK inflation slows to 2.8% as energy price cap softens impact of rising fuel costs - The Guardian | The Guardian | Wed, 20 May 2026 07:00 |
 | macro_monetary | Iran increases gasoline price for its heaviest consumers as economy struggles - KKCO 11 News | KKCO 11 News | Mon, 07 Sep 2026 07:00 |
 | oil | [International Oil Prices] Decline Continues Despite Iran's Hard-Line Stance ... Brent Crude Oil Falls Below $90 - 파이낸셜뉴 | 파이낸셜뉴스 | Tue, 29 Dec 2026 21:36 |
@@ -19,36 +45,10 @@
 | oil | Oil Prices Rebound as Strait of Hormuz Tanker Attacks Renew Global Supply Concerns - EnergyNow | EnergyNow | Tue, 29 Dec 2026 11:29 |
 | oil | Crude Prices Retreat as Iran-US Standoff Deepens - Business Post Nigeria | Business Post Nigeria | Wed, 30 Dec 2026 06:47 |
 | oil | Brent crude oil futures fall below $86 per barrel for first time since December 16 - Report.az | Report.az | Wed, 30 Dec 2026 06:05 |
-| oil | Oil prices tumble for the week as investors weigh Iran conflict risk after midterm elections - CNBC | CNBC | Fri, 06 Nov 2026 08:00 |
-| oil | Oil prices dip despite Gulf tanker attacks and Strait tensions - The Business Times | The Business Times | Tue, 29 Dec 2026 22:41 |
-| oil | Tanker Attacks Fail to Halt Year-End Selling Pressure as Brent Crude Falls Below $90 - BigGo Finance | BigGo Finance | Wed, 30 Dec 2026 01:55 |
-| oil | Oil prices slip despite fresh tensions in Middle East; WTI tumbles below $80, Brent crude trades below $9 - The Times of | The Times of India | Wed, 30 Dec 2026 02:17 |
-| oil | Crude Oil Futures Fall Amid Muted Demand - Rediff MoneyWiz | Rediff MoneyWiz | Wed, 30 Dec 2026 08:08 |
-| oil | Oil Above $100, El Nino: Julius Baer's Nitin Raheja Flags Twin Risks To India's 2027 Earnings / Exclusive - NDTV Profit | NDTV Profit | Wed, 30 Dec 2026 04:30 |
-| oil | Oil prices fall more than 1% as U.S. crude inventories rise - سانا | سانا | Wed, 30 Dec 2026 06:57 |
-| oil | Indian Shares Climb As Oil Prices Ease - Finimize | Finimize | Wed, 30 Dec 2026 04:27 |
-| oil | Brent and WTI fall after large US crude stock build - Invezz | Invezz | Wed, 30 Dec 2026 09:47 |
-| oil | Oil Prices Down - 29-12-26 - Armenpress | Armenpress | Wed, 30 Dec 2026 05:38 |
-| oil | ‘Sell every fear-driven rally': PL Capital sees crude oil prices falling up to 30% in 2027 - ET EnergyWorld | ET EnergyWorld | Wed, 30 Dec 2026 01:42 |
-| oil | Oil Prices Today: Brent Slips Below $90 Despite Hormuz Tensions, US Crude Stockpiles Surge - NDTV Profit | NDTV Profit | Wed, 30 Dec 2026 00:30 |
-| oil | Oil prices stabilize after a four-day decline: how much does "black gold" cost - Українські Національні Новини (УНН) | Українські Національні Новини (УНН) | Wed, 30 Dec 2026 04:15 |
-| oil | Oil Prices Fall Over 1% as US Crude Inventories Rise - grafa.com | grafa.com | Wed, 30 Dec 2026 08:00 |
-| oil | Oil Price Today (December 30): Brent below $90 as rising inventories offset fresh attacks; experts decode - The Economic | The Economic Times | Wed, 30 Dec 2026 02:16 |
-| oil | Texas oil tycoon warns people may be 'severely underestimating' the Cuba conflict's risk to crude - Fortune | Fortune | Tue, 29 Dec 2026 18:46 |
-| oil | Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Wed, 30 Dec 2026 06:00 |
-| oil | API Sees US Crude Inventories Surging - Crude Oil Prices Today / OilPrice.com | Crude Oil Prices Today | OilPrice.com | Tue, 29 Dec 2026 22:19 |
-| oil | Oil prices dip despite Gulf tanker attacks - Reuters | Reuters | Tue, 29 Dec 2026 01:44 |
-| oil | Crude Oil Prices Fall in Global Market, 30 Dec 2026 - CMB News | CMB News | Wed, 30 Dec 2026 08:44 |
-| oil | Oil News: Crude Oil Sellers Press After API Reports 8.5 Million-Barrel Build - FXEmpire | FXEmpire | Wed, 30 Dec 2026 09:57 |
-| oil | Brent ends below US$90 on Dec 29 despite Gulf tanker attacks - Nation Thailand | Nation Thailand | Tue, 29 Dec 2026 23:59 |
-| oil | Oil Price Forecast 2027: How Far Could Brent Crude Fall? - Morningstar | Morningstar | Thu, 03 Dec 2026 08:00 |
-| oil | Oil prices steady, though Hormuz tanker attacks revive supply concerns - Virginia Business | Virginia Business | Tue, 29 Dec 2026 15:01 |
-| oil | Oil falls more than 2% on rising US inventories - Reuters | Reuters | Wed, 30 Dec 2026 10:37 |
-| oil | Brent crude oil price on Dec 31, 2026 at 5:00 PM EST - Robinhood | Robinhood | Wed, 30 Dec 2026 11:52 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-30 12:22 UTC | 81 new | 2500 total
+NEWS_DIGEST | 2026-12-30 15:45 UTC | 26 new | 2500 total
