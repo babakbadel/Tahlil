@@ -1,19 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 94,
+  "historical_runs_available": 95,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-12-16T00:54:59.826700+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": null,
-      "scenarios": "Bull / Base / Bear with probabilities: - Bull: probability 0.45, target FMLI 23,000 / TEDPIX >8,500; Key triggers: copper breakout >$4.80/lb, real-money net buying returns ≥3 sessions, Hormuz de-escalation; Confirmation: FMLI >20,000 on volume + real-money inflow, TEDPIX breadth >600; Invalidation: FMLI <18,800 on volume, Copper <$4.00/lb, Real-money outflow accelerates; - Base: probability 0.40, target FMLI 21,500 / TEDPIX 7,800-8,200; Key triggers: steady sales growth 100%+ YoY, stable copper $4.00-4.50, managed FX regime; Confirmation: FMLI 19,400-21,500 moderate volume, Fundamental growth >100% YoY; Invalidation: Sales growth <50% YoY for 2 quarters, Copper -20%, USD/IRR >2.3M; - Bear: probability 0.15, target FMLI 18,800 / TEDPIX <7,500; Key triggers: copper breakdown <$3.50/lb, volume collapse + breadth <300, real-money outflow accelerates; Confirmation: FMLI <18,800 on expanding volume, Equal-weight leads down; Invalidation: Price rebounds >20,000 with volume, Fundamentals re-accelerate; - Probabilities sum to 1.0 across all runs (0.45 + 0.40 + 0.15 = 1.0).",
-      "market_implications": null,
-      "confidence": null,
-      "data_gaps": [],
-      "fingerprint": "cf0d524e32d73ea25f3a"
-    },
     {
       "timestamp": "2026-12-16T03:23:59.718202+00:00",
       "provider": "openrouter",
@@ -982,6 +971,84 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "4527fbea79e41a36cf17"
+    },
+    {
+      "timestamp": "2026-12-31T12:50:11.091215+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": null,
+      "scenarios": {
+        "bull": {
+          "probability": 0.45,
+          "label": "🟢 Bull",
+          "target": "TEDPIX >10.5M / فملی 32,000–35,000",
+          "catalysts": [
+            "Copper breakout >$4.80/lb (LME inventory draw)",
+            "Real-money net buying returns ≥3 sessions",
+            "Hormuz de-escalation / Qatar mediation",
+            "Fiscal relief: gasoline subsidy maintained"
+          ],
+          "confirmation": [
+            "فملی closes >30,000 on expanding volume + real-money inflow",
+            "TEDPIX breadth >600 advancers",
+            "Equal-weight leads cap-weighted",
+            "Copper holds >$4.50/lb"
+          ],
+          "invalidation": [
+            "فملی <26,000 on volume",
+            "Copper <$4.00/lb",
+            "Real-money outflow accelerates",
+            "Hormuz closure / US-Iran kinetic conflict"
+          ]
+        },
+        "base": {
+          "probability": 0.4,
+          "label": "🟡 Base",
+          "target": "TEDPIX 9.5–10.2M / فملی 28,000–31,000",
+          "catalysts": [
+            "Steady sales growth 100%+ YoY for فملی",
+            "Stable copper $4.00–4.50",
+            "Managed FX regime (NIMA ~2.0–2.2M)",
+            "No new sanctions escalation"
+          ],
+          "confirmation": [
+            "فملی trades 27,000–30,000 moderate volume",
+            "Fundamental growth >100% YoY",
+            "Breadth 450–550"
+          ],
+          "invalidation": [
+            "Sales growth <50% YoY for 2 quarters",
+            "Copper -20%",
+            "USD/IRR >2.3M"
+          ]
+        },
+        "bear": {
+          "probability": 0.15,
+          "label": "🔴 Bear",
+          "target": "TEDPIX <9.0M / فملی <25,000",
+          "catalysts": [
+            "Copper breakdown <$3.50/lb",
+            "Volume collapse + breadth <300",
+            "Real-money outflow accelerates",
+            "US-Iran conflict / Hormuz closure",
+            "Gasoline hike → inflation spiral → rate hike"
+          ],
+          "confirmation": [
+            "فملی breaks <25,000 on expanding volume",
+            "Equal-weight leads down",
+            "Breadth <300"
+          ],
+          "invalidation": [
+            "Price rebounds >28,000 with volume",
+            "Fundamentals re-accelerate",
+            "Geopolitical de-escalation"
+          ]
+        }
+      },
+      "market_implications": null,
+      "confidence": null,
+      "data_gaps": [],
+      "fingerprint": "05e93e15972c351a14ff"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."
