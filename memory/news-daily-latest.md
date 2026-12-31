@@ -1,10 +1,25 @@
-# Daily Economic News Digest — 2026-12-31 15:53 UTC
+# Daily Economic News Digest — 2026-12-31 17:22 UTC
 
 > Evidence only. Not ground truth prices or implemented policy.
-> New items this run: **41** · Total stored: **2500**
+> New items this run: **15** · Total stored: **2500**
 
 | Relevance | Title | Source | Published |
 |-----------|-------|--------|-----------|
+| oil | Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook - https://www.indiagazette.com/ | https://www.indiagazette.com/ | Thu, 31 Dec 2026 12:08 |
+| oil | Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap - Bloomberg.com | Bloomberg.com | Wed, 30 Dec 2026 22:16 |
+| oil | Brent rises 5.3% to $88.80 as March takes over from February - https://houseofsaud.com/ | https://houseofsaud.com/ | Thu, 31 Dec 2026 10:06 |
+| oil | Oil Prices Expected To Ease In 2027 As Global Supply Outpaces Demand - Arise News | Arise News | Thu, 31 Dec 2026 17:17 |
+| oil | Oil Price Forecast 2027: Can Renewed US-Iran Strikes Push Brent Above $100? - Coinpaper | Coinpaper | Thu, 31 Dec 2026 10:36 |
+| oil | Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - New York Post | New York Post | Thu, 31 Dec 2026 16:29 |
+| oil | Oil price jumps after Trump said to be weighing up fresh strikes on Iran - The Guardian | The Guardian | Thu, 31 Dec 2026 17:04 |
+| geopolitics | Can Tehran survive a ‘zero oil’ budget, if US blockade on Iran persists? - Al Jazeera | Al Jazeera | Wed, 11 Nov 2026 08:00 |
+| geopolitics | Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes - BBC | BBC | Thu, 31 Dec 2026 12:33 |
+| geopolitics | Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters | Reuters | Thu, 31 Dec 2026 16:49 |
+| geopolitics | Iran warns US against renewed strikes as oil prices jump - The Hill | The Hill | Thu, 31 Dec 2026 15:41 |
+| bourse | Stock market passes a month with 4 weekly drops - Tehran Times | Tehran Times | Fri, 11 Sep 2020 07:00 |
+| bourse | Businesses Controlled By Khamenei To Be Listed On Iran's Stock Exchange - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Tue, 21 Jan 2020 08:00 |
+| bourse | Iranian stock market surges by 225%, but for how long? - The Christian Science Monitor | The Christian Science Monitor | Tue, 19 May 2020 07:00 |
+| bourse | Tehran Stock Exchange sets new record as index breaks 7.5 million mark - ISNA News Agency | ISNA News Agency | Tue, 15 Sep 2026 07:00 |
 | macro_monetary | 'I just want all of it to end': U.S. gas prices reach highest level since 2023 with no end for the Iran War in sight - F | Fortune | Wed, 18 Mar 2026 07:00 |
 | macro_monetary | Brazil to Subsidize Gasoline as Lula Ramps Up Election Stimulus - Bloomberg | Bloomberg | Wed, 13 May 2026 07:00 |
 | macro_monetary | Iran’s Fuel Freeze and $127 Billion IOU: Why Economic Failure Is Becoming a Political Crisis - National Council of Resis | National Council of Resistance of Iran - NCRI | Sat, 15 Aug 2026 07:00 |
@@ -30,25 +45,10 @@
 | oil | Oil prices up over 5% after report that US is weighing new Iran strikes - Reuters | Reuters | Thu, 31 Dec 2026 14:29 |
 | oil | Oil prices up over 5% after report that US is weighing new Iran strikes By Reuters - Investing.com | Investing.com | Thu, 31 Dec 2026 01:58 |
 | geopolitics | Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News | CBS News | Thu, 03 Dec 2026 08:00 |
-| geopolitics | Iran evades Hormuz blockade exporting oil over land, sea, to UAE, Asia, Russia - The Jerusalem Post | The Jerusalem Post | Sat, 05 Dec 2026 08:00 |
-| geopolitics | 'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC | CBC | Thu, 31 Dec 2026 11:58 |
-| geopolitics | Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes - The New York Times | The New York Times | Thu, 31 Dec 2026 10:23 |
-| geopolitics | Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack - The Guardian | The Guardian | Thu, 31 Dec 2026 02:29 |
-| geopolitics | Iran's Economy Keeps Grappling Under the U.S. Blockade. It is Now Seeking Alternative Import Routes. - Yahoo | Yahoo | Thu, 31 Dec 2026 12:18 |
-| pezeshkian | Iran president says economic hardships could trigger fresh protests in Iran - Iran International | Iran International | Mon, 07 Dec 2026 08:00 |
-| pezeshkian | Live - Pezeshkian says Iran can no longer sell oil or import gasoline - Iran International | Iran International | Sat, 26 Dec 2026 05:52 |
-| pezeshkian | Iran Can No Longer Sell The Oil it Relied on For Public Spending as Economic Woes Mount, President Says - International  | International Business Times | Thu, 31 Dec 2026 13:35 |
-| fx | Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Devdiscourse | Devdiscourse | Sat, 28 Nov 2026 08:00 |
-| bourse | Tehran's Stock Market Falls Again As Exports Suffer - Radio Free Europe/Radio Liberty | Radio Free Europe/Radio Liberty | Mon, 17 Dec 2018 08:00 |
-| gold | As Venezuela Crisis Deepens, US Sharpens Focus on Colombia Rebel Threat - Tabnak | Tabnak | Tue, 19 Mar 2019 07:00 |
-| oil | آسیب پالایشگاه‌های روسیه برای فرآورده‌های نفتی ایران در منطقه بازار باز کرده است/ صادرات ایران به اروپا نفت خام نبوده فر | vista.ir | Wed, 30 Dec 2026 16:36 |
-| oil | چرخش تاریخی نفت ایران به سمت فرآورده‌فروشی و پاتک تمام عیار به جنگ، تحریم و محاصره - تحلیل بازار | تحلیل بازار | Tue, 29 Dec 2026 20:33 |
-| oil | Euronews Persian. . انتشار گزارش‌هایی در رسانه‌های آمریکایی مبنی بر بررسی دور تازه‌ای از حملات نظامی علیه ایران از سوی د | Facebook | Thu, 31 Dec 2026 15:30 |
-| macro_monetary | هماهنگی سیاست‌های پولی، مالی و ارزی، لازمه مهار پایدار تورم است - ایبِنا | ایبِنا | Thu, 31 Dec 2026 07:26 |
 
 ## Policy
 - Map events to factors with confidence/freshness before scoring.
 - Cross-check Tier-A sources for market-moving claims.
 - Options: never rank expired contracts from headlines.
 
-NEWS_DIGEST | 2026-12-31 15:53 UTC | 41 new | 2500 total
+NEWS_DIGEST | 2026-12-31 17:22 UTC | 15 new | 2500 total

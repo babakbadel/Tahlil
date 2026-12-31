@@ -3,18 +3,125 @@
   "provider": "openrouter",
   "model": "openrouter/free",
   "analysis": {
-    "decision": "WAIT",
-    "score": 53,
-    "confidence": 65,
-    "regime": "Bull (event-risk overlay)",
-    "risk": "Very High",
-    "best_industry": "فلزات اساسي",
-    "best_symbol": "فملی",
-    "highest_risk_symbol": "خساپا",
-    "probabilities": {
-      "bull": 0.4,
-      "base": 0.4,
-      "bear": 0.2
-    }
+    "report_type": "babiMind_final_report",
+    "generated_at": "2026-12-31T17:22:30+00:00",
+    "model": "BabiMind Web Research & Decision Agent",
+    "evidence_base": "repository_snapshot_2026-12-31",
+    "primary_data_availability": "DEGRADED",
+    "executive_summary": [
+      {
+        "finding": "TSE index at 11,799,883 (+1.67%, +193,821) per Kamandar; last trading day was 9 Dey 1405; market closed today.",
+        "source": "kamandar_indices.json",
+        "collected_at": "2026-12-31T17:10:28Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "finding": "Market breadth is negative despite index gain: 749 decliners vs 392 advancers, 4 unchanged — large-cap divergence.",
+        "source": "kamandar_indices.json raw_text",
+        "collected_at": "2026-12-31T17:10:28Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "finding": "Primary Iranian sources (TSETMC, Codal, TSE, IFB, Codal Publisher, Client Type, Funds, Price History) are ALL unavailable (timeouts). Kamandar is the only live market-structure source.",
+        "source": "babimind_source_health.json",
+        "checked_at": "2026-12-31T17:21:08Z",
+        "confidence": "🟢 high"
+      },
+      {
+        "finding": "فملی (FMLI) thesis price map is STALE: thesis updated 2026-09-04 with price ~19,950 and accumulation zone 19,400–19,800; Kamandar stocks shows فملی at 34,300 (+3.00%) on 9 Dey 1405. Critical unresolved discrepancy.",
+        "source": "babimind_pipeline.json symbol_theses vs kamandar_stocks.json",
+        "confidence": "🔴 low"
+      },
+      {
+        "finding": "Fund-flow rotation (Aban 1405): Basic metals +9.067B rial, Chemicals +8.518B, Diversified industrial +8.046B, Banks +5.552B net buying. Petroleum products −16.6B rial (largest outflow).",
+        "source": "kamandar_indices.json raw_text (fund-flow table)",
+        "collected_at": "2026-12-31T17:10:28Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "finding": "Options data available only from BRS snapshot (1,918 records, 31 underlyings). IV and Greeks present for ranked contracts, but no synchronized quotes/timestamps; expired options excluded from active universe.",
+        "source": "options_babimind_ranked.json, option_market_watch_summary.json",
+        "event_time": "2026-12-31T17:21:03Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "finding": "Graph Intelligence regime: bullish (graph_score 1.0, confidence 0.75), but last memory run (2026-12-31T15:56) labels regime 'Bull (event-risk overlay)' with confidence 65.",
+        "source": "babimind_graph.json, babimind_memory_context.json",
+        "confidence": "🟡 medium"
+      },
+      {
+        "finding": "Scenario probabilities from memory are stable: Bull 0.45 / Base 0.40 / Bear 0.15 (sum = 1.0). Catalysts: copper >$4.80/lb, real-money buying ≥3 sessions, Hormuz de-escalation.",
+        "source": "babimind_memory_context.json (recent runs)",
+        "confidence": "🟡 medium"
+      },
+      {
+        "finding": "Oil/geopolitical news: multiple reports (Reuters, WSJ, Bloomberg, CNBC) of tanker attacks, Hormuz blockade pressure, and potential US strikes; oil prices volatile around $86–89. No confirmed price extracted.",
+        "source": "artifacts/babimind_daily_economic_news.json",
+        "collected_at": "2026-12-07T16:10:22Z",
+        "confidence": "🔴 low (headlines only, pending extraction)"
+      },
+      {
+        "finding": "Data-quality policy enforced: missing TSETMC/Codal treated as missing, not zero. No price, statistic, or conclusion was fabricated.",
+        "source": "BabiMind core instruction",
+        "confidence": "🟢 high"
+      }
+    ],
+    "market_regime": "Bull (event-risk overlay)",
+    "evidence": [
+      {
+        "observation": "TSE index 11,799,883 (+1.67%); Farabors 112,448 (+1.69%); Equal-weight 3,653,388 (+0.78%).",
+        "source": "kamandar_indices.json",
+        "timestamp": "2026-12-31T17:10:28Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Breadth: 749 negative / 392 positive / 4 unchanged. Index up on narrow leadership.",
+        "source": "kamandar_indices.json raw_text",
+        "timestamp": "2026-12-31T17:10:28Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "فملی last price 34,300 (+1,000, +3.00%) on 9 Dey 1405 per Kamandar stocks.",
+        "source": "kamandar_stocks.json",
+        "timestamp": "2026-12-31T17:11:56Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "فملی thesis accumulation zone 19,400–19,800; confirmation 20,000; risk line 18,800. Stale (updated 2026-09-04).",
+        "source": "babimind_pipeline.json symbol_theses.فملی",
+        "timestamp": "2026-09-04",
+        "confidence": "🔴 low"
+      },
+      {
+        "observation": "TSETMC CDN Market Watch, Instrument Search, Index, Funds, Client Type, Codal, Price History all timed out (30s+).",
+        "source": "babimind_source_health.json",
+        "timestamp": "2026-12-31T17:21:08Z",
+        "confidence": "🟢 high"
+      },
+      {
+        "observation": "CBI, Ministry of Petroleum, SHANA, World Bank, IMF Iran, Trading Economics, EIA, JODI are OK.",
+        "source": "babimind_source_health.json",
+        "timestamp": "2026-12-31T17:21:08Z",
+        "confidence": "🟢 high"
+      },
+      {
+        "observation": "BRS options: فملی calls ضملی1427 (strike 30,000, ITM, vol 82,078), ضملی1428 (strike 34,000, ITM, vol 47,105), ضملی1429 (strike 38,000, OTM, vol 14,894).",
+        "source": "options_babimind_ranked.json",
+        "timestamp": "2026-12-31T17:21:03Z",
+        "confidence": "🟡 medium"
+      },
+      {
+        "observation": "Kamandar market report historical index: 15 Azar 1405 = 9,619,047 (+0.79%); trend rising into Dey.",
+        "source": "data/raw/kamandar_market_report.json",
+        "timestamp": "2026-12-31T17:08:26Z",
+        "confidence": "🟡 medium"
+      }
+    ],
+    "macro": {
+      "dollar_rial": "No current official/free market FX value extracted. CBI source OK but no rate parsed.",
+      "confidence": "🔴 low"
+    },
+    "gold": "No current gold value extracted. World Gold Council / LBMA sources OK but no price parsed.",
+    "confidence": "🔴 low}, "
   }
 }

@@ -1,19 +1,8 @@
 {
   "memory_version": 2,
-  "historical_runs_available": 95,
+  "historical_runs_available": 96,
   "context_runs": 20,
   "recent_runs": [
-    {
-      "timestamp": "2026-12-16T03:23:59.718202+00:00",
-      "provider": "openrouter",
-      "model": "openrouter/free",
-      "regime": "Bull",
-      "scenarios": {},
-      "market_implications": null,
-      "confidence": 70,
-      "data_gaps": [],
-      "fingerprint": "1661d930402a12f7c660"
-    },
     {
       "timestamp": "2026-12-16T18:34:40.284148+00:00",
       "provider": "openrouter",
@@ -1049,6 +1038,17 @@
       "confidence": null,
       "data_gaps": [],
       "fingerprint": "05e93e15972c351a14ff"
+    },
+    {
+      "timestamp": "2026-12-31T15:56:25.308474+00:00",
+      "provider": "openrouter",
+      "model": "openrouter/free",
+      "regime": "Bull (event-risk overlay)",
+      "scenarios": {},
+      "market_implications": null,
+      "confidence": 65,
+      "data_gaps": [],
+      "fingerprint": "4f3013df74eb353626ec"
     }
   ],
   "instruction": "Historical context only. Never treat memory as current market data. Prefer current source evidence. Use memory for regime changes, recurring errors, calibration and confidence evolution."
